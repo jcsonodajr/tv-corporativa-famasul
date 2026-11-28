@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-11-28T10:10:14.133786+00:00",
+  "gerado_em": "2026-11-28T18:49:48.949422+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -835,7 +835,7 @@
           "data_fim_iso": "2026-12-04",
           "carga_horaria": 32,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE ARAL MOREIRA",
+          "local": "LAR COOPERATIVA AGROINDUSTRIAL",
           "status": "CONFIRMADO",
           "municipio_slug": "aral-moreira",
           "link": "https://senarms.org.br/curso?curso=842",
