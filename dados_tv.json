@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-04T07:45:44.898771+00:00",
+  "gerado_em": "2026-12-04T16:52:26.457972+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -260,18 +260,18 @@
           "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
         },
         {
-          "titulo": "GESTÃO FINANCEIRA DA PROPRIEDADE RURAL",
-          "periodo": "07/12 até 08/12",
+          "titulo": "OPERADOR DE EMPILHADEIRA",
+          "periodo": "07/12 até 09/12",
           "data_inicio": "07/12",
-          "data_fim": "08/12",
+          "data_fim": "09/12",
           "data_inicio_iso": "2026-12-07",
-          "data_fim_iso": "2026-12-08",
-          "carga_horaria": 16,
+          "data_fim_iso": "2026-12-09",
+          "carga_horaria": 24,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE ANGÉLICA",
+          "local": "USINA ATVOS",
           "status": "CONFIRMADO",
           "municipio_slug": "angelica",
-          "link": "https://senarms.org.br/curso?curso=424",
+          "link": "https://senarms.org.br/curso?curso=206",
           "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
         },
         {
@@ -468,7 +468,7 @@
           "data_fim_iso": "2026-12-09",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
+          "local": "FAZENDA ECO FLORESTA",
           "status": "CONFIRMADO",
           "municipio_slug": "aparecida-do-taboado",
           "link": "https://senarms.org.br/curso?curso=669",
@@ -812,7 +812,38 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "13/01 até 14/01",
+          "data_inicio": "13/01",
+          "data_fim": "14/01",
+          "data_inicio_iso": "2027-01-13",
+          "data_fim_iso": "2027-01-14",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAGUASSU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataguassu",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
+        },
+        {
+          "titulo": "MÓDULO II - PLANEJAMENTO DE VOOS PARA CAPTURA DE IMAGENS COM DRONE - 2027",
+          "periodo": "18/01 até 19/01",
+          "data_inicio": "18/01",
+          "data_fim": "19/01",
+          "data_inicio_iso": "2027-01-18",
+          "data_fim_iso": "2027-01-19",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAGUASSU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataguassu",
+          "link": "https://senarms.org.br/curso?curso=937",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
+        }
+      ]
     },
     "bataypora": {
       "nome": "Batayporã",
@@ -984,6 +1015,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "bonito",
           "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=BONITO"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "18/01 até 19/01",
+          "data_inicio": "18/01",
+          "data_fim": "19/01",
+          "data_inicio_iso": "2027-01-18",
+          "data_fim_iso": "2027-01-19",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BONITO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bonito",
+          "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=BONITO"
         }
       ]
@@ -1582,6 +1628,21 @@
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=570",
           "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "14/01 até 15/01",
+          "data_inicio": "14/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-14",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE COXIM",
+          "status": "CONFIRMADO",
+          "municipio_slug": "coxim",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
         }
       ]
     },
@@ -2144,7 +2205,7 @@
           "data_fim_iso": "2026-12-11",
           "carga_horaria": 32,
           "vagas": 10,
-          "local": "SEDAMA-JAPORÃ",
+          "local": "CLUBE DE LAÇO",
           "status": "CONFIRMADO",
           "municipio_slug": "japora",
           "link": "https://senarms.org.br/curso?curso=717",
@@ -2340,7 +2401,7 @@
           "data_fim_iso": "2026-12-08",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RUAL DE MIRANDA E BODOQUENA",
+          "local": "SINDICATO RURAL DE MIRANDA E BODOQUENA",
           "status": "CONFIRMADO",
           "municipio_slug": "miranda",
           "link": "https://senarms.org.br/curso?curso=800",
@@ -2430,7 +2491,7 @@
           "data_fim_iso": "2026-12-18",
           "carga_horaria": 24,
           "vagas": 10,
-          "local": "SINDICATO RUAL DE MIRANDA E BODOQUENA",
+          "local": "FAZENDA AMORI",
           "status": "CONFIRMADO",
           "municipio_slug": "miranda",
           "link": "https://senarms.org.br/curso?curso=575",
@@ -2503,14 +2564,14 @@
         },
         {
           "titulo": "ANÁLISE E CLASSIFICAÇÃO DE GRÃOS (SOJA E MILHO)",
-          "periodo": "08/12 até 11/12",
-          "data_inicio": "08/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-11",
+          "periodo": "14/12 até 17/12",
+          "data_inicio": "14/12",
+          "data_fim": "17/12",
+          "data_inicio_iso": "2026-12-14",
+          "data_fim_iso": "2026-12-17",
           "carga_horaria": 32,
           "vagas": 10,
-          "local": "SEDE DO SINDICATO RURAL DE NAVIRAÍ",
+          "local": "SINDICATO RURAL DE NAVIRAÍ",
           "status": "CONFIRMADO",
           "municipio_slug": "navirai",
           "link": "https://senarms.org.br/curso?curso=253",
@@ -2952,23 +3013,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": [
-        {
-          "titulo": "EQUIDEOCULTURA - DOMA RACIONAL",
-          "periodo": "07/12 até 11/12",
-          "data_inicio": "07/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-07",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 40,
-          "vagas": 10,
-          "local": "CLUBE DO LAÇAO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "pedro-gomes",
-          "link": "https://senarms.org.br/curso?curso=688",
-          "fonte": "https://senarms.org.br/municipios?municipio=PEDRO+GOMES"
-        }
-      ]
+      "cursos": []
     },
     "ponta-pora": {
       "nome": "Ponta Porã",
@@ -3006,6 +3051,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "ponta-pora",
           "link": "https://senarms.org.br/curso?curso=253",
+          "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO",
+          "periodo": "10/12 até 11/12",
+          "data_inicio": "10/12",
+          "data_fim": "11/12",
+          "data_inicio_iso": "2026-12-10",
+          "data_fim_iso": "2026-12-11",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PONTA PORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ponta-pora",
+          "link": "https://senarms.org.br/curso?curso=732",
           "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
         },
         {
@@ -3092,7 +3152,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "18/01 até 19/01",
+          "data_inicio": "18/01",
+          "data_fim": "19/01",
+          "data_inicio_iso": "2027-01-18",
+          "data_fim_iso": "2027-01-19",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PORTO MURTINHO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "porto-murtinho",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=PORTO+MURTINHO"
+        }
+      ]
     },
     "ribas-do-rio-pardo": {
       "nome": "Ribas do Rio Pardo",
@@ -3238,21 +3314,6 @@
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
         },
         {
-          "titulo": "RELAÇÕES INTERPESSOAIS: CONEXÕES QUE TRANSFORMAM",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "rio-verde-de-mato-grosso",
-          "link": "https://senarms.org.br/curso?curso=609",
-          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
-        },
-        {
           "titulo": "INFORMÁTICA BÁSICA",
           "periodo": "08/12 até 11/12",
           "data_inicio": "08/12",
@@ -3325,6 +3386,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "rio-verde-de-mato-grosso",
           "link": "https://senarms.org.br/curso?curso=675",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
+        },
+        {
+          "titulo": "ATENDIMENTO, COMERCIALIZAÇÃO E MERCADO RURAL",
+          "periodo": "13/01 até 14/01",
+          "data_inicio": "13/01",
+          "data_fim": "14/01",
+          "data_inicio_iso": "2027-01-13",
+          "data_fim_iso": "2027-01-14",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-verde-de-mato-grosso",
+          "link": "https://senarms.org.br/curso?curso=840",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
         }
       ]
@@ -3554,7 +3630,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "18/01 até 19/01",
+          "data_inicio": "18/01",
+          "data_fim": "19/01",
+          "data_inicio_iso": "2027-01-18",
+          "data_fim_iso": "2027-01-19",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TACURU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tacuru",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=TACURU"
+        }
+      ]
     },
     "taquarussu": {
       "nome": "Taquarussu",
@@ -3590,7 +3682,7 @@
       "regiao_boi": "Região Centro",
       "cursos": [
         {
-          "titulo": "EXCEL AVANÇADO",
+          "titulo": "EXCEL INTERMEDIÁRIO",
           "periodo": "07/12 até 09/12",
           "data_inicio": "07/12",
           "data_fim": "09/12",
@@ -3598,10 +3690,10 @@
           "data_fim_iso": "2026-12-09",
           "carga_horaria": 24,
           "vagas": 10,
-          "local": "ASSOCIAÇÃO PORTAL DO PANTANAL",
+          "local": "SINDICATO RURAL DE TERENOS",
           "status": "CONFIRMADO",
           "municipio_slug": "terenos",
-          "link": "https://senarms.org.br/curso?curso=855",
+          "link": "https://senarms.org.br/curso?curso=795",
           "fonte": "https://senarms.org.br/municipios?municipio=TERENOS"
         },
         {
@@ -4425,7 +4517,6 @@
     "Nenhum curso vigente na página do SENAR para Alcinópolis.",
     "Nenhum curso vigente na página do SENAR para Anaurilândia.",
     "Nenhum curso vigente na página do SENAR para Aral Moreira.",
-    "Nenhum curso vigente na página do SENAR para Bataguassu.",
     "Nenhum curso vigente na página do SENAR para Batayporã.",
     "Nenhum curso vigente na página do SENAR para Brasilândia.",
     "Nenhum curso vigente na página do SENAR para Corguinho.",
@@ -4440,10 +4531,9 @@
     "Nenhum curso vigente na página do SENAR para Novo Horizonte do Sul.",
     "Nenhum curso vigente na página do SENAR para Paraíso das Águas.",
     "Nenhum curso vigente na página do SENAR para Paranhos.",
-    "Nenhum curso vigente na página do SENAR para Porto Murtinho.",
+    "Nenhum curso vigente na página do SENAR para Pedro Gomes.",
     "Nenhum curso vigente na página do SENAR para Rochedo.",
-    "Nenhum curso vigente na página do SENAR para Sete Quedas.",
-    "Nenhum curso vigente na página do SENAR para Tacuru."
+    "Nenhum curso vigente na página do SENAR para Sete Quedas."
   ],
   "divulgacoes": [
     {
