@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-04T23:47:21.971644+00:00",
+  "gerado_em": "2026-12-05T07:26:51.708500+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -208,6 +208,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "anastacio",
           "link": "https://senarms.org.br/curso?curso=688",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANAST%C3%81CIO"
+        },
+        {
+          "titulo": "OPERAÇÃO BÁSICA DE TRATORES AGRÍCOLAS (PNEUS) - 2027",
+          "periodo": "19/01 até 21/01",
+          "data_inicio": "19/01",
+          "data_fim": "21/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-21",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "CENTRO DE QUALIFICAÇÃO PROFICIONALIZANTE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "anastacio",
+          "link": "https://senarms.org.br/curso?curso=922",
           "fonte": "https://senarms.org.br/municipios?municipio=ANAST%C3%81CIO"
         }
       ]
@@ -951,6 +966,21 @@
           "municipio_slug": "bela-vista",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=BELA+VISTA"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "19/01 até 22/01",
+          "data_inicio": "19/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BELA VISTA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bela-vista",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=BELA+VISTA"
         }
       ]
     },
@@ -1309,6 +1339,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "chapadao-do-sul",
           "link": "https://senarms.org.br/curso?curso=442",
+          "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
+        },
+        {
+          "titulo": "LIDERANÇA E TRABALHO EM EQUIPES DE ALTO DESEMPENHO (MÉTODOS ÁGEIS)",
+          "periodo": "19/01 até 21/01",
+          "data_inicio": "19/01",
+          "data_fim": "21/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-21",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "COTENEC",
+          "status": "CONFIRMADO",
+          "municipio_slug": "chapadao-do-sul",
+          "link": "https://senarms.org.br/curso?curso=797",
           "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
         }
       ]
@@ -1928,36 +1973,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "PROGRAMA SAÚDE DO HOMEM",
-          "periodo": "05/12 até 05/12",
-          "data_inicio": "05/12",
-          "data_fim": "05/12",
-          "data_inicio_iso": "2026-12-05",
-          "data_fim_iso": "2026-12-05",
-          "carga_horaria": 8,
-          "vagas": 100,
-          "local": "ANTIGO CENTRO DE DIAGNÓSTICO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "guia-lopes-da-laguna",
-          "link": "https://senarms.org.br/curso?curso=441",
-          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
-        },
-        {
-          "titulo": "PROGRAMA SAÚDE DA MULHER",
-          "periodo": "05/12 até 05/12",
-          "data_inicio": "05/12",
-          "data_fim": "05/12",
-          "data_inicio_iso": "2026-12-05",
-          "data_fim_iso": "2026-12-05",
-          "carga_horaria": 8,
-          "vagas": 100,
-          "local": "ANTIGO CENTRO DE DIAGNÓSTICO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "guia-lopes-da-laguna",
-          "link": "https://senarms.org.br/curso?curso=442",
-          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
-        },
-        {
           "titulo": "PROCESSAMENTO DO TOMATE",
           "periodo": "07/12 até 08/12",
           "data_inicio": "07/12",
@@ -2395,6 +2410,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "maracaju",
           "link": "https://senarms.org.br/curso?curso=731",
+          "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
+        },
+        {
+          "titulo": "ANÁLISE E CLASSIFICAÇÃO DE GRÃOS (SOJA E MILHO) - 2027",
+          "periodo": "19/01 até 22/01",
+          "data_inicio": "19/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE MARACAJU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "maracaju",
+          "link": "https://senarms.org.br/curso?curso=928",
           "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
         }
       ]
@@ -3639,6 +3669,51 @@
           "status": "CONFIRMADO",
           "municipio_slug": "sidrolandia",
           "link": "https://senarms.org.br/curso?curso=1008",
+          "fonte": "https://senarms.org.br/municipios?municipio=SIDROL%C3%82NDIA"
+        },
+        {
+          "titulo": "NR 31.13 - TRABALHADOR E VIGIA EM SECADORES, SILOS E ESPAÇOS CONFINADOS",
+          "periodo": "19/01 até 20/01",
+          "data_inicio": "19/01",
+          "data_fim": "20/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-20",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SIDROLÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "sidrolandia",
+          "link": "https://senarms.org.br/curso?curso=484",
+          "fonte": "https://senarms.org.br/municipios?municipio=SIDROL%C3%82NDIA"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "19/01 até 22/01",
+          "data_inicio": "19/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SIDROLÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "sidrolandia",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=SIDROL%C3%82NDIA"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "19/01 até 20/01",
+          "data_inicio": "19/01",
+          "data_fim": "20/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-20",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "ELDORADO I",
+          "status": "CONFIRMADO",
+          "municipio_slug": "sidrolandia",
+          "link": "https://senarms.org.br/curso?curso=1022",
           "fonte": "https://senarms.org.br/municipios?municipio=SIDROL%C3%82NDIA"
         }
       ]
