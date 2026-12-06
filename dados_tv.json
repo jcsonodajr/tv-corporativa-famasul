@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-06T03:49:47.835557+00:00",
+  "gerado_em": "2026-12-06T13:12:57.682900+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -223,6 +223,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "anastacio",
           "link": "https://senarms.org.br/curso?curso=922",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANAST%C3%81CIO"
+        },
+        {
+          "titulo": "SOLDADOR - ARCO ELÉTRICO COM ELETRODO REVESTIDO - BÁSICO - 2027",
+          "periodo": "20/01 até 22/01",
+          "data_inicio": "20/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-20",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "CENTRO DE QUALIFICAÇÃO PROFICIONALIZANTE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "anastacio",
+          "link": "https://senarms.org.br/curso?curso=950",
           "fonte": "https://senarms.org.br/municipios?municipio=ANAST%C3%81CIO"
         }
       ]
@@ -1355,6 +1370,21 @@
           "municipio_slug": "chapadao-do-sul",
           "link": "https://senarms.org.br/curso?curso=797",
           "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
+        },
+        {
+          "titulo": "BOAS PRÁTICAS PARA SERVIÇOS DE ALIMENTAÇÃO - 2027",
+          "periodo": "20/01 até 20/01",
+          "data_inicio": "20/01",
+          "data_fim": "20/01",
+          "data_inicio_iso": "2027-01-20",
+          "data_fim_iso": "2027-01-20",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CHAPADÃO DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "chapadao-do-sul",
+          "link": "https://senarms.org.br/curso?curso=1007",
+          "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
         }
       ]
     },
@@ -1617,6 +1647,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "costa-rica",
           "link": "https://senarms.org.br/curso?curso=909",
+          "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
+        },
+        {
+          "titulo": "PROGRAMA INCLUSÃO DIGITAL RURAL",
+          "periodo": "20/01 até 22/01",
+          "data_inicio": "20/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-20",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE COSTA RICA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "costa-rica",
+          "link": "https://senarms.org.br/curso?curso=1030",
           "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
         }
       ]
@@ -3226,6 +3271,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "porto-murtinho",
           "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=PORTO+MURTINHO"
+        },
+        {
+          "titulo": "PROGRAMA INCLUSÃO DIGITAL RURAL",
+          "periodo": "20/01 até 22/01",
+          "data_inicio": "20/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-20",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PORTO MURTINHO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "porto-murtinho",
+          "link": "https://senarms.org.br/curso?curso=1030",
           "fonte": "https://senarms.org.br/municipios?municipio=PORTO+MURTINHO"
         }
       ]
