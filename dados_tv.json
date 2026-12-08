@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-08T04:13:44.236735+00:00",
+  "gerado_em": "2026-12-08T16:31:21.292974+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -444,6 +444,21 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
+        {
+          "titulo": "PROCESSAMENTO DO TOMATE",
+          "periodo": "14/12 até 15/12",
+          "data_inicio": "14/12",
+          "data_fim": "15/12",
+          "data_inicio_iso": "2026-12-14",
+          "data_fim_iso": "2026-12-15",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aparecida-do-taboado",
+          "link": "https://senarms.org.br/curso?curso=722",
+          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
+        },
         {
           "titulo": "LIDERANÇA E TRABALHO EM EQUIPES DE ALTO DESEMPENHO (MÉTODOS ÁGEIS)",
           "periodo": "16/12 até 18/12",
@@ -1070,7 +1085,7 @@
           "data_fim_iso": "2027-01-13",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE CAMAPUA - EXTENSÃO",
+          "local": "SINDICATO RURAL DE CAMAPUÃ - PONTINHA DO COCHO",
           "status": "CONFIRMADO",
           "municipio_slug": "camapua",
           "link": "https://senarms.org.br/curso?curso=936",
@@ -1578,7 +1593,7 @@
           "data_fim_iso": "2026-12-10",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SEMCAS COXIM",
+          "local": "CRAS NOVA COXIM",
           "status": "CONFIRMADO",
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=732",
@@ -2452,6 +2467,21 @@
           "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ANDRADINA"
         },
         {
+          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS",
+          "periodo": "09/12 até 10/12",
+          "data_inicio": "09/12",
+          "data_fim": "10/12",
+          "data_inicio_iso": "2026-12-09",
+          "data_fim_iso": "2026-12-10",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "ASSENTAMENTO SANTA OLGA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nova-andradina",
+          "link": "https://senarms.org.br/curso?curso=858",
+          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ANDRADINA"
+        },
+        {
           "titulo": "CONFEITARIA BOLOS DECORADOS",
           "periodo": "09/12 até 10/12",
           "data_inicio": "09/12",
@@ -2494,21 +2524,6 @@
           "status": "CONFIRMADO",
           "municipio_slug": "nova-andradina",
           "link": "https://senarms.org.br/curso?curso=703",
-          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ANDRADINA"
-        },
-        {
-          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS",
-          "periodo": "10/12 até 11/12",
-          "data_inicio": "10/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-10",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "ASSENTAMENTO SANTA OLGA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "nova-andradina",
-          "link": "https://senarms.org.br/curso?curso=858",
           "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ANDRADINA"
         },
         {
@@ -2630,21 +2645,6 @@
           "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
         },
         {
-          "titulo": "MANUTENÇÃO PREVENTIVA DE TRATORES AGRÍCOLAS (PNEUS)",
-          "periodo": "16/12 até 18/12",
-          "data_inicio": "16/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-16",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "SINDICATO RURAL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "paranaiba",
-          "link": "https://senarms.org.br/curso?curso=575",
-          "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
-        },
-        {
           "titulo": "PRODUÇÃO DE PÃES ARTESANAIS",
           "periodo": "17/12 até 18/12",
           "data_inicio": "17/12",
@@ -2672,6 +2672,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "paranaiba",
           "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "12/01 até 14/01",
+          "data_inicio": "12/01",
+          "data_fim": "14/01",
+          "data_inicio_iso": "2027-01-12",
+          "data_fim_iso": "2027-01-14",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PARANAÍBA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "paranaiba",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
         }
       ]
