@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-07T15:00:25.507247+00:00",
+  "gerado_em": "2026-12-08T04:13:44.236735+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -445,36 +445,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "QUALIDADE DA SANGRIA",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "FAZENDA ECO FLORESTA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "aparecida-do-taboado",
-          "link": "https://senarms.org.br/curso?curso=669",
-          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
-        },
-        {
-          "titulo": "CONFEITARIA BOLOS DECORADOS",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "aparecida-do-taboado",
-          "link": "https://senarms.org.br/curso?curso=859",
-          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
-        },
-        {
           "titulo": "LIDERANÇA E TRABALHO EM EQUIPES DE ALTO DESEMPENHO (MÉTODOS ÁGEIS)",
           "periodo": "16/12 até 18/12",
           "data_inicio": "16/12",
@@ -673,7 +643,7 @@
           "data_fim_iso": "2026-12-18",
           "carga_horaria": 32,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE AQUIDAUANA",
+          "local": "NÚCLEO DE QUALIFICAÇÃO DE MÃO DE OBRA E GERAÇÃO DE EMPREGO E RENDA DE AQUIDAUANA",
           "status": "CONFIRMADO",
           "municipio_slug": "aquidauana",
           "link": "https://senarms.org.br/curso?curso=809",
@@ -1240,6 +1210,21 @@
           "municipio_slug": "cassilandia",
           "link": "https://senarms.org.br/curso?curso=795",
           "fonte": "https://senarms.org.br/municipios?municipio=CASSIL%C3%82NDIA"
+        },
+        {
+          "titulo": "ATENDIMENTO NO TURISMO RURAL",
+          "periodo": "22/01 até 22/01",
+          "data_inicio": "22/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-22",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CASSILÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "cassilandia",
+          "link": "https://senarms.org.br/curso?curso=909",
+          "fonte": "https://senarms.org.br/municipios?municipio=CASSIL%C3%82NDIA"
         }
       ]
     },
@@ -1339,21 +1324,6 @@
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
       "cursos": [
-        {
-          "titulo": "CONFEITARIA BOLOS DECORADOS",
-          "periodo": "08/12 até 11/12",
-          "data_inicio": "08/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE CORUMBÁ",
-          "status": "CONFIRMADO",
-          "municipio_slug": "corumba",
-          "link": "https://senarms.org.br/curso?curso=859",
-          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
-        },
         {
           "titulo": "PASSOS PARA O PRIMEIRO EMPREGO",
           "periodo": "09/12 até 10/12",
@@ -1458,6 +1428,21 @@
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=17",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO",
+          "periodo": "17/12 até 18/12",
+          "data_inicio": "17/12",
+          "data_fim": "18/12",
+          "data_inicio_iso": "2026-12-17",
+          "data_fim_iso": "2026-12-18",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "ASSISTÊNCIA SOCIAL (CRAS ALBUQUERQUE)",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=732",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
     },
@@ -1469,21 +1454,6 @@
       "regiao_soja": "Região Norte",
       "regiao_boi": "Região Norte",
       "cursos": [
-        {
-          "titulo": "PRIMEIROS SOCORROS",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE COSTA RICA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "costa-rica",
-          "link": "https://senarms.org.br/curso?curso=800",
-          "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
-        },
         {
           "titulo": "INFORMÁTICA INTERMEDIÁRIA",
           "periodo": "14/12 até 17/12",
@@ -1599,21 +1569,6 @@
       "regiao_soja": "Região Norte",
       "regiao_boi": "Região Norte",
       "cursos": [
-        {
-          "titulo": "OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA (DRONE) - MÓDULO I",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE COXIM",
-          "status": "CONFIRMADO",
-          "municipio_slug": "coxim",
-          "link": "https://senarms.org.br/curso?curso=503",
-          "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
-        },
         {
           "titulo": "PASSOS PARA O PRIMEIRO EMPREGO",
           "periodo": "09/12 até 10/12",
@@ -1771,6 +1726,21 @@
           "municipio_slug": "dourados",
           "link": "https://senarms.org.br/curso?curso=720",
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "22/01 até 23/01",
+          "data_inicio": "22/01",
+          "data_fim": "23/01",
+          "data_inicio_iso": "2027-01-22",
+          "data_fim_iso": "2027-01-23",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOURADOS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dourados",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
         }
       ]
     },
@@ -1808,21 +1778,6 @@
       "regiao_boi": "Região Sul",
       "cursos": [
         {
-          "titulo": "INFORMÁTICA BÁSICA",
-          "periodo": "08/12 até 11/12",
-          "data_inicio": "08/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE FATIMA DO SUL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "fatima-do-sul",
-          "link": "https://senarms.org.br/curso?curso=808",
-          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
-        },
-        {
           "titulo": "INFORMÁTICA INTERMEDIÁRIA",
           "periodo": "15/12 até 18/12",
           "data_inicio": "15/12",
@@ -1846,23 +1801,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": [
-        {
-          "titulo": "PRODUÇÃO ARTESANAL DE DERIVADOS DO LEITE",
-          "periodo": "08/12 até 10/12",
-          "data_inicio": "08/12",
-          "data_fim": "10/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-10",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE FIGUEIRÃO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "figueirao",
-          "link": "https://senarms.org.br/curso?curso=806",
-          "fonte": "https://senarms.org.br/municipios?municipio=FIGUEIR%C3%83O"
-        }
-      ]
+      "cursos": []
     },
     "gloria-de-dourados": {
       "nome": "Glória de Dourados",
@@ -1881,21 +1820,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "RELAÇÕES INTERPESSOAIS: CONEXÕES QUE TRANSFORMAM",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE GUIA LOPES DA LAGUNA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "guia-lopes-da-laguna",
-          "link": "https://senarms.org.br/curso?curso=609",
-          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
-        },
         {
           "titulo": "PRODUÇÃO ARTESANAL DE DERIVADOS DO LEITE",
           "periodo": "09/12 até 11/12",
@@ -2004,23 +1928,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": [
-        {
-          "titulo": "OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA (DRONE) - MÓDULO I",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE INOCÊNCIA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "inocencia",
-          "link": "https://senarms.org.br/curso?curso=503",
-          "fonte": "https://senarms.org.br/municipios?municipio=INOC%C3%8ANCIA"
-        }
-      ]
+      "cursos": []
     },
     "itapora": {
       "nome": "Itaporã",
@@ -2103,23 +2011,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": [
-        {
-          "titulo": "PRODUÇÃO ARTESANAL DE EMBUTIDOS E DEFUMADOS DE SUÍNOS",
-          "periodo": "08/12 até 11/12",
-          "data_inicio": "08/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "CLUBE DE LAÇO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "japora",
-          "link": "https://senarms.org.br/curso?curso=717",
-          "fonte": "https://senarms.org.br/municipios?municipio=JAPOR%C3%83"
-        }
-      ]
+      "cursos": []
     },
     "jaraguari": {
       "nome": "Jaraguari",
@@ -3073,23 +2965,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": [
-        {
-          "titulo": "CASQUEAMENTO E MANUTENÇÃO DE CASCOS DE EQUIDEOS",
-          "periodo": "08/12 até 09/12",
-          "data_inicio": "08/12",
-          "data_fim": "09/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-09",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE RIO NEGRO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "rio-negro",
-          "link": "https://senarms.org.br/curso?curso=580",
-          "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
-        }
-      ]
+      "cursos": []
     },
     "rio-verde-de-mato-grosso": {
       "nome": "Rio Verde de Mato Grosso",
@@ -3099,21 +2975,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "INFORMÁTICA BÁSICA",
-          "periodo": "08/12 até 11/12",
-          "data_inicio": "08/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "rio-verde-de-mato-grosso",
-          "link": "https://senarms.org.br/curso?curso=808",
-          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
-        },
         {
           "titulo": "INFORMÁTICA BÁSICA",
           "periodo": "14/12 até 17/12",
@@ -3495,23 +3356,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Região Centro",
       "regiao_boi": "Região Centro",
-      "cursos": [
-        {
-          "titulo": "INFORMÁTICA INTERMEDIÁRIA",
-          "periodo": "08/12 até 11/12",
-          "data_inicio": "08/12",
-          "data_fim": "11/12",
-          "data_inicio_iso": "2026-12-08",
-          "data_fim_iso": "2026-12-11",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE TERENOS",
-          "status": "CONFIRMADO",
-          "municipio_slug": "terenos",
-          "link": "https://senarms.org.br/curso?curso=809",
-          "fonte": "https://senarms.org.br/municipios?municipio=TERENOS"
-        }
-      ]
+      "cursos": []
     },
     "tres-lagoas": {
       "nome": "Três Lagoas",
@@ -3720,19 +3565,39 @@
   "cotacoes": {
     "soja": [
       {
-        "data": "04/12/2026",
+        "data": "07/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 383.64
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Região Oeste",
+        "valor": 375.45
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 378.72
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 379.82
+      },
+      {
+        "data": "07/12/2026",
         "praca": "Região Norte",
         "valor": 378.72
       },
       {
-        "data": "04/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 379.13
-      },
-      {
-        "data": "04/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
+        "data": "07/12/2026",
+        "praca": "Região Sul",
+        "valor": 383.64
       },
       {
         "data": "04/12/2026",
@@ -3741,7 +3606,37 @@
       },
       {
         "data": "04/12/2026",
+        "praca": "Região Oeste",
+        "valor": 375.45
+      },
+      {
+        "data": "04/12/2026",
         "praca": "Região Sul",
+        "valor": 383.64
+      },
+      {
+        "data": "04/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 379.13
+      },
+      {
+        "data": "04/12/2026",
+        "praca": "Região Norte",
+        "valor": 378.72
+      },
+      {
+        "data": "03/12/2026",
+        "praca": "Região Sul",
+        "valor": 378.72
+      },
+      {
+        "data": "03/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "03/12/2026",
+        "praca": "Região Sudeste",
         "valor": 383.64
       },
       {
@@ -3756,28 +3651,33 @@
       },
       {
         "data": "03/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "03/12/2026",
         "praca": "Região Oeste",
         "valor": 377.08
-      },
-      {
-        "data": "03/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
-      },
-      {
-        "data": "03/12/2026",
-        "praca": "Região Sul",
-        "valor": 378.72
       },
       {
         "data": "02/12/2026",
         "praca": "Região Sudeste",
         "valor": 383.64
+      },
+      {
+        "data": "02/12/2026",
+        "praca": "Região Norte",
+        "valor": 378.72
+      },
+      {
+        "data": "02/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 378.72
+      },
+      {
+        "data": "02/12/2026",
+        "praca": "Região Oeste",
+        "valor": 378.72
+      },
+      {
+        "data": "02/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
       },
       {
         "data": "02/12/2026",
@@ -3790,121 +3690,86 @@
         "valor": 379.95
       },
       {
-        "data": "02/12/2026",
-        "praca": "Região Oeste",
-        "valor": 378.72
-      },
-      {
-        "data": "02/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 378.72
-      },
-      {
-        "data": "02/12/2026",
-        "praca": "Região Norte",
-        "valor": 378.72
-      },
-      {
-        "data": "02/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Oeste",
-        "valor": 378.72
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Norte",
-        "valor": 378.72
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Sul",
-        "valor": 381.18
-      },
-      {
         "data": "01/12/2026",
         "praca": "Mato Grosso do Sul",
         "valor": 380.2
       },
       {
-        "data": "30/11/2026",
-        "praca": "Região Nordeste",
-        "valor": 378.72
-      },
-      {
-        "data": "30/11/2026",
+        "data": "01/12/2026",
         "praca": "Região Sul",
         "valor": 381.18
       },
       {
-        "data": "30/11/2026",
+        "data": "01/12/2026",
+        "praca": "Região Oeste",
+        "valor": 378.72
+      },
+      {
+        "data": "01/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 383.64
+      },
+      {
+        "data": "01/12/2026",
         "praca": "Região Centro",
         "valor": 378.72
       },
       {
-        "data": "30/11/2026",
-        "praca": "Região Oeste",
-        "valor": 377.08
-      },
-      {
-        "data": "30/11/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 378.86
-      },
-      {
-        "data": "30/11/2026",
+        "data": "01/12/2026",
         "praca": "Região Norte",
-        "valor": 373.81
-      },
-      {
-        "data": "30/11/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
+        "valor": 378.72
       }
     ],
     "milho": [
       {
-        "data": "03/12/2026",
-        "praca": "Sidrolândia",
-        "valor": 151.0
+        "data": "07/12/2026",
+        "praca": "Campo Grande",
+        "valor": 153.0
       },
       {
-        "data": "03/12/2026",
-        "praca": "Dourados",
-        "valor": 152.0
+        "data": "07/12/2026",
+        "praca": "Sonora",
+        "valor": 147.0
       },
       {
-        "data": "03/12/2026",
-        "praca": "Maracaju",
-        "valor": 151.0
-      },
-      {
-        "data": "03/12/2026",
+        "data": "07/12/2026",
         "praca": "Mato Grosso do Sul",
-        "valor": 150.19
+        "valor": 150.07
       },
       {
-        "data": "03/12/2026",
+        "data": "07/12/2026",
+        "praca": "Dourados",
+        "valor": 151.5
+      },
+      {
+        "data": "07/12/2026",
         "praca": "São Gabriel do Oeste",
-        "valor": 149.0
+        "valor": 148.5
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 149.5
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Sidrolândia",
+        "valor": 150.5
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Maracaju",
+        "valor": 150.5
       },
       {
         "data": "03/12/2026",
         "praca": "Sonora",
         "valor": 147.0
+      },
+      {
+        "data": "03/12/2026",
+        "praca": "Sidrolândia",
+        "valor": 151.0
       },
       {
         "data": "03/12/2026",
@@ -3913,8 +3778,8 @@
       },
       {
         "data": "03/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 150.5
+        "praca": "São Gabriel do Oeste",
+        "valor": 149.0
       },
       {
         "data": "03/12/2026",
@@ -3922,66 +3787,66 @@
         "valor": 147.0
       },
       {
-        "data": "01/12/2026",
-        "praca": "Dourados",
+        "data": "03/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 150.5
+      },
+      {
+        "data": "03/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 150.19
+      },
+      {
+        "data": "03/12/2026",
+        "praca": "Maracaju",
         "valor": 151.0
       },
       {
-        "data": "01/12/2026",
-        "praca": "Sidrolândia",
-        "valor": 150.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Sonora",
-        "valor": 147.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Chapadão do Sul",
-        "valor": 148.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 149.5
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Campo Grande",
-        "valor": 159.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "São Gabriel do Oeste",
-        "valor": 148.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Maracaju",
-        "valor": 150.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 150.31
+        "data": "03/12/2026",
+        "praca": "Dourados",
+        "valor": 152.0
       }
     ],
     "boi": [
       {
-        "data": "04/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 360.69
+        "data": "07/12/2026",
+        "praca": "Região Norte",
+        "valor": 363.97
       },
       {
-        "data": "04/12/2026",
+        "data": "07/12/2026",
         "praca": "Região Centro",
         "valor": 359.05
       },
       {
-        "data": "04/12/2026",
-        "praca": "Região Norte",
+        "data": "07/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Região Sudeste",
         "valor": 363.97
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Região Sul",
+        "valor": 363.97
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 354.13
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 50.71
+      },
+      {
+        "data": "04/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 360.69
       },
       {
         "data": "04/12/2026",
@@ -3990,17 +3855,22 @@
       },
       {
         "data": "04/12/2026",
+        "praca": "Região Centro",
+        "valor": 359.05
+      },
+      {
+        "data": "04/12/2026",
+        "praca": "Região Norte",
+        "valor": 363.97
+      },
+      {
+        "data": "04/12/2026",
         "praca": "Região Sul",
         "valor": 363.97
       },
       {
         "data": "03/12/2026",
         "praca": "Região Oeste",
-        "valor": 359.05
-      },
-      {
-        "data": "03/12/2026",
-        "praca": "Região Sul",
         "valor": 359.05
       },
       {
@@ -4015,13 +3885,13 @@
       },
       {
         "data": "03/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 50.71
+        "praca": "Região Sul",
+        "valor": 359.05
       },
       {
-        "data": "02/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
+        "data": "03/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 50.71
       },
       {
         "data": "02/12/2026",
@@ -4030,8 +3900,18 @@
       },
       {
         "data": "02/12/2026",
-        "praca": "Região Oeste",
-        "valor": 359.05
+        "praca": "Região Sul",
+        "valor": 361.51
+      },
+      {
+        "data": "02/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 363.97
+      },
+      {
+        "data": "02/12/2026",
+        "praca": "Região Norte",
+        "valor": 363.97
       },
       {
         "data": "02/12/2026",
@@ -4040,61 +3920,51 @@
       },
       {
         "data": "02/12/2026",
-        "praca": "Região Norte",
-        "valor": 363.97
-      },
-      {
-        "data": "02/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Norte",
-        "valor": 363.97
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Centro",
-        "valor": 359.05
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 50.71
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "01/12/2026",
         "praca": "Região Oeste",
         "valor": 359.05
       },
       {
         "data": "01/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
-      },
-      {
-        "data": "30/11/2026",
         "praca": "Região Sudeste",
         "valor": 363.97
       },
       {
-        "data": "30/11/2026",
+        "data": "01/12/2026",
         "praca": "Região Norte",
-        "valor": 359.05
+        "valor": 363.97
       },
       {
-        "data": "03/12/2026",
+        "data": "07/12/2026",
+        "praca": "Sidrolândia",
+        "valor": 49.0
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Dourados",
+        "valor": 52.0
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Maracaju",
+        "valor": 52.0
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 50.5
+      },
+      {
+        "data": "07/12/2026",
+        "praca": "Campo Grande",
+        "valor": 49.0
+      },
+      {
+        "data": "07/12/2026",
         "praca": "Chapadão do Sul",
         "valor": 53.0
       },
       {
-        "data": "03/12/2026",
+        "data": "07/12/2026",
         "praca": "São Gabriel do Oeste",
         "valor": 49.5
       },
@@ -4110,51 +3980,26 @@
       },
       {
         "data": "03/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 50.5
-      },
-      {
-        "data": "03/12/2026",
-        "praca": "Campo Grande",
-        "valor": 49.0
-      },
-      {
-        "data": "03/12/2026",
         "praca": "Sidrolândia",
         "valor": 49.0
       },
       {
-        "data": "01/12/2026",
-        "praca": "Sidrolândia",
-        "valor": 49.0
-      },
-      {
-        "data": "01/12/2026",
+        "data": "03/12/2026",
         "praca": "São Gabriel do Oeste",
         "valor": 49.5
       },
       {
-        "data": "01/12/2026",
-        "praca": "Dourados",
-        "valor": 52.0
-      },
-      {
-        "data": "01/12/2026",
-        "praca": "Maracaju",
-        "valor": 52.0
-      },
-      {
-        "data": "01/12/2026",
+        "data": "03/12/2026",
         "praca": "Campo Grande",
         "valor": 49.0
       },
       {
-        "data": "01/12/2026",
+        "data": "03/12/2026",
         "praca": "Ponta Porã",
         "valor": 50.5
       },
       {
-        "data": "01/12/2026",
+        "data": "03/12/2026",
         "praca": "Chapadão do Sul",
         "valor": 53.0
       }
@@ -4298,9 +4143,12 @@
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
     "Nenhum curso vigente na página do SENAR para Deodápolis.",
     "Nenhum curso vigente na página do SENAR para Douradina.",
+    "Nenhum curso vigente na página do SENAR para Figueirão.",
     "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
     "Nenhum curso vigente na página do SENAR para Iguatemi.",
+    "Nenhum curso vigente na página do SENAR para Inocência.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
+    "Nenhum curso vigente na página do SENAR para Japorã.",
     "Nenhum curso vigente na página do SENAR para Jardim.",
     "Nenhum curso vigente na página do SENAR para Jateí.",
     "Nenhum curso vigente na página do SENAR para Juti.",
@@ -4311,9 +4159,11 @@
     "Nenhum curso vigente na página do SENAR para Paranhos.",
     "Nenhum curso vigente na página do SENAR para Pedro Gomes.",
     "Nenhum curso vigente na página do SENAR para Ribas do Rio Pardo.",
+    "Nenhum curso vigente na página do SENAR para Rio Negro.",
     "Nenhum curso vigente na página do SENAR para Rochedo.",
     "Nenhum curso vigente na página do SENAR para Sete Quedas.",
-    "Nenhum curso vigente na página do SENAR para Taquarussu."
+    "Nenhum curso vigente na página do SENAR para Taquarussu.",
+    "Nenhum curso vigente na página do SENAR para Terenos."
   ],
   "divulgacoes": [
     {
