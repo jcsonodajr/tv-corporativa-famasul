@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-12T23:57:25.373822+00:00",
+  "gerado_em": "2026-12-13T13:09:02.950139+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -139,6 +139,21 @@
           "municipio_slug": "amambai",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
+        },
+        {
+          "titulo": "ACESSO A MERCADOS PÚBLICOS E PRIVADOS",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AMAMBAI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "amambai",
+          "link": "https://senarms.org.br/curso?curso=581",
+          "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
         }
       ]
     },
@@ -238,6 +253,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "anastacio",
           "link": "https://senarms.org.br/curso?curso=941",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANAST%C3%81CIO"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "CENTRO DE QUALIFICAÇÃO PROFICIONALIZANTE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "anastacio",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=ANAST%C3%81CIO"
         }
       ]
@@ -842,6 +872,21 @@
           "municipio_slug": "bataguassu",
           "link": "https://senarms.org.br/curso?curso=731",
           "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
+        },
+        {
+          "titulo": "LIDERANÇA E TRABALHO EM EQUIPES DE ALTO DESEMPENHO (MÉTODOS ÁGEIS)",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAGUASSU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataguassu",
+          "link": "https://senarms.org.br/curso?curso=797",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
         }
       ]
     },
@@ -852,7 +897,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "27/01 até 28/01",
+          "data_inicio": "27/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAYPORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataypora",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAYPOR%C3%83"
+        }
+      ]
     },
     "bela-vista": {
       "nome": "Bela Vista",
@@ -1221,6 +1282,21 @@
           "municipio_slug": "campo-grande",
           "link": "https://senarms.org.br/curso?curso=937",
           "fonte": "https://senarms.org.br/municipios?municipio=CAMPO+GRANDE"
+        },
+        {
+          "titulo": "ADMINISTRAÇÃO DA EMPRESA RURAL",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CAMPO GRANDE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "campo-grande",
+          "link": "https://senarms.org.br/curso?curso=746",
+          "fonte": "https://senarms.org.br/municipios?municipio=CAMPO+GRANDE"
         }
       ]
     },
@@ -1415,6 +1491,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "chapadao-do-sul",
           "link": "https://senarms.org.br/curso?curso=798",
+          "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
+        },
+        {
+          "titulo": "PROGRAMA INCLUSÃO DIGITAL RURAL",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CHAPADÃO DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "chapadao-do-sul",
+          "link": "https://senarms.org.br/curso?curso=1030",
           "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
         }
       ]
@@ -1719,6 +1810,21 @@
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=928",
           "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
+        },
+        {
+          "titulo": "OPERAÇÃO E MANUTENÇÃO DE MOTOSSERRA",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "47º BATALHÃO DE INFANTARIA (47º BI)",
+          "status": "CONFIRMADO",
+          "municipio_slug": "coxim",
+          "link": "https://senarms.org.br/curso?curso=570",
+          "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
         }
       ]
     },
@@ -1877,6 +1983,21 @@
           "municipio_slug": "dourados",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
+        },
+        {
+          "titulo": "PREVENÇÃO A ACIDENTES COM ANIMAIS PEÇONHENTOS NO MEIO RURAL",
+          "periodo": "27/01 até 27/01",
+          "data_inicio": "27/01",
+          "data_fim": "27/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-27",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "ANDERSON MANOEL JUNIOR",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dourados",
+          "link": "https://senarms.org.br/curso?curso=910",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
         }
       ]
     },
@@ -1956,6 +2077,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "fatima-do-sul",
           "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE FÁTIMA DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "fatima-do-sul",
+          "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
         }
       ]
@@ -2089,6 +2225,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "guia-lopes-da-laguna",
           "link": "https://senarms.org.br/curso?curso=861",
+          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE GUIA LOPES DA LAGUNA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "guia-lopes-da-laguna",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
         }
       ]
@@ -2719,6 +2870,21 @@
           "municipio_slug": "nioaque",
           "link": "https://senarms.org.br/curso?curso=953",
           "fonte": "https://senarms.org.br/municipios?municipio=NIOAQUE"
+        },
+        {
+          "titulo": "CULINÁRIA REGIONAL SUL-MATOGROSSENSE",
+          "periodo": "27/01 até 28/01",
+          "data_inicio": "27/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "9° GAC - EXÉRCITO BRASILEIRO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nioaque",
+          "link": "https://senarms.org.br/curso?curso=861",
+          "fonte": "https://senarms.org.br/municipios?municipio=NIOAQUE"
         }
       ]
     },
@@ -3195,6 +3361,21 @@
           "municipio_slug": "porto-murtinho",
           "link": "https://senarms.org.br/curso?curso=937",
           "fonte": "https://senarms.org.br/municipios?municipio=PORTO+MURTINHO"
+        },
+        {
+          "titulo": "ATENDIMENTO NO TURISMO RURAL",
+          "periodo": "27/01 até 27/01",
+          "data_inicio": "27/01",
+          "data_fim": "27/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-27",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "CASA DE QUALIFICAÇÃO EX GOV. FERNANDO CRREA DA COSTA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "porto-murtinho",
+          "link": "https://senarms.org.br/curso?curso=909",
+          "fonte": "https://senarms.org.br/municipios?municipio=PORTO+MURTINHO"
         }
       ]
     },
@@ -3228,6 +3409,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "rio-brilhante",
           "link": "https://senarms.org.br/curso?curso=796",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+BRILHANTE"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "CAPELA SÃO FRANCISCO -IGREJA CATOLICA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-brilhante",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+BRILHANTE"
         }
       ]
@@ -3418,7 +3614,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "OPERADOR DE PÁ CARREGADEIRA (LINHA AMARELA) - 2027",
+          "periodo": "27/01 até 29/01",
+          "data_inicio": "27/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SANTA RITA DO PARDO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "santa-rita-do-pardo",
+          "link": "https://senarms.org.br/curso?curso=915",
+          "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
+        }
+      ]
     },
     "sao-gabriel-do-oeste": {
       "nome": "São Gabriel do Oeste",
@@ -4678,7 +4890,6 @@
     "Nenhum curso vigente na página do SENAR para Alcinópolis.",
     "Nenhum curso vigente na página do SENAR para Anaurilândia.",
     "Nenhum curso vigente na página do SENAR para Aral Moreira.",
-    "Nenhum curso vigente na página do SENAR para Batayporã.",
     "Nenhum curso vigente na página do SENAR para Corguinho.",
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
     "Nenhum curso vigente na página do SENAR para Deodápolis.",
@@ -4697,7 +4908,6 @@
     "Nenhum curso vigente na página do SENAR para Pedro Gomes.",
     "Nenhum curso vigente na página do SENAR para Ribas do Rio Pardo.",
     "Nenhum curso vigente na página do SENAR para Rochedo.",
-    "Nenhum curso vigente na página do SENAR para Santa Rita do Pardo.",
     "Nenhum curso vigente na página do SENAR para Sete Quedas."
   ],
   "divulgacoes": [
