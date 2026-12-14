@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-14T04:57:51.863584+00:00",
+  "gerado_em": "2026-12-14T22:16:55.149156+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -16,21 +16,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "NR 31.7 - PREVENÇÃO DE ACIDENTES COM DEFENSIVOS AGRICOLAS, ADITIVOS, ADJUVANTES E SIMILARES",
-          "periodo": "15/12 até 17/12",
-          "data_inicio": "15/12",
-          "data_fim": "17/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-17",
-          "carga_horaria": 20,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE ÁGUA CLARA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "agua-clara",
-          "link": "https://senarms.org.br/curso?curso=663",
-          "fonte": "https://senarms.org.br/municipios?municipio=%C3%81GUA+CLARA"
-        },
         {
           "titulo": "BOAS PRÁTICAS PARA SERVIÇOS DE ALIMENTAÇÃO",
           "periodo": "16/12 até 16/12",
@@ -95,21 +80,6 @@
       "regiao_soja": "Região Sul",
       "regiao_boi": "Região Sul",
       "cursos": [
-        {
-          "titulo": "RELAÇÕES INTERPESSOAIS: CONEXÕES QUE TRANSFORMAM",
-          "periodo": "15/12 até 16/12",
-          "data_inicio": "15/12",
-          "data_fim": "16/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-16",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE AMAMBAI",
-          "status": "CONFIRMADO",
-          "municipio_slug": "amambai",
-          "link": "https://senarms.org.br/curso?curso=609",
-          "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
-        },
         {
           "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
           "periodo": "19/01 até 20/01",
@@ -658,7 +628,7 @@
           "data_fim_iso": "2026-12-18",
           "carga_horaria": 24,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE AQUIDAUANA",
+          "local": "ASSOCIAÇÃO BOM SAMARITANO - LAR BETÂNIA MASCULINO",
           "status": "CONFIRMADO",
           "municipio_slug": "aquidauana",
           "link": "https://senarms.org.br/curso?curso=712",
@@ -829,6 +799,21 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "11/01 até 14/01",
+          "data_inicio": "11/01",
+          "data_fim": "14/01",
+          "data_inicio_iso": "2027-01-11",
+          "data_fim_iso": "2027-01-14",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAGUASSU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataguassu",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
+        },
+        {
           "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
           "periodo": "13/01 até 14/01",
           "data_inicio": "13/01",
@@ -926,6 +911,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "bataypora",
           "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAYPOR%C3%83"
+        },
+        {
+          "titulo": "ATENDIMENTO, COMERCIALIZAÇÃO E MERCADO RURAL",
+          "periodo": "27/01 até 28/01",
+          "data_inicio": "27/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAYPORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataypora",
+          "link": "https://senarms.org.br/curso?curso=840",
           "fonte": "https://senarms.org.br/municipios?municipio=BATAYPOR%C3%83"
         }
       ]
@@ -1145,6 +1145,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "brasilandia",
           "link": "https://senarms.org.br/curso?curso=485",
+          "fonte": "https://senarms.org.br/municipios?municipio=BRASIL%C3%82NDIA"
+        },
+        {
+          "titulo": "NR 31.6 - UTILIZAÇÃO CORRETA DE EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL",
+          "periodo": "25/01 até 25/01",
+          "data_inicio": "25/01",
+          "data_fim": "25/01",
+          "data_inicio_iso": "2027-01-25",
+          "data_fim_iso": "2027-01-25",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BRASILÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "brasilandia",
+          "link": "https://senarms.org.br/curso?curso=799",
           "fonte": "https://senarms.org.br/municipios?municipio=BRASIL%C3%82NDIA"
         }
       ]
@@ -1500,7 +1515,7 @@
           "data_fim_iso": "2027-01-29",
           "carga_horaria": 24,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE CHAPADÃO DO SUL",
+          "local": "IACO AGRCOLA",
           "status": "CONFIRMADO",
           "municipio_slug": "chapadao-do-sul",
           "link": "https://senarms.org.br/curso?curso=1030",
@@ -1534,21 +1549,6 @@
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
       "cursos": [
-        {
-          "titulo": "COMUNICAÇÃO NÃO-VIOLENTA ATRAVÉS DA INTELIGÊNCIA EMOCIONAL",
-          "periodo": "15/12 até 16/12",
-          "data_inicio": "15/12",
-          "data_fim": "16/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-16",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE CORUMBÁ",
-          "status": "CONFIRMADO",
-          "municipio_slug": "corumba",
-          "link": "https://senarms.org.br/curso?curso=796",
-          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
-        },
         {
           "titulo": "PASSOS PARA O PRIMEIRO EMPREGO",
           "periodo": "17/12 até 18/12",
@@ -1592,21 +1592,6 @@
           "status": "CONFIRMADO",
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=796",
-          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
-        },
-        {
-          "titulo": "CONFEITARIA BOLOS DECORADOS",
-          "periodo": "17/12 até 17/12",
-          "data_inicio": "17/12",
-          "data_fim": "17/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-17",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE CORUMBÁ",
-          "status": "CONFIRMADO",
-          "municipio_slug": "corumba",
-          "link": "https://senarms.org.br/curso?curso=859",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
@@ -1834,6 +1819,21 @@
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
         },
         {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "12/01 até 15/01",
+          "data_inicio": "12/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-12",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOURADOS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dourados",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
+        },
+        {
           "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
           "periodo": "14/01 até 15/01",
           "data_inicio": "14/01",
@@ -1876,6 +1876,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "dourados",
           "link": "https://senarms.org.br/curso?curso=928",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "21/01 até 23/01",
+          "data_inicio": "21/01",
+          "data_fim": "23/01",
+          "data_inicio_iso": "2027-01-21",
+          "data_fim_iso": "2027-01-23",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOURADOS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dourados",
+          "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADOS"
         },
         {
@@ -1952,7 +1967,7 @@
           "data_fim_iso": "2026-12-18",
           "carga_horaria": 32,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE FATIMA DO SUL",
+          "local": "SINDICATO RURAL DE FÁTIMA DO SUL",
           "status": "CONFIRMADO",
           "municipio_slug": "fatima-do-sul",
           "link": "https://senarms.org.br/curso?curso=809",
@@ -1971,6 +1986,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "fatima-do-sul",
           "link": "https://senarms.org.br/curso?curso=809",
+          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO - 2027",
+          "periodo": "21/01 até 22/01",
+          "data_inicio": "21/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-21",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "CRAS- CENTRO DE REFERENCIA A ASSISTENCIA SOCIAL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "fatima-do-sul",
+          "link": "https://senarms.org.br/curso?curso=991",
           "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
         },
         {
@@ -2147,6 +2177,51 @@
       "regiao_boi": "Região Sul",
       "cursos": [
         {
+          "titulo": "COSTURA CRIATIVA COM PRODUÇÃO DE PEÇAS UTILITÁRIAS",
+          "periodo": "11/01 até 15/01",
+          "data_inicio": "11/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-11",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 40,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE IGUATEMI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "iguatemi",
+          "link": "https://senarms.org.br/curso?curso=894",
+          "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
+        },
+        {
+          "titulo": "PRODUÇÃO DE DERIVADOS DA SOJA",
+          "periodo": "13/01 até 14/01",
+          "data_inicio": "13/01",
+          "data_fim": "14/01",
+          "data_inicio_iso": "2027-01-13",
+          "data_fim_iso": "2027-01-14",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE IGUATEMI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "iguatemi",
+          "link": "https://senarms.org.br/curso?curso=633",
+          "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
+        },
+        {
+          "titulo": "FABRICAÇÃO ARTESANAL DE MASSAS FRESCAS E PIZZAS",
+          "periodo": "25/01 até 26/01",
+          "data_inicio": "25/01",
+          "data_fim": "26/01",
+          "data_inicio_iso": "2027-01-25",
+          "data_fim_iso": "2027-01-26",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE IGUATEMI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "iguatemi",
+          "link": "https://senarms.org.br/curso?curso=896",
+          "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
+        },
+        {
           "titulo": "ARTESANATO CROCHÊ EM BARBANTE - 2027",
           "periodo": "25/01 até 28/01",
           "data_inicio": "25/01",
@@ -2210,7 +2285,23 @@
       "praca_vaca": "Dourados",
       "regiao_soja": "Região Sul",
       "regiao_boi": "Região Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "19/01 até 28/01",
+          "data_inicio": "19/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ITAPORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "itapora",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=ITAPOR%C3%83"
+        }
+      ]
     },
     "itaquirai": {
       "nome": "Itaquiraí",
@@ -2242,6 +2333,36 @@
           "status": "CONFIRMADO",
           "municipio_slug": "ivinhema",
           "link": "https://senarms.org.br/curso?curso=795",
+          "fonte": "https://senarms.org.br/municipios?municipio=IVINHEMA"
+        },
+        {
+          "titulo": "CONFECÇÃO DE TRALHAS DE CABEÇA PARA EQUINOS (MATERIAL SINTÉTICO) - MÓDULO II - 2027",
+          "periodo": "11/01 até 15/01",
+          "data_inicio": "11/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-11",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 40,
+          "vagas": 10,
+          "local": "PARQUE DE EXPOSIÇÕES LYDIA CALABRETTA MASSI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ivinhema",
+          "link": "https://senarms.org.br/curso?curso=958",
+          "fonte": "https://senarms.org.br/municipios?municipio=IVINHEMA"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "14/01 até 16/01",
+          "data_inicio": "14/01",
+          "data_fim": "16/01",
+          "data_inicio_iso": "2027-01-14",
+          "data_fim_iso": "2027-01-16",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE IVINHEMA E NOVO HORIZONTE DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ivinhema",
+          "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=IVINHEMA"
         },
         {
@@ -2416,6 +2537,21 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "12/01 até 15/01",
+          "data_inicio": "12/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-12",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "laguna-carapa",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=LAGUNA+CARAP%C3%83"
+        },
+        {
           "titulo": "EXCEL BÁSICO",
           "periodo": "18/01 até 20/01",
           "data_inicio": "18/01",
@@ -2494,7 +2630,7 @@
           "data_fim_iso": "2027-01-22",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE MARACAJU",
+          "local": "FAZENDA AGUA PARADA",
           "status": "CONFIRMADO",
           "municipio_slug": "maracaju",
           "link": "https://senarms.org.br/curso?curso=485",
@@ -2525,6 +2661,21 @@
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
       "cursos": [
+        {
+          "titulo": "OPERADOR DE COLHEITADEIRA DE SOJA",
+          "periodo": "15/12 até 17/12",
+          "data_inicio": "15/12",
+          "data_fim": "17/12",
+          "data_inicio_iso": "2026-12-15",
+          "data_fim_iso": "2026-12-17",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "ESTÂNCIA NANI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "miranda",
+          "link": "https://senarms.org.br/curso?curso=234",
+          "fonte": "https://senarms.org.br/municipios?municipio=MIRANDA"
+        },
         {
           "titulo": "MANUTENÇÃO PREVENTIVA DE TRATORES AGRÍCOLAS (PNEUS)",
           "periodo": "16/12 até 18/12",
@@ -2628,21 +2779,6 @@
           "status": "CONFIRMADO",
           "municipio_slug": "miranda",
           "link": "https://senarms.org.br/curso?curso=999",
-          "fonte": "https://senarms.org.br/municipios?municipio=MIRANDA"
-        },
-        {
-          "titulo": "IMPLANTAÇÃO E MANEJO BÁSICO DE HORTA - 2027",
-          "periodo": "20/01 até 22/01",
-          "data_inicio": "20/01",
-          "data_fim": "22/01",
-          "data_inicio_iso": "2027-01-20",
-          "data_fim_iso": "2027-01-22",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "APAB- ASSENTAMENTO BANDEIRANTES",
-          "status": "CONFIRMADO",
-          "municipio_slug": "miranda",
-          "link": "https://senarms.org.br/curso?curso=987",
           "fonte": "https://senarms.org.br/municipios?municipio=MIRANDA"
         }
       ]
@@ -2826,6 +2962,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "nova-andradina",
           "link": "https://senarms.org.br/curso?curso=946",
+          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ANDRADINA"
+        },
+        {
+          "titulo": "PROCESSAMENTO DO TOMATE - 2027",
+          "periodo": "21/01 até 22/01",
+          "data_inicio": "21/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-21",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE NOVA ANDRADINA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nova-andradina",
+          "link": "https://senarms.org.br/curso?curso=988",
           "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ANDRADINA"
         },
         {
@@ -3065,6 +3216,21 @@
       "regiao_boi": "Região Sul",
       "cursos": [
         {
+          "titulo": "OPERADOR DE CAMINHÃO GUINDAUTO (MUNCK)",
+          "periodo": "15/12 até 17/12",
+          "data_inicio": "15/12",
+          "data_fim": "17/12",
+          "data_inicio_iso": "2026-12-15",
+          "data_fim_iso": "2026-12-17",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "FAZENDA SANTA VIRGINIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ponta-pora",
+          "link": "https://senarms.org.br/curso?curso=413",
+          "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
+        },
+        {
           "titulo": "OPERADOR DE EMPILHADEIRA - 2027",
           "periodo": "11/01 até 13/01",
           "data_inicio": "11/01",
@@ -3149,6 +3315,21 @@
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
       "cursos": [
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "12/01 até 15/01",
+          "data_inicio": "12/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-12",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PORTO MURTINHO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "porto-murtinho",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=PORTO+MURTINHO"
+        },
         {
           "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
           "periodo": "19/01 até 20/01",
@@ -3284,6 +3465,21 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "11/01 até 13/01",
+          "data_inicio": "11/01",
+          "data_fim": "13/01",
+          "data_inicio_iso": "2027-01-11",
+          "data_fim_iso": "2027-01-13",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO NEGRO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-negro",
+          "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
+        },
+        {
           "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
           "periodo": "14/01 até 15/01",
           "data_inicio": "14/01",
@@ -3332,7 +3528,7 @@
           "data_fim_iso": "2026-12-18",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
+          "local": "CENTRO DE ATENÇÃO PSICOSSOCIAL 1",
           "status": "CONFIRMADO",
           "municipio_slug": "rio-verde-de-mato-grosso",
           "link": "https://senarms.org.br/curso?curso=773",
@@ -3351,6 +3547,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "rio-verde-de-mato-grosso",
           "link": "https://senarms.org.br/curso?curso=675",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
+        },
+        {
+          "titulo": "EQUIDEOCULTURA - ADESTRAMENTO (RÉDEAS)",
+          "periodo": "11/01 até 15/01",
+          "data_inicio": "11/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-11",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 40,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-verde-de-mato-grosso",
+          "link": "https://senarms.org.br/curso?curso=690",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
         },
         {
@@ -3867,6 +4078,21 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "19/01 até 22/01",
+          "data_inicio": "19/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-19",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TRÊS LAGOAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tres-lagoas",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
+        },
+        {
           "titulo": "EXCEL BÁSICO",
           "periodo": "20/01 até 22/01",
           "data_inicio": "20/01",
@@ -3909,6 +4135,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "tres-lagoas",
           "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
+        },
+        {
+          "titulo": "EQUIDEOCULTURA - ADESTRAMENTO (RÉDEAS)",
+          "periodo": "26/01 até 30/01",
+          "data_inicio": "26/01",
+          "data_fim": "30/01",
+          "data_inicio_iso": "2027-01-26",
+          "data_fim_iso": "2027-01-30",
+          "carga_horaria": 40,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TRÊS LAGOAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tres-lagoas",
+          "link": "https://senarms.org.br/curso?curso=690",
           "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
         }
       ]
@@ -4004,6 +4245,15 @@
     ],
     "noticias": [
       {
+        "titulo": "Pela quarta vez, Senar/MS está entre as melhores gestões de Mato Grosso do Sul",
+        "link": "https://portal.sistemafamasul.com.br/noticias/pela-quarta-vez-senarms-est%C3%A1-entre-melhores-gest%C3%B5es-de-mato-grosso-do-sul",
+        "imagem": "https://portal.sistemafamasul.com.br/sites/default/files/blog/capa%20MS%20Competitvo_0.JPG",
+        "resumo": "O propósito de transformar vidas por meio do Agro, que leva conhecimento e cuidado às famílias do campo em Mato Grosso do Sul, ganhou mais um reconhecimento na última sexta-feira (11), em Campo Grande.",
+        "fonte": "Sistema FAMASUL",
+        "data": "14/12/2026",
+        "qr": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27265%27%20height%3D%27265%27%20class%3D%27segno%27%3E%3Cg%20transform%3D%27scale%285%29%27%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%200h53v53h-53z%27%2F%3E%3Cpath%20class%3D%27qrline%27%20stroke%3D%27%23000%27%20d%3D%27M2%202.5h7m1%200h4m3%200h1m2%200h1m2%200h1m1%200h1m1%200h3m2%200h1m1%200h1m3%200h1m3%200h1m1%200h7m-49%201h1m5%200h1m4%200h2m3%200h1m5%200h2m2%200h1m2%200h4m3%200h1m1%200h3m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m3%200h3m2%200h1m6%200h1m1%200h3m1%200h4m1%200h1m2%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h4m3%200h1m1%200h3m2%200h2m1%200h1m2%200h1m2%200h1m5%200h1m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m2%200h1m1%200h1m1%200h2m1%200h2m1%200h6m1%200h2m1%200h2m1%200h1m6%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h2m4%200h3m1%200h3m3%200h2m4%200h1m1%200h2m2%200h1m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h1m1%200h1m1%200h2m1%200h2m1%200h1m3%200h1m3%200h2m4%200h6m-38%201h1m3%200h1m1%200h3m2%200h3m2%200h3m3%200h6m1%200h2m1%200h2m1%200h2m1%200h1m1%200h6m2%200h1m-48%201h1m3%200h1m1%200h1m2%200h1m2%200h1m1%200h2m3%200h5m1%200h1m1%200h4m1%200h1m1%200h2m1%200h2m1%200h2m2%200h1m1%200h1m-47%201h7m1%200h5m1%200h5m2%200h2m2%200h1m3%200h2m6%200h3m1%200h1m3%200h1m-46%201h1m1%200h1m1%200h1m3%200h2m3%200h4m4%200h3m4%200h1m2%200h3m1%200h3m1%200h3m1%200h1m1%200h1m1%200h1m-49%201h1m1%200h1m1%200h5m2%200h1m3%200h1m2%200h3m1%200h1m1%200h1m1%200h2m1%200h1m2%200h1m1%200h3m1%200h1m1%200h1m3%200h1m2%200h1m-46%201h4m2%200h1m1%200h3m1%200h2m5%200h3m2%200h5m1%200h2m4%200h1m3%200h1m1%200h4m-48%201h5m1%200h1m1%200h3m1%200h2m1%200h1m1%200h2m1%200h2m1%200h1m1%200h4m1%200h4m2%200h1m1%200h1m1%200h4m2%200h1m-46%201h3m1%200h1m1%200h1m2%200h2m1%200h2m2%200h1m1%200h2m2%200h2m2%200h2m1%200h1m4%200h1m1%200h2m1%200h2m2%200h1m1%200h2m-46%201h2m2%200h1m2%200h1m3%200h3m1%200h3m4%200h2m1%200h2m5%200h1m1%200h1m3%200h3m1%200h1m1%200h1m-46%201h3m1%200h1m2%200h1m3%200h5m1%200h1m1%200h4m1%200h2m1%200h2m1%200h1m1%200h2m1%200h4m1%200h2m1%200h2m-46%201h1m2%200h1m2%200h1m1%200h3m5%200h2m1%200h1m2%200h2m1%200h2m2%200h1m1%200h4m1%200h1m1%200h3m1%200h1m1%200h4m-48%201h1m1%200h2m1%200h1m1%200h3m1%200h3m5%200h9m4%200h2m1%200h2m2%200h2m1%200h3m1%200h1m1%200h1m-48%201h1m1%200h1m2%200h6m1%200h1m2%200h1m1%200h3m1%200h4m6%200h2m1%200h3m2%200h1m2%200h5m-48%201h2m1%200h2m4%200h2m2%200h1m1%200h1m2%200h1m1%200h2m1%200h1m3%200h4m2%200h1m2%200h1m1%200h2m1%200h2m2%200h1m-46%201h1m3%200h5m2%200h1m2%200h1m3%200h2m1%200h11m3%200h13m-45%201h2m3%200h1m1%200h3m1%200h6m2%200h1m3%200h2m1%200h6m1%200h5m3%200h1m1%200h1m1%200h1m-46%201h2m1%200h1m1%200h2m1%200h2m2%200h5m2%200h1m1%200h1m1%200h2m4%200h1m1%200h5m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m-47%201h3m3%200h1m1%200h1m1%200h3m1%200h1m2%200h4m3%200h2m2%200h1m1%200h2m1%200h2m1%200h1m1%200h1m3%200h1m-45%201h9m1%200h2m2%200h2m1%200h1m2%200h1m1%200h5m1%200h5m2%200h1m2%200h7m1%200h1m-43%201h1m3%200h1m1%200h2m1%200h1m1%200h1m2%200h1m2%200h1m1%200h1m8%200h1m1%200h5m3%200h1m2%200h4m-49%201h1m1%200h3m1%200h4m1%200h2m2%200h2m1%200h1m1%200h1m1%200h1m1%200h1m2%200h1m2%200h1m1%200h2m2%200h1m1%200h1m1%200h1m1%200h1m2%200h3m-46%201h3m6%200h2m1%200h1m4%200h2m2%200h1m1%200h3m2%200h1m1%200h2m2%200h1m1%200h1m1%200h2m2%200h2m-46%201h2m2%200h1m1%200h1m3%200h1m3%200h1m2%200h1m1%200h1m3%200h2m2%200h5m4%200h1m1%200h1m1%200h1m2%200h2m-45%201h1m2%200h1m1%200h1m1%200h3m2%200h1m1%200h1m1%200h2m3%200h2m1%200h1m1%200h1m1%200h2m1%200h1m1%200h6m2%200h4m1%200h1m-46%201h1m1%200h1m2%200h2m3%200h3m3%200h1m1%200h1m3%200h1m1%200h2m2%200h5m1%200h2m1%200h1m2%200h1m1%200h1m1%200h2m1%200h1m-49%201h2m3%200h1m9%200h1m1%200h2m1%200h1m1%200h4m1%200h1m2%200h1m1%200h1m2%200h2m1%200h2m1%200h1m2%200h2m-46%201h1m2%200h1m1%200h2m1%200h2m3%200h2m2%200h3m1%200h2m2%200h1m1%200h2m5%200h1m2%200h3m1%200h1m1%200h1m1%200h2m-47%201h2m2%200h1m2%200h2m1%200h3m1%200h1m1%200h2m1%200h2m5%200h1m2%200h1m2%200h6m3%200h4m1%200h2m-46%201h1m2%200h2m2%200h1m1%200h1m1%200h1m1%200h2m1%200h2m1%200h3m2%200h1m2%200h2m1%200h7m1%200h1m1%200h2m1%200h4m-46%201h1m4%200h1m1%200h2m3%200h6m2%200h2m1%200h5m1%200h2m2%200h1m1%200h4m2%200h1m1%200h2m-47%201h1m3%200h5m2%200h1m2%200h2m8%200h1m1%200h6m3%200h1m1%200h1m2%200h1m1%200h2m1%200h2m-47%201h3m6%200h3m4%200h1m1%200h1m1%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h1m1%200h1m4%200h2m3%200h1m1%200h1m-49%201h3m3%200h1m2%200h1m2%200h1m3%200h1m1%200h1m3%200h6m1%200h4m2%200h2m1%200h1m1%200h5m1%200h1m1%200h1m-41%201h4m5%200h2m1%200h3m3%200h5m1%200h2m1%200h6m3%200h1m-45%201h7m1%200h1m2%200h1m1%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h3m1%200h1m2%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m-47%201h1m5%200h1m2%200h1m2%200h2m2%200h2m3%200h2m3%200h2m4%200h6m2%200h1m3%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m2%200h1m3%200h1m1%200h11m1%200h2m1%200h5m1%200h7m1%200h2m-48%201h1m1%200h3m1%200h1m6%200h1m1%200h4m2%200h2m2%200h3m1%200h4m2%200h2m1%200h1m1%200h3m5%200h1m-49%201h1m1%200h3m1%200h1m3%200h2m1%200h2m5%200h1m1%200h1m2%200h1m3%200h1m1%200h1m1%200h1m1%200h1m2%200h4m1%200h1m1%200h1m1%200h2m-49%201h1m5%200h1m3%200h2m2%200h2m2%200h3m1%200h3m2%200h2m1%200h1m5%200h1m9%200h2m-48%201h7m1%200h1m2%200h4m1%200h1m1%200h2m3%200h1m2%200h3m5%200h3m2%200h3m1%200h2m1%200h3%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+      },
+      {
         "titulo": "Casal de Jardim transforma a produção de queijos e conquista clientes com a assistência do Senar/MS",
         "link": "https://portal.sistemafamasul.com.br/noticias/casal-de-jardim-transforma-produ%C3%A7%C3%A3o-de-queijos-e-conquista-clientes-com-assist%C3%AAncia-do",
         "imagem": "https://portal.sistemafamasul.com.br/sites/default/files/blog/CAPA%20REDUZIDA_1.jpg",
@@ -4065,24 +4315,55 @@
         "fonte": "Sistema FAMASUL",
         "data": "25/11/2026",
         "qr": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27265%27%20height%3D%27265%27%20class%3D%27segno%27%3E%3Cg%20transform%3D%27scale%285%29%27%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%200h53v53h-53z%27%2F%3E%3Cpath%20class%3D%27qrline%27%20stroke%3D%27%23000%27%20d%3D%27M2%202.5h7m3%200h1m1%200h1m2%200h1m1%200h1m1%200h1m3%200h1m1%200h1m3%200h3m1%200h1m2%200h2m2%200h1m1%200h7m-49%201h1m5%200h1m3%200h2m1%200h1m1%200h1m1%200h1m1%200h5m2%200h1m1%200h1m3%200h9m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m5%200h1m2%200h3m1%200h1m1%200h1m1%200h1m1%200h2m1%200h4m5%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m3%200h4m4%200h5m3%200h3m2%200h4m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h3m4%200h1m2%200h6m2%200h3m3%200h1m1%200h1m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h1m3%200h3m1%200h1m3%200h1m3%200h1m1%200h1m4%200h2m1%200h3m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h2m1%200h2m1%200h3m1%200h1m3%200h1m3%200h5m1%200h1m1%200h1m2%200h1m2%200h1m-41%201h1m1%200h5m3%200h1m1%200h2m1%200h1m1%200h10m2%200h2m5%200h2m1%200h2m1%200h5m-46%201h4m2%200h1m2%200h1m1%200h1m1%200h1m1%200h4m1%200h1m1%200h3m2%200h3m1%200h1m2%200h1m1%200h1m4%200h3m1%200h2m-48%201h2m1%200h4m3%200h2m2%200h1m2%200h1m1%200h1m2%200h3m1%200h1m3%200h5m1%200h1m1%200h1m2%200h1m5%200h2m-49%201h3m1%200h2m4%200h1m2%200h1m3%200h2m2%200h1m1%200h1m4%200h3m1%200h1m1%200h2m1%200h1m1%200h1m4%200h1m2%200h1m-47%201h1m1%200h2m1%200h3m2%200h4m1%200h2m3%200h5m4%200h2m2%200h4m1%200h2m2%200h1m1%200h3m-45%201h3m2%200h1m3%200h7m2%200h1m1%200h1m4%200h4m1%200h1m3%200h1m1%200h1m2%200h2m1%200h3m-47%201h1m1%200h2m1%200h1m2%200h2m3%200h1m4%200h2m1%200h2m2%200h2m3%200h5m3%200h1m3%200h2m2%200h2m-47%201h3m4%200h2m1%200h2m2%200h2m1%200h2m2%200h1m1%200h1m1%200h2m1%200h3m2%200h1m1%200h4m1%200h1m1%200h1m3%200h1m-48%201h1m1%200h1m2%200h3m1%200h2m1%200h2m1%200h3m1%200h1m1%200h4m1%200h1m1%200h1m5%200h2m1%200h6m2%200h1m-46%201h2m6%200h1m2%200h2m1%200h1m1%200h1m1%200h1m2%200h4m3%200h3m3%200h3m3%200h3m-43%201h6m1%200h1m1%200h1m2%200h2m1%200h4m4%200h1m1%200h2m5%200h1m1%200h1m2%200h1m1%200h2m2%200h2m1%200h2m-49%201h2m2%200h1m2%200h2m4%200h2m2%200h5m3%200h6m1%200h4m3%200h1m1%200h1m1%200h2m2%200h1m-46%201h1m3%200h2m3%200h5m2%200h1m1%200h5m1%200h1m4%200h1m4%200h1m1%200h5m3%200h1m1%200h1m-49%201h2m1%200h1m4%200h1m3%200h3m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m3%200h3m3%200h3m3%200h4m-45%201h1m1%200h8m1%200h1m1%200h2m1%200h3m3%200h7m2%200h2m1%200h1m1%200h10m1%200h2m-49%201h3m1%200h1m3%200h1m2%200h4m3%200h2m2%200h1m3%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h4m3%200h1m2%200h2m-48%201h4m1%200h1m1%200h2m2%200h2m3%200h1m2%200h3m1%200h1m1%200h2m1%200h1m1%200h1m3%200h2m1%200h3m1%200h1m1%200h4m-48%201h1m2%200h2m3%200h1m1%200h1m1%200h3m7%200h1m3%200h1m3%200h2m3%200h3m1%200h2m3%200h1m-45%201h1m1%200h9m2%200h1m1%200h1m1%200h2m1%200h1m1%200h6m1%200h1m3%200h3m2%200h7m2%200h2m-44%201h1m1%200h1m3%200h2m1%200h1m9%200h1m1%200h1m1%200h3m1%200h1m1%200h1m4%200h2m-41%201h1m5%200h3m1%200h2m1%200h1m2%200h3m1%200h3m2%200h2m2%200h3m4%200h5m1%200h1m2%200h3m-47%201h2m1%200h2m2%200h1m3%200h2m1%200h1m2%200h2m1%200h4m4%200h3m4%200h1m2%200h1m1%200h1m1%200h1m1%200h1m-44%201h3m1%200h3m1%200h2m1%200h1m1%200h1m6%200h3m2%200h1m3%200h1m1%200h3m1%200h3m2%200h2m2%200h3m-48%201h2m1%200h1m3%200h1m1%200h4m1%200h2m1%200h2m1%200h1m1%200h1m2%200h4m3%200h1m6%200h1m2%200h1m3%200h1m-47%201h2m1%200h1m1%200h3m2%200h5m1%200h1m2%200h3m2%200h2m4%200h1m2%200h1m1%200h4m1%200h1m2%200h1m1%200h3m-48%201h1m3%200h1m4%200h1m2%200h5m3%200h1m1%200h3m2%200h4m1%200h1m1%200h3m1%200h3m5%200h1m-48%201h2m2%200h1m1%200h1m1%200h3m1%200h1m1%200h3m1%200h2m2%200h1m1%200h2m1%200h1m3%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h4m1%200h2m-48%201h1m3%200h1m1%200h1m2%200h1m2%200h2m1%200h1m1%200h3m2%200h2m1%200h3m1%200h1m1%200h2m2%200h2m2%200h1m2%200h2m2%200h1m-45%201h2m1%200h2m1%200h1m2%200h4m1%200h2m1%200h1m1%200h1m2%200h2m2%200h2m3%200h3m2%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-49%201h4m1%200h1m1%200h1m1%200h5m1%200h1m3%200h1m1%200h1m1%200h2m1%200h2m1%200h3m3%200h3m2%200h2m1%200h1m1%200h2m-46%201h1m3%200h2m1%200h1m6%200h1m1%200h3m2%200h4m5%200h1m2%200h3m1%200h1m1%200h1m1%200h3m3%200h1m-48%201h3m4%200h2m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m1%200h3m2%200h1m1%200h1m1%200h1m5%200h1m6%200h2m-49%201h3m3%200h1m1%200h1m1%200h1m2%200h2m3%200h9m2%200h1m1%200h1m1%200h1m1%200h3m1%200h10m-41%201h2m1%200h1m1%200h2m1%200h2m1%200h1m1%200h2m3%200h1m3%200h3m4%200h1m2%200h1m3%200h3m-47%201h7m2%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m6%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h2m-49%201h1m5%200h1m1%200h1m1%200h1m4%200h1m1%200h1m3%200h2m3%200h4m2%200h1m7%200h1m3%200h1m2%200h1m-48%201h1m1%200h3m1%200h1m1%200h2m1%200h2m7%200h7m4%200h1m1%200h1m1%200h4m1%200h8m-48%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h3m1%200h1m1%200h1m1%200h2m2%200h2m2%200h2m4%200h2m2%200h1m3%200h2m2%200h2m-49%201h1m1%200h3m1%200h1m1%200h1m5%200h1m1%200h1m1%200h2m3%200h4m1%200h1m2%200h1m1%200h2m1%200h1m1%200h1m2%200h3m1%200h1m-46%201h1m5%200h1m2%200h1m6%200h2m9%200h2m3%200h2m4%200h1m2%200h2m2%200h1m2%200h1m-49%201h7m1%200h1m2%200h6m1%200h1m1%200h1m2%200h1m2%200h1m2%200h2m3%200h4m7%200h4%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
-      },
-      {
-        "titulo": "Apoio do presidente do Sindicato Rural leva funcionário ao diploma de técnico em Agricultura",
-        "link": "https://portal.sistemafamasul.com.br/noticias/apoio-do-presidente-do-sindicato-rural-leva-funcion%C3%A1rio-ao-diploma-de-t%C3%A9cnico-em",
-        "imagem": "https://portal.sistemafamasul.com.br/sites/default/files/blog/FOTO04_0.jpg",
-        "resumo": "Sem computador e com expediente aos sábados, Thomas via o curso Técnico em Agricultura do SENAR como um plano distante. A solução veio do próprio patrão, Gilberto Mosena, o Giba, presidente do Sindicato Rural de Chapadão do Sul.",
-        "fonte": "Sistema FAMASUL",
-        "data": "20/11/2026",
-        "qr": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27265%27%20height%3D%27265%27%20class%3D%27segno%27%3E%3Cg%20transform%3D%27scale%285%29%27%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%200h53v53h-53z%27%2F%3E%3Cpath%20class%3D%27qrline%27%20stroke%3D%27%23000%27%20d%3D%27M2%202.5h7m2%200h2m3%200h1m3%200h1m1%200h1m1%200h1m4%200h1m1%200h2m1%200h1m1%200h2m4%200h1m1%200h7m-49%201h1m5%200h1m1%200h4m1%200h2m2%200h2m1%200h1m1%200h2m3%200h2m1%200h3m1%200h2m1%200h4m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m1%200h4m1%200h3m3%200h1m2%200h2m2%200h1m1%200h1m1%200h2m1%200h1m3%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m2%200h3m1%200h3m2%200h2m1%200h1m1%200h6m1%200h2m1%200h3m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m2%200h2m3%200h1m1%200h1m2%200h8m2%200h2m1%200h1m4%200h1m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m2%200h6m1%200h1m3%200h3m3%200h1m4%200h2m1%200h5m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h2m1%200h3m2%200h2m1%200h4m3%200h1m1%200h1m3%200h3m4%200h2m-41%201h1m5%200h1m1%200h1m1%200h5m2%200h2m1%200h8m1%200h3m2%200h3m3%200h3m2%200h3m-47%201h1m1%200h2m2%200h1m3%200h1m1%200h1m1%200h2m1%200h3m1%200h1m2%200h7m2%200h1m1%200h3m1%200h1m1%200h6m-44%201h1m1%200h1m1%200h2m1%200h1m2%200h4m5%200h1m2%200h1m6%200h4m1%200h1m1%200h1m2%200h1m1%200h1m1%200h2m-49%201h3m5%200h2m1%200h1m2%200h1m2%200h2m2%200h1m3%200h6m1%200h2m1%200h1m1%200h2m4%200h3m1%200h1m-47%201h1m1%200h1m2%200h7m1%200h3m1%200h1m1%200h2m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h4m1%200h1m2%200h2m-46%201h1m2%200h1m1%200h1m1%200h3m4%200h3m6%200h3m1%200h5m1%200h1m3%200h1m1%200h1m2%200h2m1%200h3m-48%201h2m1%200h1m2%200h1m5%200h1m1%200h6m3%200h1m2%200h2m2%200h6m2%200h1m4%200h1m3%200h2m-47%201h2m4%200h1m5%200h1m2%200h1m2%200h1m1%200h2m2%200h3m1%200h1m7%200h2m2%200h1m2%200h2m1%200h1m-49%201h2m1%200h2m1%200h1m2%200h1m2%200h2m3%200h4m2%200h2m1%200h2m2%200h2m3%200h4m1%200h4m1%200h2m-45%201h3m2%200h3m1%200h3m1%200h1m1%200h3m1%200h5m1%200h1m2%200h2m1%200h1m1%200h1m3%200h1m1%200h3m1%200h1m-46%201h9m2%200h8m1%200h1m1%200h1m2%200h1m1%200h4m1%200h2m1%200h3m2%200h1m2%200h1m1%200h2m1%200h1m-45%201h2m1%200h1m2%200h3m1%200h3m1%200h1m1%200h1m6%200h4m1%200h1m1%200h1m7%200h4m1%200h1m-47%201h1m2%200h3m1%200h1m3%200h1m1%200h1m3%200h1m1%200h6m1%200h1m3%200h1m3%200h2m1%200h3m5%200h2m-47%201h3m1%200h1m1%200h2m1%200h1m5%200h2m1%200h2m2%200h1m2%200h6m1%200h11m1%200h3m-48%201h1m2%200h7m8%200h2m1%200h7m3%200h2m1%200h2m1%200h9m1%200h2m-47%201h3m3%200h2m1%200h3m1%200h2m1%200h1m1%200h3m3%200h1m1%200h7m2%200h2m1%200h1m3%200h2m1%200h2m-48%201h1m1%200h2m1%200h1m1%200h3m1%200h2m2%200h2m1%200h1m1%200h2m1%200h1m1%200h1m1%200h3m1%200h1m1%200h1m1%200h1m2%200h2m1%200h1m1%200h2m1%200h2m-48%201h1m1%200h2m3%200h1m1%200h2m1%200h1m2%200h2m3%200h2m3%200h1m2%200h3m1%200h1m1%200h3m2%200h1m3%200h3m-46%201h1m1%200h8m4%200h1m2%200h1m1%200h1m1%200h5m4%200h1m2%200h2m2%200h7m1%200h3m-49%201h3m2%200h1m1%200h4m1%200h1m5%200h1m1%200h3m1%200h4m2%200h1m2%200h1m3%200h2m5%200h1m1%200h1m-44%201h7m4%200h2m6%200h5m2%200h1m1%200h1m1%200h2m1%200h2m1%200h3m2%200h4m-47%201h2m7%200h1m1%200h4m1%200h4m1%200h1m1%200h1m2%200h1m2%200h2m1%200h1m2%200h2m2%200h4m-43%201h1m2%200h1m1%200h1m1%200h4m1%200h4m2%200h1m2%200h1m1%200h5m3%200h2m5%200h2m1%200h3m1%200h1m1%200h1m-49%201h2m1%200h3m2%200h1m2%200h1m2%200h1m3%200h4m2%200h1m1%200h1m2%200h1m2%200h1m4%200h1m1%200h1m1%200h1m1%200h1m4%200h1m-49%201h2m1%200h1m1%200h5m1%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h1m2%200h1m2%200h1m2%200h4m1%200h1m1%200h1m1%200h4m-46%201h1m5%200h1m2%200h1m1%200h5m2%200h4m1%200h1m1%200h1m2%200h1m1%200h8m2%200h1m1%200h4m-46%201h1m1%200h1m1%200h2m1%200h1m1%200h3m2%200h1m1%200h1m3%200h3m1%200h1m2%200h1m1%200h5m7%200h1m1%200h2m1%200h2m-49%201h1m4%200h1m1%200h2m1%200h2m1%200h1m1%200h2m2%200h1m1%200h1m1%200h1m2%200h1m3%200h1m1%200h1m4%200h1m1%200h2m4%200h1m2%200h1m-49%201h3m1%200h3m1%200h2m2%200h4m1%200h1m1%200h1m3%200h1m1%200h1m2%200h1m1%200h1m1%200h1m2%200h5m1%200h3m-44%201h1m2%200h3m2%200h2m5%200h1m2%200h2m4%200h2m1%200h1m1%200h3m1%200h1m1%200h3m1%200h3m1%200h1m2%200h1m-46%201h1m3%200h4m1%200h2m3%200h2m5%200h2m1%200h1m6%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h3m2%200h2m-48%201h3m6%200h2m1%200h2m3%200h6m3%200h1m1%200h2m3%200h1m4%200h1m4%200h4m-48%201h3m3%200h1m1%200h1m1%200h1m1%200h1m2%200h1m3%200h2m1%200h5m2%200h3m1%200h1m2%200h2m1%200h8m1%200h1m-41%201h1m2%200h2m4%200h1m1%200h1m1%200h2m3%200h1m1%200h3m1%200h2m1%200h1m1%200h1m1%200h2m3%200h3m-47%201h7m3%200h3m4%200h1m1%200h1m1%200h2m1%200h1m1%200h1m2%200h1m1%200h2m4%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m-49%201h1m5%200h1m2%200h1m1%200h3m8%200h1m3%200h1m1%200h1m1%200h1m1%200h1m4%200h1m1%200h2m3%200h2m1%200h1m-48%201h1m1%200h3m1%200h1m2%200h6m1%200h1m2%200h1m2%200h5m2%200h1m1%200h1m2%200h3m1%200h1m1%200h5m1%200h2m-48%201h1m1%200h3m1%200h1m5%200h1m2%200h1m2%200h1m1%200h1m4%200h1m1%200h2m1%200h1m1%200h7m3%200h2m1%200h1m2%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m2%200h2m1%200h1m1%200h1m1%200h1m2%200h3m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m1%200h2m1%200h3m-44%201h1m5%200h1m2%200h1m1%200h1m2%200h2m1%200h1m3%200h1m3%200h3m2%200h1m1%200h4m5%200h2m2%200h1m2%200h1m-49%201h7m1%200h1m1%200h4m1%200h1m2%200h2m2%200h1m2%200h4m1%200h3m2%200h2m1%200h1m1%200h2m1%200h3m2%200h1%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
       }
     ]
   },
   "cotacoes": {
     "soja": [
       {
+        "data": "14/12/2026",
+        "praca": "Região Norte",
+        "valor": 376.27
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Sul",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Oeste",
+        "valor": 375.45
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 377.77
+      },
+      {
         "data": "11/12/2026",
         "praca": "Região Oeste",
         "valor": 375.45
+      },
+      {
+        "data": "11/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 378.72
       },
       {
         "data": "11/12/2026",
@@ -4091,11 +4372,6 @@
       },
       {
         "data": "11/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 378.56
-      },
-      {
-        "data": "11/12/2026",
         "praca": "Região Norte",
         "valor": 373.81
       },
@@ -4106,8 +4382,8 @@
       },
       {
         "data": "11/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 378.72
+        "praca": "Mato Grosso do Sul",
+        "valor": 378.56
       },
       {
         "data": "10/12/2026",
@@ -4116,13 +4392,13 @@
       },
       {
         "data": "10/12/2026",
-        "praca": "Região Norte",
-        "valor": 373.81
+        "praca": "Região Sudeste",
+        "valor": 383.64
       },
       {
         "data": "10/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
+        "praca": "Região Oeste",
+        "valor": 375.45
       },
       {
         "data": "10/12/2026",
@@ -4136,6 +4412,26 @@
       },
       {
         "data": "10/12/2026",
+        "praca": "Região Norte",
+        "valor": 373.81
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Região Norte",
+        "valor": 373.81
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 383.64
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Região Sul",
+        "valor": 383.64
+      },
+      {
+        "data": "09/12/2026",
         "praca": "Região Oeste",
         "valor": 375.45
       },
@@ -4145,48 +4441,8 @@
         "valor": 379.14
       },
       {
-        "data": "09/12/2026",
-        "praca": "Região Sul",
-        "valor": 383.64
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Região Norte",
-        "valor": 373.81
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Norte",
-        "valor": 373.81
-      },
-      {
         "data": "08/12/2026",
         "praca": "Região Sul",
-        "valor": 383.64
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 378.72
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Sudeste",
         "valor": 383.64
       },
       {
@@ -4196,50 +4452,50 @@
       },
       {
         "data": "08/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "07/12/2026",
         "praca": "Região Oeste",
         "valor": 375.45
       },
       {
-        "data": "07/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "07/12/2026",
+        "data": "08/12/2026",
         "praca": "Região Sudeste",
         "valor": 383.64
       },
       {
-        "data": "07/12/2026",
+        "data": "08/12/2026",
         "praca": "Região Nordeste",
         "valor": 378.72
       },
       {
-        "data": "07/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 379.82
-      },
-      {
-        "data": "07/12/2026",
+        "data": "08/12/2026",
         "praca": "Região Norte",
-        "valor": 378.72
+        "valor": 373.81
       },
       {
-        "data": "07/12/2026",
-        "praca": "Região Sul",
-        "valor": 383.64
+        "data": "08/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
       }
     ],
     "milho": [
       {
         "data": "09/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 151.5
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Maracaju",
+        "valor": 152.0
+      },
+      {
+        "data": "09/12/2026",
         "praca": "Mato Grosso do Sul",
         "valor": 151.43
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Campo Grande",
+        "valor": 153.0
       },
       {
         "data": "09/12/2026",
@@ -4253,16 +4509,6 @@
       },
       {
         "data": "09/12/2026",
-        "praca": "Maracaju",
-        "valor": 152.0
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 151.5
-      },
-      {
-        "data": "09/12/2026",
         "praca": "Dourados",
         "valor": 153.0
       },
@@ -4272,34 +4518,9 @@
         "valor": 152.5
       },
       {
-        "data": "09/12/2026",
-        "praca": "Campo Grande",
-        "valor": 153.0
-      },
-      {
         "data": "08/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 152.5
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Dourados",
-        "valor": 154.0
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 152.43
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Campo Grande",
-        "valor": 154.0
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Maracaju",
-        "valor": 153.0
+        "praca": "Sonora",
+        "valor": 149.0
       },
       {
         "data": "08/12/2026",
@@ -4313,25 +4534,55 @@
       },
       {
         "data": "08/12/2026",
-        "praca": "Sonora",
-        "valor": 149.0
+        "praca": "Maracaju",
+        "valor": 153.0
       },
       {
-        "data": "07/12/2026",
-        "praca": "Campo Grande",
-        "valor": 153.0
+        "data": "08/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 152.43
+      },
+      {
+        "data": "08/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 152.5
+      },
+      {
+        "data": "08/12/2026",
+        "praca": "Dourados",
+        "valor": 154.0
       }
     ],
     "boi": [
       {
-        "data": "11/12/2026",
+        "data": "14/12/2026",
         "praca": "Região Norte",
         "valor": 359.05
       },
       {
-        "data": "11/12/2026",
+        "data": "14/12/2026",
+        "praca": "Região Sul",
+        "valor": 361.51
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "14/12/2026",
         "praca": "Região Sudeste",
-        "valor": 363.97
+        "valor": 359.05
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 358.85
+      },
+      {
+        "data": "11/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
       },
       {
         "data": "11/12/2026",
@@ -4340,8 +4591,8 @@
       },
       {
         "data": "11/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
+        "praca": "Região Sudeste",
+        "valor": 363.97
       },
       {
         "data": "11/12/2026",
@@ -4349,9 +4600,24 @@
         "valor": 360.08
       },
       {
+        "data": "11/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
         "data": "10/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 356.43
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "10/12/2026",
+        "praca": "Região Norte",
+        "valor": 354.13
+      },
+      {
+        "data": "10/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 363.97
       },
       {
         "data": "10/12/2026",
@@ -4365,23 +4631,18 @@
       },
       {
         "data": "10/12/2026",
-        "praca": "Região Norte",
-        "valor": 354.13
+        "praca": "Mato Grosso do Sul",
+        "valor": 356.43
       },
       {
-        "data": "10/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
-      },
-      {
-        "data": "10/12/2026",
-        "praca": "Região Sudeste",
+        "data": "09/12/2026",
+        "praca": "Região Sul",
         "valor": 363.97
       },
       {
         "data": "09/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
+        "praca": "Região Sudeste",
+        "valor": 363.97
       },
       {
         "data": "09/12/2026",
@@ -4395,11 +4656,31 @@
       },
       {
         "data": "09/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "08/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
+      },
+      {
+        "data": "08/12/2026",
         "praca": "Região Sudeste",
         "valor": 363.97
       },
       {
-        "data": "09/12/2026",
+        "data": "08/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "08/12/2026",
+        "praca": "Região Centro",
+        "valor": 359.05
+      },
+      {
+        "data": "08/12/2026",
         "praca": "Região Sul",
         "valor": 363.97
       },
@@ -4409,64 +4690,14 @@
         "valor": 50.71
       },
       {
-        "data": "08/12/2026",
-        "praca": "Região Centro",
-        "valor": 359.05
+        "data": "09/12/2026",
+        "praca": "Maracaju",
+        "valor": 52.0
       },
       {
-        "data": "08/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Sul",
-        "valor": 363.97
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 50.71
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 354.13
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Região Sul",
-        "valor": 363.97
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Região Norte",
-        "valor": 363.97
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Região Centro",
-        "valor": 359.05
+        "data": "09/12/2026",
+        "praca": "Campo Grande",
+        "valor": 49.0
       },
       {
         "data": "09/12/2026",
@@ -4489,29 +4720,9 @@
         "valor": 52.0
       },
       {
-        "data": "09/12/2026",
-        "praca": "Campo Grande",
-        "valor": 49.0
-      },
-      {
-        "data": "09/12/2026",
+        "data": "08/12/2026",
         "praca": "Maracaju",
         "valor": 52.0
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Campo Grande",
-        "valor": 49.0
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "São Gabriel do Oeste",
-        "valor": 49.5
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Sidrolândia",
-        "valor": 49.0
       },
       {
         "data": "08/12/2026",
@@ -4520,13 +4731,18 @@
       },
       {
         "data": "08/12/2026",
-        "praca": "Maracaju",
+        "praca": "Dourados",
         "valor": 52.0
       },
       {
         "data": "08/12/2026",
-        "praca": "Dourados",
-        "valor": 52.0
+        "praca": "São Gabriel do Oeste",
+        "valor": 49.5
+      },
+      {
+        "data": "08/12/2026",
+        "praca": "Campo Grande",
+        "valor": 49.0
       },
       {
         "data": "08/12/2026",
@@ -4534,39 +4750,9 @@
         "valor": 53.0
       },
       {
-        "data": "07/12/2026",
-        "praca": "São Gabriel do Oeste",
-        "valor": 49.5
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Chapadão do Sul",
-        "valor": 53.0
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Maracaju",
-        "valor": 52.0
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Campo Grande",
-        "valor": 49.0
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Dourados",
-        "valor": 52.0
-      },
-      {
-        "data": "07/12/2026",
+        "data": "08/12/2026",
         "praca": "Sidrolândia",
         "valor": 49.0
-      },
-      {
-        "data": "07/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 50.5
       }
     ],
     "vaca": [
@@ -4699,7 +4885,6 @@
     "Nenhum curso vigente na página do SENAR para Dois Irmãos do Buriti.",
     "Nenhum curso vigente na página do SENAR para Figueirão.",
     "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
-    "Nenhum curso vigente na página do SENAR para Itaporã.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
     "Nenhum curso vigente na página do SENAR para Japorã.",
     "Nenhum curso vigente na página do SENAR para Jateí.",
