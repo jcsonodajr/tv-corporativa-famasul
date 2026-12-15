@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-14T22:16:55.149156+00:00",
+  "gerado_em": "2026-12-15T16:39:44.649828+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -290,21 +290,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "ARTESANATO DE BORDADO EM PONTO CRIVO",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE ANGÉLICA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "angelica",
-          "link": "https://senarms.org.br/curso?curso=625",
-          "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
-        },
-        {
           "titulo": "OPERADOR DE PÁ CARREGADEIRA (LINHA AMARELA)",
           "periodo": "16/12 até 18/12",
           "data_inicio": "16/12",
@@ -407,6 +392,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "angelica",
           "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
+        },
+        {
+          "titulo": "CASQUEAMENTO E MANUTENÇÃO DE CASCOS DE EQUIDEOS",
+          "periodo": "21/01 até 22/01",
+          "data_inicio": "21/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-21",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ANGÉLICA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "angelica",
+          "link": "https://senarms.org.br/curso?curso=580",
           "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
         }
       ]
@@ -575,51 +575,6 @@
       "regiao_boi": "Região Oeste",
       "cursos": [
         {
-          "titulo": "CORTE E COSTURA BÁSICO",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE AQUIDAUANA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "aquidauana",
-          "link": "https://senarms.org.br/curso?curso=529",
-          "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
-        },
-        {
-          "titulo": "INFORMÁTICA INTERMEDIÁRIA",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "NÚCLEO DE QUALIFICAÇÃO DE MÃO DE OBRA E GERAÇÃO DE EMPREGO E RENDA DE AQUIDAUANA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "aquidauana",
-          "link": "https://senarms.org.br/curso?curso=809",
-          "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
-        },
-        {
-          "titulo": "INFORMÁTICA BÁSICA",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "NÚCLEO DE QUALIFICAÇÃO DE MÃO DE OBRA E GERAÇÃO DE EMPREGO E RENDA DE AQUIDAUANA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "aquidauana",
-          "link": "https://senarms.org.br/curso?curso=808",
-          "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
-        },
-        {
           "titulo": "IMPLANTAÇÃO E MANEJO BÁSICO DE HORTA",
           "periodo": "16/12 até 18/12",
           "data_inicio": "16/12",
@@ -692,6 +647,51 @@
           "status": "CONFIRMADO",
           "municipio_slug": "aquidauana",
           "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "26/01 até 29/01",
+          "data_inicio": "26/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-26",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AQUIDAUANA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aquidauana",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
+        },
+        {
+          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS - 2027",
+          "periodo": "26/01 até 27/01",
+          "data_inicio": "26/01",
+          "data_fim": "27/01",
+          "data_inicio_iso": "2027-01-26",
+          "data_fim_iso": "2027-01-27",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AQUIDAUANA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aquidauana",
+          "link": "https://senarms.org.br/curso?curso=1021",
+          "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
+        },
+        {
+          "titulo": "PRODUÇÃO DE COSMÉTICOS NATURAIS ARTESANAIS",
+          "periodo": "27/01 até 28/01",
+          "data_inicio": "27/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AQUIDAUANA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aquidauana",
+          "link": "https://senarms.org.br/curso?curso=900",
           "fonte": "https://senarms.org.br/municipios?municipio=AQUIDAUANA"
         }
       ]
@@ -772,21 +772,6 @@
           "municipio_slug": "bandeirantes",
           "link": "https://senarms.org.br/curso?curso=703",
           "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
-        },
-        {
-          "titulo": "EXCEL BÁSICO",
-          "periodo": "25/01 até 27/01",
-          "data_inicio": "25/01",
-          "data_fim": "27/01",
-          "data_inicio_iso": "2027-01-25",
-          "data_fim_iso": "2027-01-27",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE BANDEIRANTES",
-          "status": "CONFIRMADO",
-          "municipio_slug": "bandeirantes",
-          "link": "https://senarms.org.br/curso?curso=794",
-          "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
         }
       ]
     },
@@ -844,6 +829,21 @@
           "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
         },
         {
+          "titulo": "ARTESANATO DE BORDADO EM PONTO CRIVO - 2027",
+          "periodo": "25/01 até 28/01",
+          "data_inicio": "25/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-25",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAGUASSU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataguassu",
+          "link": "https://senarms.org.br/curso?curso=962",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
+        },
+        {
           "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
           "periodo": "25/01 até 26/01",
           "data_inicio": "25/01",
@@ -886,6 +886,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "bataguassu",
           "link": "https://senarms.org.br/curso?curso=937",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
+        },
+        {
+          "titulo": "BOAS PRÁTICAS PARA SERVIÇOS DE ALIMENTAÇÃO - 2027",
+          "periodo": "29/01 até 29/01",
+          "data_inicio": "29/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-29",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAGUASSU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataguassu",
+          "link": "https://senarms.org.br/curso?curso=1007",
           "fonte": "https://senarms.org.br/municipios?municipio=BATAGUASSU"
         }
       ]
@@ -1402,21 +1417,6 @@
       "regiao_boi": "Região Norte",
       "cursos": [
         {
-          "titulo": "MANUTENÇÃO PREVENTIVA DE TRATORES AGRÍCOLAS (PNEUS)",
-          "periodo": "16/12 até 18/12",
-          "data_inicio": "16/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-16",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "IACO AGRCOLA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "chapadao-do-sul",
-          "link": "https://senarms.org.br/curso?curso=575",
-          "fonte": "https://senarms.org.br/municipios?municipio=CHAPAD%C3%83O+DO+SUL"
-        },
-        {
           "titulo": "OPERADOR DE COLHEITADEIRA DE MILHO",
           "periodo": "12/01 até 14/01",
           "data_inicio": "12/01",
@@ -1550,21 +1550,6 @@
       "regiao_boi": "Região Oeste",
       "cursos": [
         {
-          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "ASSISTÊNCIA SOCIAL (CRAS ALBUQUERQUE)",
-          "status": "CONFIRMADO",
-          "municipio_slug": "corumba",
-          "link": "https://senarms.org.br/curso?curso=732",
-          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
-        },
-        {
           "titulo": "PRIMEIROS SOCORROS",
           "periodo": "17/12 até 18/12",
           "data_inicio": "17/12",
@@ -1577,21 +1562,6 @@
           "status": "CONFIRMADO",
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=800",
-          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
-        },
-        {
-          "titulo": "COMUNICAÇÃO NÃO-VIOLENTA ATRAVÉS DA INTELIGÊNCIA EMOCIONAL",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE CORUMBÁ",
-          "status": "CONFIRMADO",
-          "municipio_slug": "corumba",
-          "link": "https://senarms.org.br/curso?curso=796",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
@@ -1753,7 +1723,53 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "ARTESANATO CROCHÊ EM BARBANTE - 2027",
+          "periodo": "12/01 até 15/01",
+          "data_inicio": "12/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-12",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOIS IRMÃOS DO BURITI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=953",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "21/01 até 22/01",
+          "data_inicio": "21/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-21",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOIS IRMÃOS DO BURITI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        },
+        {
+          "titulo": "PRODUÇÃO DE SALGADOS - 2027",
+          "periodo": "28/01 até 29/01",
+          "data_inicio": "28/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-28",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "ESCOLA ESTADUAL PROFESSORA ESTEFANA CENTURION GAMBARRA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=1023",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        }
+      ]
     },
     "douradina": {
       "nome": "Douradina",
@@ -1960,21 +1976,6 @@
       "cursos": [
         {
           "titulo": "INFORMÁTICA INTERMEDIÁRIA",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE FÁTIMA DO SUL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "fatima-do-sul",
-          "link": "https://senarms.org.br/curso?curso=809",
-          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
-        },
-        {
-          "titulo": "INFORMÁTICA INTERMEDIÁRIA",
           "periodo": "19/01 até 22/01",
           "data_inicio": "19/01",
           "data_fim": "22/01",
@@ -2061,21 +2062,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "RELAÇÕES INTERPESSOAIS: CONEXÕES QUE TRANSFORMAM",
-          "periodo": "15/12 até 16/12",
-          "data_inicio": "15/12",
-          "data_fim": "16/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-16",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE GUIA LOPES DA LAGUNA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "guia-lopes-da-laguna",
-          "link": "https://senarms.org.br/curso?curso=609",
-          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
-        },
         {
           "titulo": "ATENDIMENTO, COMERCIALIZAÇÃO E MERCADO RURAL",
           "periodo": "11/01 até 12/01",
@@ -2400,6 +2386,21 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
+          "titulo": "ARTES EM TECIDOS: BONECAS E BICHINHOS DE PANO - 2027",
+          "periodo": "12/01 até 15/01",
+          "data_inicio": "12/01",
+          "data_fim": "15/01",
+          "data_inicio_iso": "2027-01-12",
+          "data_fim_iso": "2027-01-15",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JARAGUARI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jaraguari",
+          "link": "https://senarms.org.br/curso?curso=1011",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARAGUARI"
+        },
+        {
           "titulo": "INFORMÁTICA BÁSICA",
           "periodo": "18/01 até 21/01",
           "data_inicio": "18/01",
@@ -2650,6 +2651,36 @@
           "municipio_slug": "maracaju",
           "link": "https://senarms.org.br/curso?curso=731",
           "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO - 2027",
+          "periodo": "28/01 até 29/01",
+          "data_inicio": "28/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-28",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE MARACAJU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "maracaju",
+          "link": "https://senarms.org.br/curso?curso=991",
+          "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
+        },
+        {
+          "titulo": "NOÇÕES DE PRIMEIROS SOCORROS",
+          "periodo": "29/01 até 29/01",
+          "data_inicio": "29/01",
+          "data_fim": "29/01",
+          "data_inicio_iso": "2027-01-29",
+          "data_fim_iso": "2027-01-29",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "FAZENDA AGUA PARADA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "maracaju",
+          "link": "https://senarms.org.br/curso?curso=805",
+          "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
         }
       ]
     },
@@ -2661,21 +2692,6 @@
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
       "cursos": [
-        {
-          "titulo": "OPERADOR DE COLHEITADEIRA DE SOJA",
-          "periodo": "15/12 até 17/12",
-          "data_inicio": "15/12",
-          "data_fim": "17/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-17",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "ESTÂNCIA NANI",
-          "status": "CONFIRMADO",
-          "municipio_slug": "miranda",
-          "link": "https://senarms.org.br/curso?curso=234",
-          "fonte": "https://senarms.org.br/municipios?municipio=MIRANDA"
-        },
         {
           "titulo": "MANUTENÇÃO PREVENTIVA DE TRATORES AGRÍCOLAS (PNEUS)",
           "periodo": "16/12 até 18/12",
@@ -2779,6 +2795,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "miranda",
           "link": "https://senarms.org.br/curso?curso=999",
+          "fonte": "https://senarms.org.br/municipios?municipio=MIRANDA"
+        },
+        {
+          "titulo": "IMPLANTAÇÃO E MANEJO BÁSICO DE HORTA - 2027",
+          "periodo": "20/01 até 22/01",
+          "data_inicio": "20/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-20",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "APAB- ASSENTAMENTO BANDEIRANTES",
+          "status": "CONFIRMADO",
+          "municipio_slug": "miranda",
+          "link": "https://senarms.org.br/curso?curso=987",
           "fonte": "https://senarms.org.br/municipios?municipio=MIRANDA"
         }
       ]
@@ -2894,21 +2925,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "INFORMÁTICA BÁSICA",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE NOVA ALVORADA DO SUL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "nova-alvorada-do-sul",
-          "link": "https://senarms.org.br/curso?curso=808",
-          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
-        },
         {
           "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
           "periodo": "13/01 até 14/01",
@@ -3068,21 +3084,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "INFORMÁTICA BÁSICA",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "paranaiba",
-          "link": "https://senarms.org.br/curso?curso=808",
-          "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
-        },
-        {
           "titulo": "PRODUÇÃO DE PÃES ARTESANAIS",
           "periodo": "17/12 até 18/12",
           "data_inicio": "17/12",
@@ -3186,6 +3187,21 @@
           "municipio_slug": "paranaiba",
           "link": "https://senarms.org.br/curso?curso=626",
           "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
+        },
+        {
+          "titulo": "OPERADOR DE PÁ CARREGADEIRA (LINHA AMARELA) - 2027",
+          "periodo": "18/01 até 20/01",
+          "data_inicio": "18/01",
+          "data_fim": "20/01",
+          "data_inicio_iso": "2027-01-18",
+          "data_fim_iso": "2027-01-20",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PARANAÍBA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "paranaiba",
+          "link": "https://senarms.org.br/curso?curso=915",
+          "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
         }
       ]
     },
@@ -3215,21 +3231,6 @@
       "regiao_soja": "Região Sul",
       "regiao_boi": "Região Sul",
       "cursos": [
-        {
-          "titulo": "OPERADOR DE CAMINHÃO GUINDAUTO (MUNCK)",
-          "periodo": "15/12 até 17/12",
-          "data_inicio": "15/12",
-          "data_fim": "17/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-17",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "FAZENDA SANTA VIRGINIA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "ponta-pora",
-          "link": "https://senarms.org.br/curso?curso=413",
-          "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
-        },
         {
           "titulo": "OPERADOR DE EMPILHADEIRA - 2027",
           "periodo": "11/01 até 13/01",
@@ -3439,6 +3440,21 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
+        {
+          "titulo": "ARTESANATO DE BORDADO EM PONTO CRIVO - 2027",
+          "periodo": "25/01 até 28/01",
+          "data_inicio": "25/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-25",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "CONVIVER RIO BRILHANTE -",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-brilhante",
+          "link": "https://senarms.org.br/curso?curso=962",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+BRILHANTE"
+        },
         {
           "titulo": "CONSERVA DE FRUTAS",
           "periodo": "27/01 até 29/01",
@@ -3669,21 +3685,6 @@
       "regiao_boi": "Região Norte",
       "cursos": [
         {
-          "titulo": "ANÁLISE E CLASSIFICAÇÃO DE GRÃOS (SOJA E MILHO)",
-          "periodo": "15/12 até 18/12",
-          "data_inicio": "15/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 32,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE SÃO GABRIEL DO OESTE",
-          "status": "CONFIRMADO",
-          "municipio_slug": "sao-gabriel-do-oeste",
-          "link": "https://senarms.org.br/curso?curso=253",
-          "fonte": "https://senarms.org.br/municipios?municipio=S%C3%83O+GABRIEL+DO+OESTE"
-        },
-        {
           "titulo": "APLICAÇÃO DE VACINAS E MEDICAMENTOS EM EQUINOS - 2027",
           "periodo": "18/01 até 19/01",
           "data_inicio": "18/01",
@@ -3752,23 +3753,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": [
-        {
-          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS",
-          "periodo": "15/12 até 16/12",
-          "data_inicio": "15/12",
-          "data_fim": "16/12",
-          "data_inicio_iso": "2026-12-15",
-          "data_fim_iso": "2026-12-16",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "ASSENTAMENTO SAO JOAQUIM",
-          "status": "CONFIRMADO",
-          "municipio_slug": "selviria",
-          "link": "https://senarms.org.br/curso?curso=858",
-          "fonte": "https://senarms.org.br/municipios?municipio=SELV%C3%8DRIA"
-        }
-      ]
+      "cursos": []
     },
     "sete-quedas": {
       "nome": "Sete Quedas",
@@ -3919,11 +3904,11 @@
       "cursos": [
         {
           "titulo": "APRENDIZAGEM PROFISSIONAL RURAL EM ADMINISTRAÇÃO RURAL",
-          "periodo": "16/02 até 01/02/2027",
+          "periodo": "16/02 até 11/02/2027",
           "data_inicio": "16/02",
-          "data_fim": "01/02",
+          "data_fim": "11/02",
           "data_inicio_iso": "2026-02-16",
-          "data_fim_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-11",
           "carga_horaria": 888,
           "vagas": 25,
           "local": "SINDICATO RURAL DE SONORA",
@@ -4171,7 +4156,7 @@
           "data_fim_iso": "2026-12-17",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE VICENTINA",
+          "local": "ESCOLA ESTADUAL SAO JOSE",
           "status": "CONFIRMADO",
           "municipio_slug": "vicentina",
           "link": "https://senarms.org.br/curso?curso=731",
@@ -4882,7 +4867,6 @@
     "Nenhum curso vigente na página do SENAR para Caarapó.",
     "Nenhum curso vigente na página do SENAR para Corguinho.",
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
-    "Nenhum curso vigente na página do SENAR para Dois Irmãos do Buriti.",
     "Nenhum curso vigente na página do SENAR para Figueirão.",
     "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
@@ -4898,6 +4882,7 @@
     "Nenhum curso vigente na página do SENAR para Pedro Gomes.",
     "Nenhum curso vigente na página do SENAR para Ribas do Rio Pardo.",
     "Nenhum curso vigente na página do SENAR para Rochedo.",
+    "Nenhum curso vigente na página do SENAR para Selvíria.",
     "Nenhum curso vigente na página do SENAR para Sete Quedas."
   ],
   "divulgacoes": [
