@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-17T19:39:40.947101+00:00",
+  "gerado_em": "2026-12-17T23:30:36.225454+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -1516,7 +1516,7 @@
           "data_fim_iso": "2027-01-20",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE CHAPADÃO DO SUL",
+          "local": "CENTRO DE EQUOTERAPIA - APAE",
           "status": "CONFIRMADO",
           "municipio_slug": "chapadao-do-sul",
           "link": "https://senarms.org.br/curso?curso=800",
