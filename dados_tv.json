@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-16T18:50:19.820581+00:00",
+  "gerado_em": "2026-12-17T00:51:36.916392+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -489,21 +489,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "NR 31.13 - TRABALHADOR E VIGIA EM SECADORES, SILOS E ESPAÇOS CONFINADOS",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "ALCOOLVALE S/A ALCOOL E ACUCAR",
-          "status": "CONFIRMADO",
-          "municipio_slug": "aparecida-do-taboado",
-          "link": "https://senarms.org.br/curso?curso=484",
-          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
-        },
         {
           "titulo": "SANGRIA DE SERINGUEIRAS",
           "periodo": "14/01 até 15/01",
@@ -1280,7 +1265,7 @@
       "praca_milho": "Campo Grande",
       "praca_vaca": "Campo Grande",
       "regiao_soja": "Região Centro",
-      "regiao_boi": "Região Centro",
+      "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
           "titulo": "ARTESANATO CROCHÊ EM BARBANTE - 2027",
@@ -1744,7 +1729,7 @@
           "data_fim_iso": "2027-01-15",
           "carga_horaria": 16,
           "vagas": 10,
-          "local": "SINDICATO RURAL DE COXIM",
+          "local": "47º BATALHÃO DE INFANTARIA (47º BI)",
           "status": "CONFIRMADO",
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=800",
@@ -4073,7 +4058,7 @@
       "praca_milho": "Sidrolândia",
       "praca_vaca": "Sidrolândia",
       "regiao_soja": "Região Centro",
-      "regiao_boi": "Região Centro",
+      "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
           "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
@@ -4293,7 +4278,7 @@
       "praca_milho": "Mato Grosso do Sul",
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Região Centro",
-      "regiao_boi": "Região Centro",
+      "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
           "titulo": "ACESSO A MERCADOS PÚBLICOS E PRIVADOS",
@@ -4517,6 +4502,15 @@
     ],
     "noticias": [
       {
+        "titulo": "Com 192 cadeiras em conselhos, Famasul assume novas lideranças e reforça a voz do produtor de MS em 2026",
+        "link": "https://portal.sistemafamasul.com.br/noticias/com-192-cadeiras-em-conselhos-famasul-assume-novas-lideran%C3%A7as-e-refor%C3%A7a-voz-do-produtor-de",
+        "imagem": "https://portal.sistemafamasul.com.br/sites/default/files/blog/XVII%20Confer%C3%AAncia%20Estadual%20-%20foto%20Jo%C3%A3o%20Castro%20%2856%29_0.jpg",
+        "resumo": "Representar quem produz nas mesas onde se definem as regras do campo exigiu presença constante em 2026. A Federação da Agricultura e Pecuária de Mato Grosso do Sul atuou em colegiados municipais, estaduais e federais, e saiu dessas discussões com ganhos práticos para o produtor, como prazos maiores e regras mais…",
+        "fonte": "Sistema FAMASUL",
+        "data": "16/12/2026",
+        "qr": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27265%27%20height%3D%27265%27%20class%3D%27segno%27%3E%3Cg%20transform%3D%27scale%285%29%27%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%200h53v53h-53z%27%2F%3E%3Cpath%20class%3D%27qrline%27%20stroke%3D%27%23000%27%20d%3D%27M2%202.5h7m1%200h3m1%200h2m1%200h2m2%200h2m1%200h1m3%200h1m3%200h3m1%200h1m5%200h1m1%200h7m-49%201h1m5%200h1m1%200h2m3%200h3m2%200h3m1%200h2m3%200h3m1%200h5m2%200h3m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m6%200h1m3%200h3m1%200h1m2%200h1m2%200h5m2%200h1m1%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m6%200h1m3%200h2m1%200h2m2%200h10m1%200h3m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h4m1%200h1m1%200h2m2%200h1m1%200h6m3%200h3m3%200h2m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m4%200h1m1%200h4m3%200h3m3%200h1m1%200h2m1%200h2m4%200h2m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-39%201h1m1%200h1m4%200h2m2%200h2m3%200h1m1%200h1m1%200h1m2%200h2m4%200h2m-41%201h1m2%200h6m1%200h1m4%200h2m1%200h11m5%200h1m1%200h1m1%200h4m2%200h1m1%200h3m-49%201h4m1%200h1m4%200h2m1%200h1m3%200h1m1%200h16m2%200h4m1%200h1m2%200h3m-48%201h2m1%200h1m2%200h1m6%200h1m2%200h1m2%200h2m3%200h1m3%200h2m3%200h4m4%200h1m2%200h3m1%200h1m-46%201h1m3%200h10m2%200h5m1%200h3m4%200h2m5%200h3m1%200h4m-47%201h2m4%200h1m1%200h2m3%200h2m2%200h1m2%200h5m1%200h1m1%200h3m1%200h2m2%200h1m4%200h1m2%200h2m-44%201h1m4%200h1m4%200h2m1%200h2m1%200h3m2%200h1m2%200h5m1%200h2m4%200h2m2%200h1m4%200h1m-47%201h2m2%200h2m2%200h2m3%200h1m1%200h1m4%200h2m1%200h5m3%200h2m1%200h1m2%200h1m1%200h1m2%200h1m1%200h1m1%200h2m-47%201h4m7%200h1m1%200h1m1%200h1m2%200h1m1%200h2m1%200h1m4%200h2m6%200h1m1%200h1m1%200h1m2%200h2m1%200h1m-48%201h2m1%200h1m1%200h3m3%200h4m2%200h1m2%200h1m2%200h1m4%200h1m1%200h4m1%200h5m1%200h6m-48%201h1m2%200h1m6%200h1m4%200h2m1%200h1m2%200h1m1%200h1m4%200h1m1%200h2m2%200h2m3%200h2m1%200h2m1%200h2m-47%201h1m2%200h4m5%200h1m1%200h1m1%200h1m5%200h1m2%200h1m2%200h2m3%200h1m2%200h1m6%200h1m1%200h2m1%200h1m-48%201h3m1%200h1m1%200h1m1%200h3m1%200h1m3%200h1m1%200h2m4%200h2m1%200h4m2%200h1m2%200h2m2%200h2m2%200h1m1%200h2m-49%201h3m3%200h4m5%200h1m1%200h1m2%200h2m1%200h4m1%200h1m2%200h1m2%200h1m1%200h4m1%200h3m3%200h1m-48%201h2m1%200h2m4%200h2m1%200h1m1%200h1m3%200h6m2%200h1m2%200h3m1%200h11m1%200h2m-47%201h2m1%200h7m2%200h1m2%200h2m1%200h2m1%200h7m1%200h1m2%200h1m1%200h1m1%200h2m1%200h7m2%200h1m-48%201h4m3%200h4m4%200h1m2%200h4m3%200h1m2%200h2m1%200h1m1%200h1m2%200h2m1%200h1m3%200h3m1%200h1m-48%201h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h2m1%200h3m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m2%200h2m1%200h3m1%200h1m1%200h2m-45%201h4m3%200h2m1%200h1m3%200h2m1%200h5m3%200h2m1%200h2m1%200h2m1%200h4m1%200h1m3%200h1m-44%201h2m1%200h9m2%200h3m1%200h2m1%200h5m1%200h2m3%200h1m3%200h8m1%200h3m-49%201h1m4%200h1m1%200h3m3%200h3m1%200h1m2%200h1m1%200h1m1%200h1m2%200h1m5%200h1m4%200h3m3%200h3m-46%201h7m2%200h2m1%200h3m2%200h1m1%200h2m1%200h1m1%200h1m4%200h3m1%200h4m1%200h2m1%200h2m1%200h2m-42%201h1m5%200h2m3%200h1m1%200h3m3%200h1m2%200h2m1%200h2m1%200h5m1%200h2m1%200h2m1%200h3m-48%201h1m1%200h1m1%200h3m3%200h1m1%200h3m3%200h2m2%200h8m2%200h1m6%200h2m1%200h1m3%200h1m1%200h1m-49%201h1m3%200h2m1%200h5m1%200h3m2%200h1m2%200h5m1%200h3m1%200h1m1%200h3m2%200h3m1%200h1m2%200h1m-45%201h3m1%200h2m1%200h1m1%200h3m2%200h4m1%200h1m2%200h1m1%200h1m2%200h2m1%200h1m2%200h3m1%200h2m1%200h1m2%200h2m2%200h1m-49%201h3m2%200h1m1%200h2m3%200h4m1%200h6m1%200h2m1%200h5m1%200h6m2%200h1m1%200h4m-47%201h2m1%200h4m1%200h1m1%200h2m1%200h1m2%200h7m2%200h2m2%200h1m1%200h1m1%200h2m6%200h5m1%200h2m-48%201h2m1%200h2m1%200h1m1%200h1m1%200h1m1%200h1m1%200h3m3%200h4m1%200h2m1%200h4m1%200h2m1%200h1m1%200h1m1%200h1m3%200h2m1%200h1m-48%201h1m4%200h1m1%200h1m1%200h2m1%200h2m1%200h1m1%200h2m3%200h1m2%200h1m1%200h1m1%200h1m1%200h1m3%200h4m1%200h3m4%200h1m-48%201h3m3%200h3m1%200h1m1%200h1m3%200h1m2%200h1m2%200h2m1%200h2m1%200h2m1%200h2m1%200h2m1%200h4m2%200h1m1%200h1m-46%201h1m3%200h2m3%200h1m1%200h1m1%200h4m1%200h1m3%200h1m4%200h1m2%200h1m3%200h1m1%200h2m3%200h1m1%200h1m1%200h1m1%200h1m-48%201h3m3%200h3m3%200h2m1%200h1m4%200h3m2%200h1m3%200h1m3%200h2m1%200h1m1%200h1m4%200h4m-48%201h3m3%200h1m1%200h1m2%200h2m5%200h2m2%200h5m4%200h2m2%200h14m-41%201h1m2%200h1m2%200h3m2%200h1m2%200h1m3%200h5m2%200h2m1%200h1m2%200h2m3%200h2m1%200h1m-48%201h7m1%200h5m2%200h5m1%200h2m1%200h1m1%200h1m2%200h1m2%200h2m1%200h2m3%200h1m1%200h1m1%200h1m1%200h1m1%200h1m-49%201h1m5%200h1m1%200h2m1%200h5m1%200h1m1%200h2m1%200h1m3%200h1m1%200h4m1%200h1m4%200h3m3%200h2m1%200h1m-48%201h1m1%200h3m1%200h1m1%200h1m3%200h2m2%200h3m3%200h5m1%200h1m1%200h1m2%200h1m1%200h2m3%200h6m1%200h1m-48%201h1m1%200h3m1%200h1m1%200h1m1%200h5m3%200h1m1%200h1m4%200h1m1%200h4m1%200h8m1%200h1m1%200h1m1%200h4m-49%201h1m1%200h3m1%200h1m2%200h1m1%200h7m1%200h2m3%200h3m1%200h2m1%200h6m2%200h1m1%200h7m-48%201h1m5%200h1m3%200h3m1%200h1m1%200h1m4%200h1m1%200h1m1%200h1m1%200h1m2%200h1m1%200h4m3%200h1m1%200h2m2%200h4m-49%201h7m1%200h3m1%200h2m1%200h3m1%200h1m2%200h1m2%200h1m2%200h3m1%200h5m1%200h4m1%200h3m2%200h1%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+      },
+      {
         "titulo": "Pela quarta vez, Senar/MS está entre as melhores gestões de Mato Grosso do Sul",
         "link": "https://portal.sistemafamasul.com.br/noticias/pela-quarta-vez-senarms-est%C3%A1-entre-melhores-gest%C3%B5es-de-mato-grosso-do-sul",
         "imagem": "https://portal.sistemafamasul.com.br/sites/default/files/blog/capa%20MS%20Competitvo_0.JPG",
@@ -4578,39 +4572,60 @@
         "fonte": "Sistema FAMASUL",
         "data": "26/11/2026",
         "qr": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27265%27%20height%3D%27265%27%20class%3D%27segno%27%3E%3Cg%20transform%3D%27scale%285%29%27%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%200h53v53h-53z%27%2F%3E%3Cpath%20class%3D%27qrline%27%20stroke%3D%27%23000%27%20d%3D%27M2%202.5h7m1%200h6m1%200h1m1%200h4m2%200h1m4%200h3m5%200h2m2%200h1m1%200h7m-49%201h1m5%200h1m1%200h1m1%200h3m1%200h2m1%200h3m2%200h1m1%200h1m1%200h1m3%200h1m1%200h1m1%200h1m2%200h4m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m3%200h2m8%200h2m9%200h2m1%200h1m1%200h2m1%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h1m1%200h3m5%200h1m1%200h1m1%200h1m1%200h3m2%200h4m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m2%200h1m2%200h1m3%200h1m1%200h2m2%200h6m3%200h3m2%200h2m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m3%200h1m1%200h2m1%200h1m1%200h6m3%200h1m3%200h1m7%200h1m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h1m1%200h3m1%200h1m1%200h4m1%200h2m3%200h3m4%200h4m1%200h3m-41%201h1m1%200h2m1%200h3m1%200h1m2%200h4m1%200h4m1%200h7m4%200h2m7%200h1m2%200h1m1%200h2m-49%201h2m1%200h2m2%200h4m4%200h4m2%200h1m3%200h1m3%200h2m1%200h1m3%200h2m4%200h3m1%200h2m-47%201h1m1%200h2m1%200h2m3%200h3m5%200h3m2%200h1m2%200h1m1%200h3m2%200h1m1%200h1m3%200h1m1%200h1m1%200h1m-44%201h4m3%200h1m1%200h1m1%200h1m4%200h3m1%200h2m2%200h1m1%200h1m1%200h4m1%200h4m2%200h1m1%200h7m-49%201h1m1%200h2m2%200h1m1%200h5m1%200h1m3%200h2m1%200h1m1%200h2m1%200h1m2%200h3m3%200h2m1%200h1m1%200h1m2%200h1m1%200h3m-47%201h1m2%200h1m2%200h1m1%200h1m1%200h3m2%200h3m1%200h1m4%200h5m1%200h3m1%200h5m1%200h1m2%200h1m3%200h1m-48%201h1m2%200h1m1%200h1m4%200h2m1%200h2m2%200h1m2%200h3m1%200h2m1%200h1m1%200h1m1%200h1m2%200h6m1%200h1m2%200h3m-48%201h3m2%200h1m2%200h1m2%200h1m3%200h2m1%200h1m2%200h1m3%200h1m2%200h5m1%200h1m2%200h3m2%200h1m1%200h2m2%200h1m-47%201h1m1%200h5m2%200h1m5%200h1m3%200h1m1%200h1m1%200h3m3%200h4m2%200h2m1%200h1m2%200h2m1%200h3m-46%201h1m1%200h1m1%200h1m1%200h2m3%200h3m1%200h1m2%200h1m1%200h1m3%200h1m1%200h1m3%200h3m3%200h3m3%200h2m1%200h1m-49%201h1m2%200h1m1%200h3m2%200h4m2%200h2m1%200h1m4%200h1m3%200h2m1%200h1m2%200h2m2%200h4m2%200h2m1%200h2m-48%201h1m1%200h2m3%200h1m2%200h1m1%200h1m1%200h1m1%200h1m5%200h2m1%200h1m1%200h1m5%200h3m1%200h2m3%200h1m1%200h1m1%200h2m-48%201h2m3%200h1m2%200h2m1%200h2m1%200h1m4%200h1m2%200h1m1%200h1m1%200h2m1%200h1m2%200h3m1%200h2m2%200h1m1%200h1m1%200h1m1%200h2m-49%201h1m1%200h1m2%200h1m2%200h1m2%200h1m2%200h3m1%200h2m3%200h1m3%200h1m1%200h3m3%200h3m4%200h3m-45%201h3m1%200h5m2%200h2m3%200h1m1%200h3m1%200h6m1%200h3m1%200h2m1%200h2m2%200h5m-45%201h1m3%200h1m3%200h1m3%200h2m2%200h1m1%200h2m2%200h1m3%200h1m2%200h1m1%200h4m1%200h1m1%200h1m1%200h1m3%200h4m-48%201h3m1%200h1m1%200h1m1%200h10m2%200h3m1%200h1m1%200h1m2%200h3m1%200h1m1%200h3m1%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m3%200h1m1%200h1m2%200h1m3%200h1m2%200h3m3%200h1m1%200h2m1%200h3m3%200h2m1%200h1m3%200h1m1%200h3m-47%201h7m7%200h12m2%200h1m4%200h1m1%200h11m-48%201h1m7%200h4m2%200h4m3%200h1m2%200h1m3%200h2m2%200h1m1%200h1m-34%201h7m4%200h1m2%200h2m3%200h1m4%200h1m1%200h1m3%200h3m1%200h1m1%200h2m1%200h2m2%200h1m1%200h1m1%200h1m-49%201h1m3%200h1m2%200h2m2%200h1m1%200h1m2%200h3m1%200h1m4%200h1m1%200h3m3%200h2m2%200h1m2%200h3m2%200h1m2%200h1m-47%201h5m1%200h1m1%200h4m1%200h1m1%200h2m1%200h1m1%200h3m2%200h1m3%200h1m2%200h2m2%200h2m2%200h2m3%200h2m-47%201h1m4%200h4m3%200h2m1%200h1m1%200h1m1%200h1m1%200h1m4%200h1m6%200h2m1%200h8m1%200h2m-48%201h2m1%200h4m1%200h1m1%200h1m3%200h7m2%200h1m2%200h2m4%200h1m6%200h5m2%200h2m-49%201h1m2%200h1m3%200h1m1%200h2m1%200h2m5%200h1m4%200h4m1%200h2m2%200h1m1%200h3m1%200h1m1%200h1m1%200h1m-43%201h2m1%200h1m1%200h1m1%200h5m1%200h2m2%200h2m2%200h1m1%200h4m1%200h4m1%200h2m1%200h1m3%200h1m1%200h2m-38%201h9m3%200h1m1%200h2m2%200h2m4%200h2m1%200h1m1%200h1m2%200h1m2%200h2m1%200h3m-48%201h1m2%200h5m2%200h8m1%200h2m1%200h1m6%200h2m3%200h1m1%200h1m2%200h2m1%200h1m1%200h1m1%200h2m-48%201h1m3%200h2m1%200h1m1%200h1m1%200h3m4%200h3m4%200h1m1%200h1m3%200h1m1%200h1m2%200h5m1%200h3m1%200h3m-48%201h1m3%200h3m2%200h1m3%200h3m4%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h2m1%200h5m4%200h4m-47%201h3m4%200h1m1%200h1m1%200h2m3%200h5m3%200h5m2%200h1m2%200h1m4%200h1m6%200h2m-49%201h3m3%200h3m3%200h1m4%200h1m1%200h1m1%200h7m3%200h3m3%200h2m1%200h5m1%200h1m-39%201h1m1%200h2m1%200h1m1%200h2m1%200h1m3%200h1m3%200h4m1%200h6m2%200h2m3%200h3m1%200h1m-49%201h7m1%200h1m2%200h1m1%200h2m1%200h1m3%200h1m1%200h1m1%200h1m1%200h1m4%200h1m1%200h2m1%200h3m1%200h1m1%200h1m1%200h2m1%200h2m-49%201h1m5%200h1m1%200h1m1%200h1m1%200h4m4%200h1m1%200h1m3%200h1m1%200h2m5%200h3m1%200h2m3%200h2m2%200h1m-49%201h1m1%200h3m1%200h1m3%200h1m2%200h2m7%200h8m4%200h2m3%200h6m2%200h2m-49%201h1m1%200h3m1%200h1m1%200h1m5%200h1m1%200h3m2%200h2m2%200h2m2%200h2m4%200h3m1%200h1m1%200h1m1%200h3m2%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m1%200h4m1%200h1m2%200h5m4%200h2m1%200h3m1%200h2m3%200h1m3%200h6m-49%201h1m5%200h1m2%200h2m1%200h1m4%200h3m4%200h1m1%200h1m4%200h3m2%200h2m1%200h3m1%200h1m2%200h1m-47%201h7m1%200h3m1%200h1m5%200h1m1%200h1m2%200h1m5%200h3m3%200h2m1%200h1m2%200h1m3%200h4%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
-      },
-      {
-        "titulo": "Senar/MS alcança marca de meio milhão de atendimentos em assistência técnica no Estado",
-        "link": "https://portal.sistemafamasul.com.br/noticias/senarms-alcan%C3%A7a-marca-de-meio-milh%C3%A3o-de-atendimentos-em-assist%C3%AAncia-t%C3%A9cnica-no-estado",
-        "imagem": "https://portal.sistemafamasul.com.br/sites/default/files/blog/nova%20capa%20ateg%20_0.jpg",
-        "resumo": "O Senar/MS alcançou a marca de meio milhão de atendimentos por meio da Assistência Técnica e Gerencial (ATeG). O resultado consolida 12 anos de atuação junto aos produtores rurais do Estado, com foco no aumento da produtividade, na eficiência da gestão e na sustentabilidade das atividades agropecuárias.",
-        "fonte": "Sistema FAMASUL",
-        "data": "25/11/2026",
-        "qr": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27265%27%20height%3D%27265%27%20class%3D%27segno%27%3E%3Cg%20transform%3D%27scale%285%29%27%3E%3Cpath%20fill%3D%27%23fff%27%20d%3D%27M0%200h53v53h-53z%27%2F%3E%3Cpath%20class%3D%27qrline%27%20stroke%3D%27%23000%27%20d%3D%27M2%202.5h7m3%200h1m1%200h1m2%200h1m1%200h1m1%200h1m3%200h1m1%200h1m3%200h3m1%200h1m2%200h2m2%200h1m1%200h7m-49%201h1m5%200h1m3%200h2m1%200h1m1%200h1m1%200h1m1%200h5m2%200h1m1%200h1m3%200h9m1%200h1m5%200h1m-49%201h1m1%200h3m1%200h1m1%200h1m5%200h1m2%200h3m1%200h1m1%200h1m1%200h1m1%200h2m1%200h4m5%200h2m1%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m3%200h4m4%200h5m3%200h3m2%200h4m1%200h1m2%200h1m1%200h3m1%200h1m-49%201h1m1%200h3m1%200h1m1%200h2m1%200h3m4%200h1m2%200h6m2%200h3m3%200h1m1%200h1m4%200h1m1%200h3m1%200h1m-49%201h1m5%200h1m1%200h1m1%200h1m3%200h3m1%200h1m3%200h1m3%200h1m1%200h1m4%200h2m1%200h3m3%200h1m5%200h1m-49%201h7m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h7m-41%201h2m1%200h2m1%200h3m1%200h1m3%200h1m3%200h5m1%200h1m1%200h1m2%200h1m2%200h1m-41%201h1m1%200h5m3%200h1m1%200h2m1%200h1m1%200h10m2%200h2m5%200h2m1%200h2m1%200h5m-46%201h4m2%200h1m2%200h1m1%200h1m1%200h1m1%200h4m1%200h1m1%200h3m2%200h3m1%200h1m2%200h1m1%200h1m4%200h3m1%200h2m-48%201h2m1%200h4m3%200h2m2%200h1m2%200h1m1%200h1m2%200h3m1%200h1m3%200h5m1%200h1m1%200h1m2%200h1m5%200h2m-49%201h3m1%200h2m4%200h1m2%200h1m3%200h2m2%200h1m1%200h1m4%200h3m1%200h1m1%200h2m1%200h1m1%200h1m4%200h1m2%200h1m-47%201h1m1%200h2m1%200h3m2%200h4m1%200h2m3%200h5m4%200h2m2%200h4m1%200h2m2%200h1m1%200h3m-45%201h3m2%200h1m3%200h7m2%200h1m1%200h1m4%200h4m1%200h1m3%200h1m1%200h1m2%200h2m1%200h3m-47%201h1m1%200h2m1%200h1m2%200h2m3%200h1m4%200h2m1%200h2m2%200h2m3%200h5m3%200h1m3%200h2m2%200h2m-47%201h3m4%200h2m1%200h2m2%200h2m1%200h2m2%200h1m1%200h1m1%200h2m1%200h3m2%200h1m1%200h4m1%200h1m1%200h1m3%200h1m-48%201h1m1%200h1m2%200h3m1%200h2m1%200h2m1%200h3m1%200h1m1%200h4m1%200h1m1%200h1m5%200h2m1%200h6m2%200h1m-46%201h2m6%200h1m2%200h2m1%200h1m1%200h1m1%200h1m2%200h4m3%200h3m3%200h3m3%200h3m-43%201h6m1%200h1m1%200h1m2%200h2m1%200h4m4%200h1m1%200h2m5%200h1m1%200h1m2%200h1m1%200h2m2%200h2m1%200h2m-49%201h2m2%200h1m2%200h2m4%200h2m2%200h5m3%200h6m1%200h4m3%200h1m1%200h1m1%200h2m2%200h1m-46%201h1m3%200h2m3%200h5m2%200h1m1%200h5m1%200h1m4%200h1m4%200h1m1%200h5m3%200h1m1%200h1m-49%201h2m1%200h1m4%200h1m3%200h3m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m3%200h3m3%200h3m3%200h4m-45%201h1m1%200h8m1%200h1m1%200h2m1%200h3m3%200h7m2%200h2m1%200h1m1%200h10m1%200h2m-49%201h3m1%200h1m3%200h1m2%200h4m3%200h2m2%200h1m3%200h1m1%200h1m1%200h1m1%200h2m1%200h1m1%200h4m3%200h1m2%200h2m-48%201h4m1%200h1m1%200h2m2%200h2m3%200h1m2%200h3m1%200h1m1%200h2m1%200h1m1%200h1m3%200h2m1%200h3m1%200h1m1%200h4m-48%201h1m2%200h2m3%200h1m1%200h1m1%200h3m7%200h1m3%200h1m3%200h2m3%200h3m1%200h2m3%200h1m-45%201h1m1%200h9m2%200h1m1%200h1m1%200h2m1%200h1m1%200h6m1%200h1m3%200h3m2%200h7m2%200h2m-44%201h1m1%200h1m3%200h2m1%200h1m9%200h1m1%200h1m1%200h3m1%200h1m1%200h1m4%200h2m-41%201h1m5%200h3m1%200h2m1%200h1m2%200h3m1%200h3m2%200h2m2%200h3m4%200h5m1%200h1m2%200h3m-47%201h2m1%200h2m2%200h1m3%200h2m1%200h1m2%200h2m1%200h4m4%200h3m4%200h1m2%200h1m1%200h1m1%200h1m1%200h1m-44%201h3m1%200h3m1%200h2m1%200h1m1%200h1m6%200h3m2%200h1m3%200h1m1%200h3m1%200h3m2%200h2m2%200h3m-48%201h2m1%200h1m3%200h1m1%200h4m1%200h2m1%200h2m1%200h1m1%200h1m2%200h4m3%200h1m6%200h1m2%200h1m3%200h1m-47%201h2m1%200h1m1%200h3m2%200h5m1%200h1m2%200h3m2%200h2m4%200h1m2%200h1m1%200h4m1%200h1m2%200h1m1%200h3m-48%201h1m3%200h1m4%200h1m2%200h5m3%200h1m1%200h3m2%200h4m1%200h1m1%200h3m1%200h3m5%200h1m-48%201h2m2%200h1m1%200h1m1%200h3m1%200h1m1%200h3m1%200h2m2%200h1m1%200h2m1%200h1m3%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h4m1%200h2m-48%201h1m3%200h1m1%200h1m2%200h1m2%200h2m1%200h1m1%200h3m2%200h2m1%200h3m1%200h1m1%200h2m2%200h2m2%200h1m2%200h2m2%200h1m-45%201h2m1%200h2m1%200h1m2%200h4m1%200h2m1%200h1m1%200h1m2%200h2m2%200h2m3%200h3m2%200h2m1%200h1m1%200h1m1%200h1m1%200h1m-49%201h4m1%200h1m1%200h1m1%200h5m1%200h1m3%200h1m1%200h1m1%200h2m1%200h2m1%200h3m3%200h3m2%200h2m1%200h1m1%200h2m-46%201h1m3%200h2m1%200h1m6%200h1m1%200h3m2%200h4m5%200h1m2%200h3m1%200h1m1%200h1m1%200h3m3%200h1m-48%201h3m4%200h2m2%200h1m1%200h1m2%200h1m1%200h3m1%200h1m1%200h3m2%200h1m1%200h1m1%200h1m5%200h1m6%200h2m-49%201h3m3%200h1m1%200h1m1%200h1m2%200h2m3%200h9m2%200h1m1%200h1m1%200h1m1%200h3m1%200h10m-41%201h2m1%200h1m1%200h2m1%200h2m1%200h1m1%200h2m3%200h1m3%200h3m4%200h1m2%200h1m3%200h3m-47%201h7m2%200h1m2%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m1%200h1m6%200h2m1%200h3m1%200h1m1%200h1m1%200h1m2%200h2m-49%201h1m5%200h1m1%200h1m1%200h1m4%200h1m1%200h1m3%200h2m3%200h4m2%200h1m7%200h1m3%200h1m2%200h1m-48%201h1m1%200h3m1%200h1m1%200h2m1%200h2m7%200h7m4%200h1m1%200h1m1%200h4m1%200h8m-48%201h1m1%200h3m1%200h1m1%200h2m1%200h1m1%200h3m1%200h1m1%200h1m1%200h2m2%200h2m2%200h2m4%200h2m2%200h1m3%200h2m2%200h2m-49%201h1m1%200h3m1%200h1m1%200h1m5%200h1m1%200h1m1%200h2m3%200h4m1%200h1m2%200h1m1%200h2m1%200h1m1%200h1m2%200h3m1%200h1m-46%201h1m5%200h1m2%200h1m6%200h2m9%200h2m3%200h2m4%200h1m2%200h2m2%200h1m2%200h1m-49%201h7m1%200h1m2%200h6m1%200h1m1%200h1m2%200h1m2%200h1m2%200h2m3%200h4m7%200h4%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
       }
     ]
   },
   "cotacoes": {
     "soja": [
       {
+        "data": "16/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 378.72
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 378.04
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Norte",
+        "valor": 376.27
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Sul",
+        "valor": 378.72
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 378.72
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Oeste",
+        "valor": 377.08
+      },
+      {
         "data": "15/12/2026",
         "praca": "Região Sul",
         "valor": 378.72
       },
       {
         "data": "15/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 377.77
-      },
-      {
-        "data": "15/12/2026",
         "praca": "Região Nordeste",
         "valor": 378.72
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Oeste",
+        "valor": 375.45
       },
       {
         "data": "15/12/2026",
@@ -4624,22 +4639,12 @@
       },
       {
         "data": "15/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 377.77
+      },
+      {
+        "data": "15/12/2026",
         "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Sul",
-        "valor": 378.72
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Nordeste",
         "valor": 378.72
       },
       {
@@ -4654,6 +4659,11 @@
       },
       {
         "data": "14/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
         "praca": "Região Norte",
         "valor": 376.27
       },
@@ -4663,14 +4673,29 @@
         "valor": 377.77
       },
       {
+        "data": "14/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Sul",
+        "valor": 378.72
+      },
+      {
+        "data": "11/12/2026",
+        "praca": "Região Oeste",
+        "valor": 375.45
+      },
+      {
         "data": "11/12/2026",
         "praca": "Região Nordeste",
         "valor": 378.72
       },
       {
         "data": "11/12/2026",
-        "praca": "Região Norte",
-        "valor": 373.81
+        "praca": "Mato Grosso do Sul",
+        "valor": 378.56
       },
       {
         "data": "11/12/2026",
@@ -4684,18 +4709,8 @@
       },
       {
         "data": "11/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
-      },
-      {
-        "data": "11/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 378.56
-      },
-      {
-        "data": "10/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
+        "praca": "Região Norte",
+        "valor": 373.81
       },
       {
         "data": "10/12/2026",
@@ -4709,6 +4724,11 @@
       },
       {
         "data": "10/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 379.05
+      },
+      {
+        "data": "10/12/2026",
         "praca": "Região Nordeste",
         "valor": 378.72
       },
@@ -4719,13 +4739,23 @@
       },
       {
         "data": "10/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 379.05
+        "praca": "Região Oeste",
+        "valor": 375.45
       },
       {
         "data": "09/12/2026",
-        "praca": "Região Sul",
+        "praca": "Região Norte",
+        "valor": 373.81
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Região Sudeste",
         "valor": 383.64
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Região Oeste",
+        "valor": 375.45
       },
       {
         "data": "09/12/2026",
@@ -4734,75 +4764,25 @@
       },
       {
         "data": "09/12/2026",
-        "praca": "Região Norte",
-        "valor": 373.81
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 383.64
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Norte",
-        "valor": 373.81
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 379.0
-      },
-      {
-        "data": "08/12/2026",
         "praca": "Região Sul",
         "valor": 383.64
       },
       {
         "data": "08/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
+        "praca": "Região Norte",
+        "valor": 373.81
       },
       {
         "data": "08/12/2026",
         "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Nordeste",
         "valor": 378.72
       }
     ],
     "milho": [
       {
         "data": "09/12/2026",
-        "praca": "Sonora",
-        "valor": 148.0
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Campo Grande",
-        "valor": 153.0
-      },
-      {
-        "data": "09/12/2026",
         "praca": "Sidrolândia",
         "valor": 152.5
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 151.5
       },
       {
         "data": "09/12/2026",
@@ -4811,8 +4791,18 @@
       },
       {
         "data": "09/12/2026",
-        "praca": "Dourados",
+        "praca": "Campo Grande",
         "valor": 153.0
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "São Gabriel do Oeste",
+        "valor": 150.0
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 151.5
       },
       {
         "data": "09/12/2026",
@@ -4821,25 +4811,45 @@
       },
       {
         "data": "09/12/2026",
-        "praca": "São Gabriel do Oeste",
-        "valor": 150.0
+        "praca": "Sonora",
+        "valor": 148.0
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Dourados",
+        "valor": 153.0
       }
     ],
     "boi": [
       {
-        "data": "15/12/2026",
+        "data": "16/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 359.05
+      },
+      {
+        "data": "16/12/2026",
         "praca": "Região Sul",
         "valor": 361.51
       },
       {
-        "data": "15/12/2026",
+        "data": "16/12/2026",
         "praca": "Região Nordeste",
         "valor": 349.21
       },
       {
-        "data": "15/12/2026",
+        "data": "16/12/2026",
+        "praca": "Região Oeste",
+        "valor": 357.41
+      },
+      {
+        "data": "16/12/2026",
         "praca": "Região Norte",
         "valor": 359.05
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 357.25
       },
       {
         "data": "15/12/2026",
@@ -4848,6 +4858,16 @@
       },
       {
         "data": "15/12/2026",
+        "praca": "Região Sul",
+        "valor": 361.51
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
+      },
+      {
+        "data": "15/12/2026",
         "praca": "Região Sudeste",
         "valor": 359.05
       },
@@ -4857,19 +4877,19 @@
         "valor": 355.77
       },
       {
-        "data": "14/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
+        "data": "15/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 349.21
       },
       {
         "data": "14/12/2026",
-        "praca": "Região Norte",
+        "praca": "Região Sudeste",
         "valor": 359.05
       },
       {
         "data": "14/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
+        "praca": "Região Sul",
+        "valor": 361.51
       },
       {
         "data": "14/12/2026",
@@ -4878,8 +4898,18 @@
       },
       {
         "data": "14/12/2026",
-        "praca": "Região Sudeste",
+        "praca": "Região Norte",
         "valor": 359.05
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "11/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 363.97
       },
       {
         "data": "11/12/2026",
@@ -4893,33 +4923,13 @@
       },
       {
         "data": "11/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
-      },
-      {
-        "data": "11/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "11/12/2026",
         "praca": "Mato Grosso do Sul",
         "valor": 360.08
       },
       {
-        "data": "10/12/2026",
-        "praca": "Região Sul",
-        "valor": 363.97
-      },
-      {
-        "data": "10/12/2026",
-        "praca": "Região Norte",
-        "valor": 354.13
-      },
-      {
-        "data": "10/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
+        "data": "11/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
       },
       {
         "data": "10/12/2026",
@@ -4937,14 +4947,19 @@
         "valor": 344.3
       },
       {
-        "data": "09/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
+        "data": "10/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 363.97
       },
       {
-        "data": "09/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
+        "data": "10/12/2026",
+        "praca": "Região Sul",
+        "valor": 363.97
+      },
+      {
+        "data": "10/12/2026",
+        "praca": "Região Norte",
+        "valor": 354.13
       },
       {
         "data": "09/12/2026",
@@ -4953,62 +4968,27 @@
       },
       {
         "data": "09/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Região Sul",
-        "valor": 363.97
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 360.36
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 363.97
-      },
-      {
-        "data": "08/12/2026",
         "praca": "Região Oeste",
         "valor": 355.77
       },
       {
-        "data": "08/12/2026",
+        "data": "09/12/2026",
         "praca": "Região Sul",
         "valor": 363.97
       },
       {
-        "data": "08/12/2026",
-        "praca": "Região Centro",
+        "data": "09/12/2026",
+        "praca": "Região Norte",
         "valor": 359.05
       },
       {
         "data": "09/12/2026",
-        "praca": "São Gabriel do Oeste",
-        "valor": 49.5
+        "praca": "Região Sudeste",
+        "valor": 363.97
       },
       {
         "data": "09/12/2026",
-        "praca": "Campo Grande",
-        "valor": 49.0
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Sidrolândia",
-        "valor": 49.0
-      },
-      {
-        "data": "09/12/2026",
-        "praca": "Maracaju",
+        "praca": "Dourados",
         "valor": 52.0
       },
       {
@@ -5018,18 +4998,23 @@
       },
       {
         "data": "09/12/2026",
-        "praca": "Dourados",
-        "valor": 52.0
-      },
-      {
-        "data": "08/12/2026",
-        "praca": "Campo Grande",
+        "praca": "Sidrolândia",
         "valor": 49.0
       },
       {
-        "data": "08/12/2026",
+        "data": "09/12/2026",
         "praca": "São Gabriel do Oeste",
         "valor": 49.5
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Maracaju",
+        "valor": 52.0
+      },
+      {
+        "data": "09/12/2026",
+        "praca": "Campo Grande",
+        "valor": 49.0
       }
     ],
     "vaca": [
