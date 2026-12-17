@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-17T00:51:36.916392+00:00",
+  "gerado_em": "2026-12-17T07:04:22.335175+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -16,21 +16,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "CULTIVO DE FRUTÍFERAS EM VASOS",
-          "periodo": "17/12 até 19/12",
-          "data_inicio": "17/12",
-          "data_fim": "19/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-19",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE ÁGUA CLARA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "agua-clara",
-          "link": "https://senarms.org.br/curso?curso=645",
-          "fonte": "https://senarms.org.br/municipios?municipio=%C3%81GUA+CLARA"
-        },
         {
           "titulo": "PRODUÇÃO ARTESANAL DE DERIVADOS DO LEITE - 2027",
           "periodo": "12/01 até 14/01",
@@ -305,21 +290,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "PRODUÇÃO DE BOLOS E BISCOITOS CASEIROS",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE ANGÉLICA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "angelica",
-          "link": "https://senarms.org.br/curso?curso=819",
-          "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
-        },
-        {
           "titulo": "INFORMÁTICA BÁSICA",
           "periodo": "12/01 até 15/01",
           "data_inicio": "12/01",
@@ -422,6 +392,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "angelica",
           "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
+        },
+        {
+          "titulo": "PRODUÇÃO DE BOLOS E BISCOITOS CASEIROS - 2027",
+          "periodo": "26/01 até 27/01",
+          "data_inicio": "26/01",
+          "data_fim": "27/01",
+          "data_inicio_iso": "2027-01-26",
+          "data_fim_iso": "2027-01-27",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "APAE DE ANGÉLICA MS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "angelica",
+          "link": "https://senarms.org.br/curso?curso=1008",
           "fonte": "https://senarms.org.br/municipios?municipio=ANG%C3%89LICA"
         }
       ]
@@ -1624,23 +1609,7 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
-      "cursos": [
-        {
-          "titulo": "PRIMEIROS SOCORROS",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE CORUMBÁ",
-          "status": "CONFIRMADO",
-          "municipio_slug": "corumba",
-          "link": "https://senarms.org.br/curso?curso=800",
-          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
-        }
-      ]
+      "cursos": []
     },
     "costa-rica": {
       "nome": "Costa Rica",
@@ -1650,21 +1619,6 @@
       "regiao_soja": "Região Norte",
       "regiao_boi": "Região Norte",
       "cursos": [
-        {
-          "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "SINDICATO RURAL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "costa-rica",
-          "link": "https://senarms.org.br/curso?curso=731",
-          "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
-        },
         {
           "titulo": "ATENDIMENTO NO TURISMO RURAL",
           "periodo": "12/01 até 12/01",
@@ -2442,21 +2396,6 @@
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
-        {
-          "titulo": "EXCEL INTERMEDIÁRIO",
-          "periodo": "17/12 até 19/12",
-          "data_inicio": "17/12",
-          "data_fim": "19/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-19",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE IVINHEMA E NOVO HORIZONTE DO SUL",
-          "status": "CONFIRMADO",
-          "municipio_slug": "ivinhema",
-          "link": "https://senarms.org.br/curso?curso=795",
-          "fonte": "https://senarms.org.br/municipios?municipio=IVINHEMA"
-        },
         {
           "titulo": "CONFECÇÃO DE TRALHAS DE CABEÇA PARA EQUINOS (MATERIAL SINTÉTICO) - MÓDULO II - 2027",
           "periodo": "11/01 até 15/01",
@@ -3250,21 +3189,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "ASSENTAMENTO SERRA",
-          "status": "CONFIRMADO",
-          "municipio_slug": "paranaiba",
-          "link": "https://senarms.org.br/curso?curso=858",
-          "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
-        },
-        {
           "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
           "periodo": "11/01 até 12/01",
           "data_inicio": "11/01",
@@ -3367,6 +3291,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "paranaiba",
           "link": "https://senarms.org.br/curso?curso=915",
+          "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
+        },
+        {
+          "titulo": "ADMINISTRAÇÃO DA EMPRESA RURAL",
+          "periodo": "20/01 até 22/01",
+          "data_inicio": "20/01",
+          "data_fim": "22/01",
+          "data_inicio_iso": "2027-01-20",
+          "data_fim_iso": "2027-01-22",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PARANAÍBA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "paranaiba",
+          "link": "https://senarms.org.br/curso?curso=746",
           "fonte": "https://senarms.org.br/municipios?municipio=PARANA%C3%8DBA"
         }
       ]
@@ -3763,36 +3702,6 @@
       "regiao_boi": "Mato Grosso do Sul",
       "cursos": [
         {
-          "titulo": "FLORICULTURA - CACTOS, SUCULENTAS E ROSAS DO DESERTO",
-          "periodo": "17/12 até 18/12",
-          "data_inicio": "17/12",
-          "data_fim": "18/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-18",
-          "carga_horaria": 16,
-          "vagas": 10,
-          "local": "CENTRO DE ATENÇÃO PSICOSSOCIAL 1",
-          "status": "CONFIRMADO",
-          "municipio_slug": "rio-verde-de-mato-grosso",
-          "link": "https://senarms.org.br/curso?curso=773",
-          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
-        },
-        {
-          "titulo": "CULTIVO DE HORTALIÇAS FOLHOSAS",
-          "periodo": "17/12 até 19/12",
-          "data_inicio": "17/12",
-          "data_fim": "19/12",
-          "data_inicio_iso": "2026-12-17",
-          "data_fim_iso": "2026-12-19",
-          "carga_horaria": 24,
-          "vagas": 10,
-          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
-          "status": "CONFIRMADO",
-          "municipio_slug": "rio-verde-de-mato-grosso",
-          "link": "https://senarms.org.br/curso?curso=675",
-          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
-        },
-        {
           "titulo": "ARTESANATO - CROCHÊ EM LINHA FINA - 2027",
           "periodo": "11/01 até 14/01",
           "data_inicio": "11/01",
@@ -3880,6 +3789,36 @@
           "status": "CONFIRMADO",
           "municipio_slug": "rio-verde-de-mato-grosso",
           "link": "https://senarms.org.br/curso?curso=723",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "25/01 até 27/01",
+          "data_inicio": "25/01",
+          "data_fim": "27/01",
+          "data_inicio_iso": "2027-01-25",
+          "data_fim_iso": "2027-01-27",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO VERDE DE MATO GROSSO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-verde-de-mato-grosso",
+          "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
+        },
+        {
+          "titulo": "PROCESSAMENTO DA CARNE DE FRANGO",
+          "periodo": "27/01 até 28/01",
+          "data_inicio": "27/01",
+          "data_fim": "28/01",
+          "data_inicio_iso": "2027-01-27",
+          "data_fim_iso": "2027-01-28",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "PROJETO CASULO/COZINHA INDUSTRIAL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-verde-de-mato-grosso",
+          "link": "https://senarms.org.br/curso?curso=612",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+VERDE+DE+MATO+GROSSO"
         }
       ]
@@ -5143,6 +5082,7 @@
     "Nenhum curso vigente na página do SENAR para Bodoquena.",
     "Nenhum curso vigente na página do SENAR para Corguinho.",
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
+    "Nenhum curso vigente na página do SENAR para Corumbá.",
     "Nenhum curso vigente na página do SENAR para Figueirão.",
     "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
