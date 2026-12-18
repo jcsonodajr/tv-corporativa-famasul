@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-17T23:30:36.225454+00:00",
+  "gerado_em": "2026-12-18T05:01:28.223605+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -462,6 +462,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "antonio-joao",
           "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ANTÔNIO JOÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "antonio-joao",
+          "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
         }
       ]
@@ -1037,7 +1052,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "APICULTURA BÁSICA",
+          "periodo": "01/02 até 03/02",
+          "data_inicio": "01/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "ASSOCIAÇÃO DO ASSENTAMENTO SERRA ALEGRE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bodoquena",
+          "link": "https://senarms.org.br/curso?curso=255",
+          "fonte": "https://senarms.org.br/municipios?municipio=BODOQUENA"
+        }
+      ]
     },
     "bonito": {
       "nome": "Bonito",
@@ -1240,6 +1271,36 @@
           "status": "CONFIRMADO",
           "municipio_slug": "camapua",
           "link": "https://senarms.org.br/curso?curso=585",
+          "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CAMAPUÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "camapua",
+          "link": "https://senarms.org.br/curso?curso=991",
+          "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CAMAPUA - EXTENSÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "camapua",
+          "link": "https://senarms.org.br/curso?curso=1022",
           "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
         }
       ]
@@ -1609,7 +1670,38 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Região Oeste",
       "regiao_boi": "Região Oeste",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "CENTRO DE REFERENCIA ASSISTÊNCIA SOCIAL DE LADÁRIO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CORUMBÁ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        }
+      ]
     },
     "costa-rica": {
       "nome": "Costa Rica",
@@ -1732,6 +1824,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=570",
+          "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
+        },
+        {
+          "titulo": "ARTESANATO CROCHÊ EM BARBANTE - 2027",
+          "periodo": "01/02 até 04/02",
+          "data_inicio": "01/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE COXIM",
+          "status": "CONFIRMADO",
+          "municipio_slug": "coxim",
+          "link": "https://senarms.org.br/curso?curso=953",
           "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
         }
       ]
@@ -2226,6 +2333,36 @@
           "municipio_slug": "guia-lopes-da-laguna",
           "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
+        },
+        {
+          "titulo": "PRODUÇÃO ARTESANAL DE DERIVADOS DO LEITE - 2027",
+          "periodo": "01/02 até 03/02",
+          "data_inicio": "01/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE GUIA LOPES DA LAGUNA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "guia-lopes-da-laguna",
+          "link": "https://senarms.org.br/curso?curso=1004",
+          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
+        },
+        {
+          "titulo": "CONTROLE DE FORMIGAS CORTADEIRAS E CUPINS",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE GUIA LOPES DA LAGUNA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "guia-lopes-da-laguna",
+          "link": "https://senarms.org.br/curso?curso=572",
+          "fonte": "https://senarms.org.br/municipios?municipio=GUIA+LOPES+DA+LAGUNA"
         }
       ]
     },
@@ -2295,6 +2432,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "iguatemi",
           "link": "https://senarms.org.br/curso?curso=953",
+          "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE IGUATEMI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "iguatemi",
+          "link": "https://senarms.org.br/curso?curso=991",
           "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
         }
       ]
@@ -2504,6 +2656,21 @@
           "municipio_slug": "jaraguari",
           "link": "https://senarms.org.br/curso?curso=809",
           "fonte": "https://senarms.org.br/municipios?municipio=JARAGUARI"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "01/02 até 03/02",
+          "data_inicio": "01/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JARAGUARI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jaraguari",
+          "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARAGUARI"
         }
       ]
     },
@@ -2573,6 +2740,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "jardim",
           "link": "https://senarms.org.br/curso?curso=585",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
+        },
+        {
+          "titulo": "CORTE E COSTURA BÁSICO - 2027",
+          "periodo": "01/02 até 04/02",
+          "data_inicio": "01/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "CLUBE DAS MÃES DO DISTRITO DO BOQUEIRÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jardim",
+          "link": "https://senarms.org.br/curso?curso=938",
           "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
         }
       ]
@@ -2756,6 +2938,21 @@
           "municipio_slug": "maracaju",
           "link": "https://senarms.org.br/curso?curso=805",
           "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
+        },
+        {
+          "titulo": "NR 31.13 - TRABALHADOR E VIGIA EM SECADORES, SILOS E ESPAÇOS CONFINADOS",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE MARACAJU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "maracaju",
+          "link": "https://senarms.org.br/curso?curso=484",
+          "fonte": "https://senarms.org.br/municipios?municipio=MARACAJU"
         }
       ]
     },
@@ -2905,7 +3102,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Região Sul",
       "regiao_boi": "Região Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "CONDUTOR DE CAMINHÃO CANAVIEIRO - 2027",
+          "periodo": "01/02 até 03/02",
+          "data_inicio": "01/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE NAVIRAÍ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "navirai",
+          "link": "https://senarms.org.br/curso?curso=967",
+          "fonte": "https://senarms.org.br/municipios?municipio=NAVIRA%C3%8D"
+        }
+      ]
     },
     "nioaque": {
       "nome": "Nioaque",
@@ -2988,6 +3201,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "nioaque",
           "link": "https://senarms.org.br/curso?curso=861",
+          "fonte": "https://senarms.org.br/municipios?municipio=NIOAQUE"
+        },
+        {
+          "titulo": "ARTES EM TECIDOS: BONECAS E BICHINHOS DE PANO - 2027",
+          "periodo": "01/02 até 04/02",
+          "data_inicio": "01/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE NIOAQUE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nioaque",
+          "link": "https://senarms.org.br/curso?curso=1011",
           "fonte": "https://senarms.org.br/municipios?municipio=NIOAQUE"
         }
       ]
@@ -3410,6 +3638,21 @@
           "municipio_slug": "ponta-pora",
           "link": "https://senarms.org.br/curso?curso=919",
           "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
+        },
+        {
+          "titulo": "ASSOCIATIVISMO – EDUCAÇÃO PARA ORGANIZAÇÃO COMUNITÁRIA",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "CENTRO DE REFERENCIA DE ASSISTENCIA SOCIAL - COOPHA - PONTA PORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ponta-pora",
+          "link": "https://senarms.org.br/curso?curso=619",
+          "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
         }
       ]
     },
@@ -3690,6 +3933,21 @@
           "municipio_slug": "rio-negro",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
+        },
+        {
+          "titulo": "APLICAÇÃO DE VACINAS E MEDICAMENTOS EM BOVINOS - 2027",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO NEGRO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-negro",
+          "link": "https://senarms.org.br/curso?curso=993",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
         }
       ]
     },
@@ -3884,6 +4142,21 @@
           "municipio_slug": "santa-rita-do-pardo",
           "link": "https://senarms.org.br/curso?curso=915",
           "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
+        },
+        {
+          "titulo": "EQUIDEOCULTURA - DOMA RACIONAL",
+          "periodo": "01/02 até 05/02",
+          "data_inicio": "01/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 40,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SANTA RITA DO PARDO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "santa-rita-do-pardo",
+          "link": "https://senarms.org.br/curso?curso=688",
+          "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
         }
       ]
     },
@@ -3953,6 +4226,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "sao-gabriel-do-oeste",
           "link": "https://senarms.org.br/curso?curso=840",
+          "fonte": "https://senarms.org.br/municipios?municipio=S%C3%83O+GABRIEL+DO+OESTE"
+        },
+        {
+          "titulo": "PRODUÇÃO DE ALIMENTOS SAUDÁVEIS",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SÃO GABRIEL DO OESTE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "sao-gabriel-do-oeste",
+          "link": "https://senarms.org.br/curso?curso=602",
           "fonte": "https://senarms.org.br/municipios?municipio=S%C3%83O+GABRIEL+DO+OESTE"
         }
       ]
@@ -4293,6 +4581,51 @@
           "municipio_slug": "terenos",
           "link": "https://senarms.org.br/curso?curso=1008",
           "fonte": "https://senarms.org.br/municipios?municipio=TERENOS"
+        },
+        {
+          "titulo": "ARTESANATO CROCHÊ EM BARBANTE - 2027",
+          "periodo": "01/02 até 04/02",
+          "data_inicio": "01/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TERENOS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "terenos",
+          "link": "https://senarms.org.br/curso?curso=953",
+          "fonte": "https://senarms.org.br/municipios?municipio=TERENOS"
+        },
+        {
+          "titulo": "OPERADOR DE EMPILHADEIRA - 2027",
+          "periodo": "01/02 até 03/02",
+          "data_inicio": "01/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "RANCHO ESTRELA RIACHO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "terenos",
+          "link": "https://senarms.org.br/curso?curso=919",
+          "fonte": "https://senarms.org.br/municipios?municipio=TERENOS"
+        },
+        {
+          "titulo": "OPERADOR DE CAMINHÃO GUINDAUTO (MUNCK) - 2027",
+          "periodo": "01/02 até 03/02",
+          "data_inicio": "01/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TERENOS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "terenos",
+          "link": "https://senarms.org.br/curso?curso=923",
+          "fonte": "https://senarms.org.br/municipios?municipio=TERENOS"
         }
       ]
     },
@@ -4362,6 +4695,36 @@
           "status": "CONFIRMADO",
           "municipio_slug": "tres-lagoas",
           "link": "https://senarms.org.br/curso?curso=690",
+          "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
+        },
+        {
+          "titulo": "ARTESANATO - CROCHÊ EM LINHA FINA - 2027",
+          "periodo": "01/02 até 04/02",
+          "data_inicio": "01/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TRÊS LAGOAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tres-lagoas",
+          "link": "https://senarms.org.br/curso?curso=944",
+          "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
+        },
+        {
+          "titulo": "GESTÃO DE MARKETING NAS REDES SOCIAIS",
+          "periodo": "01/02 até 02/02",
+          "data_inicio": "01/02",
+          "data_fim": "02/02",
+          "data_inicio_iso": "2027-02-01",
+          "data_fim_iso": "2027-02-02",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TRÊS LAGOAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tres-lagoas",
+          "link": "https://senarms.org.br/curso?curso=798",
           "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
         }
       ]
@@ -5014,10 +5377,8 @@
     "Nenhum curso vigente na página do SENAR para Alcinópolis.",
     "Nenhum curso vigente na página do SENAR para Anaurilândia.",
     "Nenhum curso vigente na página do SENAR para Aral Moreira.",
-    "Nenhum curso vigente na página do SENAR para Bodoquena.",
     "Nenhum curso vigente na página do SENAR para Corguinho.",
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
-    "Nenhum curso vigente na página do SENAR para Corumbá.",
     "Nenhum curso vigente na página do SENAR para Figueirão.",
     "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
@@ -5026,7 +5387,6 @@
     "Nenhum curso vigente na página do SENAR para Juti.",
     "Nenhum curso vigente na página do SENAR para Ladário.",
     "Nenhum curso vigente na página do SENAR para Mundo Novo.",
-    "Nenhum curso vigente na página do SENAR para Naviraí.",
     "Nenhum curso vigente na página do SENAR para Novo Horizonte do Sul.",
     "Nenhum curso vigente na página do SENAR para Paraíso das Águas.",
     "Nenhum curso vigente na página do SENAR para Paranhos.",
