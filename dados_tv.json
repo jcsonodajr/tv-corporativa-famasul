@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-19T01:09:47.061838+00:00",
+  "gerado_em": "2026-12-19T07:43:49.371386+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -1472,6 +1472,21 @@
           "municipio_slug": "caracol",
           "link": "https://senarms.org.br/curso?curso=917",
           "fonte": "https://senarms.org.br/municipios?municipio=CARACOL"
+        },
+        {
+          "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
+          "periodo": "02/02 até 03/02",
+          "data_inicio": "02/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CARACOL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "caracol",
+          "link": "https://senarms.org.br/curso?curso=731",
+          "fonte": "https://senarms.org.br/municipios?municipio=CARACOL"
         }
       ]
     },
@@ -1511,6 +1526,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "cassilandia",
           "link": "https://senarms.org.br/curso?curso=909",
+          "fonte": "https://senarms.org.br/municipios?municipio=CASSIL%C3%82NDIA"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "02/02 até 04/02",
+          "data_inicio": "02/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CASSILÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "cassilandia",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=CASSIL%C3%82NDIA"
         }
       ]
@@ -1699,6 +1729,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "PROGRAMA INCLUSÃO DIGITAL RURAL",
+          "periodo": "02/02 até 04/02",
+          "data_inicio": "02/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "CENTRO DE REFERENCIA ASSISTÊNCIA SOCIAL DE LADÁRIO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=1030",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
@@ -3257,6 +3302,21 @@
           "municipio_slug": "nova-alvorada-do-sul",
           "link": "https://senarms.org.br/curso?curso=581",
           "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
+        },
+        {
+          "titulo": "BENEFICIAMENTO DA MANDIOCA",
+          "periodo": "02/02 até 03/02",
+          "data_inicio": "02/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "CENTRO DE REFERÊNCIA DE ASSISTÊNCIA SOCIAL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nova-alvorada-do-sul",
+          "link": "https://senarms.org.br/curso?curso=585",
+          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
         }
       ]
     },
@@ -4456,6 +4516,21 @@
           "municipio_slug": "tacuru",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=TACURU"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "02/02 até 05/02",
+          "data_inicio": "02/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TACURU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tacuru",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=TACURU"
         }
       ]
     },
@@ -4725,6 +4800,36 @@
           "status": "CONFIRMADO",
           "municipio_slug": "tres-lagoas",
           "link": "https://senarms.org.br/curso?curso=798",
+          "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
+        },
+        {
+          "titulo": "INFORMÁTICA INTERMEDIÁRIA",
+          "periodo": "02/02 até 05/02",
+          "data_inicio": "02/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TRÊS LAGOAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tres-lagoas",
+          "link": "https://senarms.org.br/curso?curso=809",
+          "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
+        },
+        {
+          "titulo": "APLICAÇÃO DE VACINAS E MEDICAMENTOS EM EQUINOS - 2027",
+          "periodo": "02/02 até 03/02",
+          "data_inicio": "02/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-02",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TRÊS LAGOAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tres-lagoas",
+          "link": "https://senarms.org.br/curso?curso=925",
           "fonte": "https://senarms.org.br/municipios?municipio=TR%C3%8AS+LAGOAS"
         }
       ]
