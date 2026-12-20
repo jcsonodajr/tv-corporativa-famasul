@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-20T00:44:21.940126+00:00",
+  "gerado_em": "2026-12-20T06:04:18.792655+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -138,6 +138,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "amambai",
           "link": "https://senarms.org.br/curso?curso=731",
+          "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
+        },
+        {
+          "titulo": "OPERADOR DE COLHEITADEIRA DE MILHO",
+          "periodo": "03/02 até 05/02",
+          "data_inicio": "03/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AMAMBAI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "amambai",
+          "link": "https://senarms.org.br/curso?curso=241",
           "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
         }
       ]
@@ -912,6 +927,21 @@
           "municipio_slug": "bataypora",
           "link": "https://senarms.org.br/curso?curso=840",
           "fonte": "https://senarms.org.br/municipios?municipio=BATAYPOR%C3%83"
+        },
+        {
+          "titulo": "BENEFICIAMENTO DA MANDIOCA",
+          "periodo": "03/02 até 04/02",
+          "data_inicio": "03/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BATAYPORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bataypora",
+          "link": "https://senarms.org.br/curso?curso=585",
+          "fonte": "https://senarms.org.br/municipios?municipio=BATAYPOR%C3%83"
         }
       ]
     },
@@ -1122,6 +1152,21 @@
           "municipio_slug": "bonito",
           "link": "https://senarms.org.br/curso?curso=779",
           "fonte": "https://senarms.org.br/municipios?municipio=BONITO"
+        },
+        {
+          "titulo": "ADMINISTRAÇÃO DA EMPRESA RURAL",
+          "periodo": "03/02 até 05/02",
+          "data_inicio": "03/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BONITO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bonito",
+          "link": "https://senarms.org.br/curso?curso=746",
+          "fonte": "https://senarms.org.br/municipios?municipio=BONITO"
         }
       ]
     },
@@ -1301,6 +1346,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "camapua",
           "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "03/02 até 05/02",
+          "data_inicio": "03/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CAMAPUÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "camapua",
+          "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
         }
       ]
@@ -1745,6 +1805,21 @@
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=1030",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "PROCESSAMENTO DO TOMATE - 2027",
+          "periodo": "03/02 até 04/02",
+          "data_inicio": "03/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "LIONS CLUB DE CORUMBÁ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=988",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
     },
@@ -1885,6 +1960,21 @@
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=953",
           "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
+        },
+        {
+          "titulo": "PRODUÇÃO DE BOLOS E BISCOITOS CASEIROS - 2027",
+          "periodo": "03/02 até 04/02",
+          "data_inicio": "03/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "47º BATALHÃO DE INFANTARIA (47º BI)",
+          "status": "CONFIRMADO",
+          "municipio_slug": "coxim",
+          "link": "https://senarms.org.br/curso?curso=1008",
+          "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
         }
       ]
     },
@@ -1924,6 +2014,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "deodapolis",
           "link": "https://senarms.org.br/curso?curso=950",
+          "fonte": "https://senarms.org.br/municipios?municipio=DEOD%C3%81POLIS"
+        },
+        {
+          "titulo": "SAÚDE DO IDOSO",
+          "periodo": "03/02 até 05/02",
+          "data_inicio": "03/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DEODÁPOLIS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "deodapolis",
+          "link": "https://senarms.org.br/curso?curso=813",
           "fonte": "https://senarms.org.br/municipios?municipio=DEOD%C3%81POLIS"
         }
       ]
@@ -2034,6 +2139,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "douradina",
           "link": "https://senarms.org.br/curso?curso=809",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADINA"
+        },
+        {
+          "titulo": "OPERADOR DE RETROESCAVADEIRA (LINHA AMARELA) - 2027",
+          "periodo": "03/02 até 05/02",
+          "data_inicio": "03/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOURADINA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "douradina",
+          "link": "https://senarms.org.br/curso?curso=917",
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADINA"
         }
       ]
@@ -2800,6 +2920,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "jardim",
           "link": "https://senarms.org.br/curso?curso=938",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
+        },
+        {
+          "titulo": "NR 31.15 - CAPACITAÇÃO PARA TRABALHO EM ALTURA",
+          "periodo": "03/02 até 04/02",
+          "data_inicio": "03/02",
+          "data_fim": "04/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-04",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JARDIM",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jardim",
+          "link": "https://senarms.org.br/curso?curso=485",
           "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
         }
       ]
@@ -3614,7 +3749,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "OPERADOR DE PÁ CARREGADEIRA (LINHA AMARELA) - 2027",
+          "periodo": "03/02 até 05/02",
+          "data_inicio": "03/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PEDRO GOMES",
+          "status": "CONFIRMADO",
+          "municipio_slug": "pedro-gomes",
+          "link": "https://senarms.org.br/curso?curso=915",
+          "fonte": "https://senarms.org.br/municipios?municipio=PEDRO+GOMES"
+        }
+      ]
     },
     "ponta-pora": {
       "nome": "Ponta Porã",
@@ -3937,6 +4088,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "rio-brilhante",
           "link": "https://senarms.org.br/curso?curso=725",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+BRILHANTE"
+        },
+        {
+          "titulo": "NOÇÕES DE PRIMEIROS SOCORROS",
+          "periodo": "03/02 até 03/02",
+          "data_inicio": "03/02",
+          "data_fim": "03/02",
+          "data_inicio_iso": "2027-02-03",
+          "data_fim_iso": "2027-02-03",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "APAE - ASSOCIAÇÃO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE RIO BRILHANTE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-brilhante",
+          "link": "https://senarms.org.br/curso?curso=805",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+BRILHANTE"
         }
       ]
@@ -5495,7 +5661,6 @@
     "Nenhum curso vigente na página do SENAR para Novo Horizonte do Sul.",
     "Nenhum curso vigente na página do SENAR para Paraíso das Águas.",
     "Nenhum curso vigente na página do SENAR para Paranhos.",
-    "Nenhum curso vigente na página do SENAR para Pedro Gomes.",
     "Nenhum curso vigente na página do SENAR para Rochedo.",
     "Nenhum curso vigente na página do SENAR para Sete Quedas.",
     "Nenhum curso vigente na página do SENAR para Vicentina."
