@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-21T01:05:34.222771+00:00",
+  "gerado_em": "2026-12-21T07:09:23.142295+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -153,6 +153,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "amambai",
           "link": "https://senarms.org.br/curso?curso=241",
+          "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
+        },
+        {
+          "titulo": "PRIMEIROS SOCORROS",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AMAMBAI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "amambai",
+          "link": "https://senarms.org.br/curso?curso=800",
           "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
         }
       ]
@@ -548,6 +563,21 @@
           "municipio_slug": "aparecida-do-taboado",
           "link": "https://senarms.org.br/curso?curso=974",
           "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
+        },
+        {
+          "titulo": "EDUCAÇÃO AMBIENTAL NO CAMPO",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aparecida-do-taboado",
+          "link": "https://senarms.org.br/curso?curso=744",
+          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
         }
       ]
     },
@@ -756,6 +786,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "bandeirantes",
           "link": "https://senarms.org.br/curso?curso=703",
+          "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BANDEIRANTES",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bandeirantes",
+          "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
         }
       ]
@@ -1247,6 +1292,21 @@
           "municipio_slug": "caarapo",
           "link": "https://senarms.org.br/curso?curso=1022",
           "fonte": "https://senarms.org.br/municipios?municipio=CAARAP%C3%93"
+        },
+        {
+          "titulo": "CULTIVO DE HORTALIÇAS LEGUMINOSAS - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "AGEPEN",
+          "status": "CONFIRMADO",
+          "municipio_slug": "caarapo",
+          "link": "https://senarms.org.br/curso?curso=975",
+          "fonte": "https://senarms.org.br/municipios?municipio=CAARAP%C3%93"
         }
       ]
     },
@@ -1601,6 +1661,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "cassilandia",
           "link": "https://senarms.org.br/curso?curso=725",
+          "fonte": "https://senarms.org.br/municipios?municipio=CASSIL%C3%82NDIA"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CASSILÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "cassilandia",
+          "link": "https://senarms.org.br/curso?curso=1022",
           "fonte": "https://senarms.org.br/municipios?municipio=CASSIL%C3%82NDIA"
         }
       ]
@@ -2100,6 +2175,21 @@
           "municipio_slug": "dois-irmaos-do-buriti",
           "link": "https://senarms.org.br/curso?curso=1023",
           "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        },
+        {
+          "titulo": "PRODUÇÃO DE ALIMENTOS SAUDÁVEIS",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "ESCOLA ESTADUAL PROFESSORA ESTEFANA CENTURION GAMBARRA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=602",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
         }
       ]
     },
@@ -2379,6 +2469,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "fatima-do-sul",
           "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
+        },
+        {
+          "titulo": "ORATÓRIA - COMUNICAÇÃO ASSERTIVA",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE FÁTIMA DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "fatima-do-sul",
+          "link": "https://senarms.org.br/curso?curso=731",
           "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
         }
       ]
@@ -2946,7 +3051,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "FLORICULTURA - CULTIVO DE ORQUÍDEAS - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JATEÍ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jatei",
+          "link": "https://senarms.org.br/curso?curso=980",
+          "fonte": "https://senarms.org.br/municipios?municipio=JATE%C3%8D"
+        }
+      ]
     },
     "juti": {
       "nome": "Juti",
@@ -3296,6 +3417,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "navirai",
           "link": "https://senarms.org.br/curso?curso=967",
+          "fonte": "https://senarms.org.br/municipios?municipio=NAVIRA%C3%8D"
+        },
+        {
+          "titulo": "CONDUTOR DE CAMINHÃO SEMIRREBOQUE PRANCHA - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "CASA DO TRABALHADOR",
+          "status": "CONFIRMADO",
+          "municipio_slug": "navirai",
+          "link": "https://senarms.org.br/curso?curso=931",
           "fonte": "https://senarms.org.br/municipios?municipio=NAVIRA%C3%8D"
         }
       ]
@@ -4383,6 +4519,21 @@
           "municipio_slug": "santa-rita-do-pardo",
           "link": "https://senarms.org.br/curso?curso=688",
           "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "04/02 até 06/02",
+          "data_inicio": "04/02",
+          "data_fim": "06/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-06",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SANTA RITA DO PARDO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "santa-rita-do-pardo",
+          "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
         }
       ]
     },
@@ -4503,7 +4654,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SETE QUEDAS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "sete-quedas",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=SETE+QUEDAS"
+        }
+      ]
     },
     "sidrolandia": {
       "nome": "Sidrolândia",
@@ -4736,6 +4903,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "taquarussu",
           "link": "https://senarms.org.br/curso?curso=731",
+          "fonte": "https://senarms.org.br/municipios?municipio=TAQUARUSSU"
+        },
+        {
+          "titulo": "MÓDULO II - PLANEJAMENTO DE VOOS PARA CAPTURA DE IMAGENS COM DRONE - 2027",
+          "periodo": "04/02 até 05/02",
+          "data_inicio": "04/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-04",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SECRETARIA DE ASSISTENCIA SOCIAL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "taquarussu",
+          "link": "https://senarms.org.br/curso?curso=937",
           "fonte": "https://senarms.org.br/municipios?municipio=TAQUARUSSU"
         }
       ]
@@ -5706,7 +5888,6 @@
     "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
     "Nenhum curso vigente na página do SENAR para Japorã.",
-    "Nenhum curso vigente na página do SENAR para Jateí.",
     "Nenhum curso vigente na página do SENAR para Juti.",
     "Nenhum curso vigente na página do SENAR para Ladário.",
     "Nenhum curso vigente na página do SENAR para Mundo Novo.",
@@ -5714,7 +5895,6 @@
     "Nenhum curso vigente na página do SENAR para Paraíso das Águas.",
     "Nenhum curso vigente na página do SENAR para Paranhos.",
     "Nenhum curso vigente na página do SENAR para Rochedo.",
-    "Nenhum curso vigente na página do SENAR para Sete Quedas.",
     "Nenhum curso vigente na página do SENAR para Vicentina."
   ],
   "divulgacoes": [
