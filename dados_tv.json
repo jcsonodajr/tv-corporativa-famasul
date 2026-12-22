@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-22T00:22:57.160927+00:00",
+  "gerado_em": "2026-12-22T07:28:31.198120+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -59,6 +59,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "agua-clara",
           "link": "https://senarms.org.br/curso?curso=720",
+          "fonte": "https://senarms.org.br/municipios?municipio=%C3%81GUA+CLARA"
+        },
+        {
+          "titulo": "CULTIVO DE FRUTÍFERAS EM VASOS - 2027",
+          "periodo": "05/02 até 06/02",
+          "data_inicio": "05/02",
+          "data_fim": "06/02",
+          "data_inicio_iso": "2027-02-05",
+          "data_fim_iso": "2027-02-06",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ÁGUA CLARA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "agua-clara",
+          "link": "https://senarms.org.br/curso?curso=969",
           "fonte": "https://senarms.org.br/municipios?municipio=%C3%81GUA+CLARA"
         }
       ]
@@ -1422,6 +1437,21 @@
           "municipio_slug": "camapua",
           "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
+        },
+        {
+          "titulo": "NOÇÕES DE PRIMEIROS SOCORROS",
+          "periodo": "05/02 até 05/02",
+          "data_inicio": "05/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-05",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CAMAPUÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "camapua",
+          "link": "https://senarms.org.br/curso?curso=805",
+          "fonte": "https://senarms.org.br/municipios?municipio=CAMAPU%C3%83"
         }
       ]
     },
@@ -1934,6 +1964,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "costa-rica",
           "link": "https://senarms.org.br/curso?curso=1030",
+          "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
+        },
+        {
+          "titulo": "NOÇÕES DE PRIMEIROS SOCORROS",
+          "periodo": "05/02 até 05/02",
+          "data_inicio": "05/02",
+          "data_fim": "05/02",
+          "data_inicio_iso": "2027-02-05",
+          "data_fim_iso": "2027-02-05",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "IACO AGRICOLA S/A",
+          "status": "CONFIRMADO",
+          "municipio_slug": "costa-rica",
+          "link": "https://senarms.org.br/curso?curso=805",
           "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
         }
       ]
