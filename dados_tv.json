@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-23T08:41:58.828514+00:00",
+  "gerado_em": "2026-12-23T16:28:39.003688+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -5378,13 +5378,48 @@
   "cotacoes": {
     "soja": [
       {
-        "data": "18/12/2026",
+        "data": "21/12/2026",
+        "praca": "Ponta Porã",
+        "valor": 145.5
+      },
+      {
+        "data": "21/12/2026",
+        "praca": "Maracaju",
+        "valor": 146.0
+      },
+      {
+        "data": "21/12/2026",
+        "praca": "São Gabriel do Oeste",
+        "valor": 145.5
+      },
+      {
+        "data": "21/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 145.57
+      },
+      {
+        "data": "21/12/2026",
+        "praca": "Sidrolândia",
+        "valor": 145.5
+      },
+      {
+        "data": "21/12/2026",
+        "praca": "Sonora",
+        "valor": 143.0
+      },
+      {
+        "data": "21/12/2026",
+        "praca": "Dourados",
+        "valor": 147.0
+      },
+      {
+        "data": "21/12/2026",
         "praca": "Campo Grande",
         "valor": 146.5
       },
       {
         "data": "18/12/2026",
-        "praca": "Ponta Porã",
+        "praca": "Sidrolândia",
         "valor": 145.5
       },
       {
@@ -5394,12 +5429,7 @@
       },
       {
         "data": "18/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 145.57
-      },
-      {
-        "data": "18/12/2026",
-        "praca": "Sidrolândia",
+        "praca": "Ponta Porã",
         "valor": 145.5
       },
       {
@@ -5409,8 +5439,8 @@
       },
       {
         "data": "18/12/2026",
-        "praca": "São Gabriel do Oeste",
-        "valor": 145.5
+        "praca": "Campo Grande",
+        "valor": 146.5
       },
       {
         "data": "18/12/2026",
@@ -5418,24 +5448,144 @@
         "valor": 143.0
       },
       {
-        "data": "14/12/2026",
-        "praca": "Maracaju",
-        "valor": 52.0
+        "data": "18/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 145.57
       },
       {
-        "data": "14/12/2026",
-        "praca": "Ponta Porã",
-        "valor": 50.5
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Sidrolândia",
-        "valor": 49.0
+        "data": "18/12/2026",
+        "praca": "São Gabriel do Oeste",
+        "valor": 145.5
       },
       {
         "data": "14/12/2026",
         "praca": "Dourados",
         "valor": 52.0
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Região Sul",
+        "valor": 361.51
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 359.05
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Região Centro",
+        "valor": 373.81
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 349.21
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 357.25
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
+      },
+      {
+        "data": "17/12/2026",
+        "praca": "Região Oeste",
+        "valor": 357.41
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 359.05
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 349.21
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Sul",
+        "valor": 361.51
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Região Oeste",
+        "valor": 357.41
+      },
+      {
+        "data": "16/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 357.25
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Sul",
+        "valor": 361.51
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Nordeste",
+        "valor": 349.21
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Mato Grosso do Sul",
+        "valor": 356.92
+      },
+      {
+        "data": "15/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 359.05
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Sudeste",
+        "valor": 359.05
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Norte",
+        "valor": 359.05
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Centro",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Sul",
+        "valor": 361.51
       },
       {
         "data": "14/12/2026",
@@ -5444,8 +5594,23 @@
       },
       {
         "data": "14/12/2026",
-        "praca": "Sonora",
-        "valor": 148.0
+        "praca": "Região Nordeste",
+        "valor": 378.72
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Região Oeste",
+        "valor": 355.77
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Sidrolândia",
+        "valor": 49.0
+      },
+      {
+        "data": "14/12/2026",
+        "praca": "Maracaju",
+        "valor": 52.0
       },
       {
         "data": "14/12/2026",
@@ -5458,144 +5623,9 @@
         "valor": 49.5
       },
       {
-        "data": "17/12/2026",
-        "praca": "Região Oeste",
-        "valor": 357.41
-      },
-      {
-        "data": "17/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 357.25
-      },
-      {
-        "data": "17/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
-      },
-      {
-        "data": "17/12/2026",
-        "praca": "Região Centro",
-        "valor": 373.81
-      },
-      {
-        "data": "17/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 359.05
-      },
-      {
-        "data": "17/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 349.21
-      },
-      {
-        "data": "17/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Região Oeste",
-        "valor": 357.41
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 359.05
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 357.25
-      },
-      {
-        "data": "16/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 349.21
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Mato Grosso do Sul",
-        "valor": 356.92
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 349.21
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
-      },
-      {
-        "data": "15/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 359.05
-      },
-      {
         "data": "14/12/2026",
-        "praca": "Região Centro",
-        "valor": 378.72
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Sudeste",
-        "valor": 359.05
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Norte",
-        "valor": 359.05
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Nordeste",
-        "valor": 378.72
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Sul",
-        "valor": 361.51
-      },
-      {
-        "data": "14/12/2026",
-        "praca": "Região Oeste",
-        "valor": 355.77
-      },
-      {
-        "data": "11/12/2026",
-        "praca": "Região Oeste",
-        "valor": 375.45
+        "praca": "Ponta Porã",
+        "valor": 50.5
       }
     ],
     "milho": [
