@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-26T02:52:56.676566+00:00",
+  "gerado_em": "2026-12-26T09:42:18.428909+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -183,6 +183,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "amambai",
           "link": "https://senarms.org.br/curso?curso=800",
+          "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
+        },
+        {
+          "titulo": "ANÁLISE E CLASSIFICAÇÃO DE GRÃOS (SOJA E MILHO) - 2027",
+          "periodo": "09/02 até 12/02",
+          "data_inicio": "09/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-09",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AMAMBAI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "amambai",
+          "link": "https://senarms.org.br/curso?curso=928",
           "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
         }
       ]
@@ -2564,7 +2579,23 @@
       "praca_vaca": "Dourados",
       "regiao_soja": "Região Sul",
       "regiao_boi": "Região Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "CULINÁRIA REGIONAL SUL-MATOGROSSENSE",
+          "periodo": "09/02 até 10/02",
+          "data_inicio": "09/02",
+          "data_fim": "10/02",
+          "data_inicio_iso": "2027-02-09",
+          "data_fim_iso": "2027-02-10",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE GLÓRIA DE DOURADOS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "gloria-de-dourados",
+          "link": "https://senarms.org.br/curso?curso=861",
+          "fonte": "https://senarms.org.br/municipios?municipio=GL%C3%93RIA+DE+DOURADOS"
+        }
+      ]
     },
     "guia-lopes-da-laguna": {
       "nome": "Guia Lopes da Laguna",
@@ -5975,7 +6006,6 @@
     "Nenhum curso vigente na página do SENAR para Corguinho.",
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
     "Nenhum curso vigente na página do SENAR para Figueirão.",
-    "Nenhum curso vigente na página do SENAR para Glória de Dourados.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
     "Nenhum curso vigente na página do SENAR para Japorã.",
     "Nenhum curso vigente na página do SENAR para Juti.",
