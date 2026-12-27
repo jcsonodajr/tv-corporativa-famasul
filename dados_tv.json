@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-27T00:32:54.281555+00:00",
+  "gerado_em": "2026-12-27T07:00:04.113250+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -198,6 +198,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "amambai",
           "link": "https://senarms.org.br/curso?curso=928",
+          "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "10/02 até 12/02",
+          "data_inicio": "10/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE AMAMBAI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "amambai",
+          "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=AMAMBAI"
         }
       ]
@@ -832,6 +847,21 @@
           "municipio_slug": "bandeirantes",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "10/02 até 11/02",
+          "data_inicio": "10/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-11",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BANDEIRANTES",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bandeirantes",
+          "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
         }
       ]
     },
@@ -1256,6 +1286,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "bonito",
           "link": "https://senarms.org.br/curso?curso=746",
+          "fonte": "https://senarms.org.br/municipios?municipio=BONITO"
+        },
+        {
+          "titulo": "GESTÃO DE MARKETING NAS REDES SOCIAIS",
+          "periodo": "10/02 até 11/02",
+          "data_inicio": "10/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-11",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BONITO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bonito",
+          "link": "https://senarms.org.br/curso?curso=798",
           "fonte": "https://senarms.org.br/municipios?municipio=BONITO"
         }
       ]
@@ -1955,6 +2000,51 @@
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=988",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "OPERADOR DE PÁ CARREGADEIRA (LINHA AMARELA) - 2027",
+          "periodo": "10/02 até 12/02",
+          "data_inicio": "10/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "COMANDO DO 6º DISTRITO NAVAL - MARINHA DO BRASIL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=915",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "CONSERVA DE HORTALIÇAS",
+          "periodo": "10/02 até 11/02",
+          "data_inicio": "10/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-11",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "VERA LUCIA BATISTA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=723",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "ARTESANATO DE BORDADO EM PONTO CRIVO - 2027",
+          "periodo": "10/02 até 13/02",
+          "data_inicio": "10/02",
+          "data_fim": "13/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-13",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "CENTRO DE REFERENCIA ASSISTÊNCIA SOCIAL DE LADÁRIO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=962",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
     },
@@ -2560,6 +2650,21 @@
           "municipio_slug": "fatima-do-sul",
           "link": "https://senarms.org.br/curso?curso=731",
           "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
+        },
+        {
+          "titulo": "FLORICULTURA - CACTOS, SUCULENTAS E ROSAS DO DESERTO",
+          "periodo": "10/02 até 11/02",
+          "data_inicio": "10/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-11",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "FUNDO MUNICIPAL ASSISTENCIA SOCIAL- MS MIRIM CULTURAMA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "fatima-do-sul",
+          "link": "https://senarms.org.br/curso?curso=773",
+          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
         }
       ]
     },
@@ -2849,6 +2954,21 @@
           "municipio_slug": "inocencia",
           "link": "https://senarms.org.br/curso?curso=731",
           "fonte": "https://senarms.org.br/municipios?municipio=INOC%C3%8ANCIA"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "10/02 até 13/02",
+          "data_inicio": "10/02",
+          "data_fim": "13/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-13",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "ESCOLA JOSÉ PONCE DE ARRUDA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "inocencia",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=INOC%C3%8ANCIA"
         }
       ]
     },
@@ -3132,6 +3252,36 @@
           "municipio_slug": "jardim",
           "link": "https://senarms.org.br/curso?curso=485",
           "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
+        },
+        {
+          "titulo": "OPERADOR DE EMPILHADEIRA - 2027",
+          "periodo": "10/02 até 12/02",
+          "data_inicio": "10/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JARDIM",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jardim",
+          "link": "https://senarms.org.br/curso?curso=919",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "10/02 até 13/02",
+          "data_inicio": "10/02",
+          "data_fim": "13/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-13",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "CLUBE DAS MÃES DO DISTRITO DO BOQUEIRÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jardim",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARDIM"
         }
       ]
     },
@@ -3156,6 +3306,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "jatei",
           "link": "https://senarms.org.br/curso?curso=980",
+          "fonte": "https://senarms.org.br/municipios?municipio=JATE%C3%8D"
+        },
+        {
+          "titulo": "INFORMÁTICA INTERMEDIÁRIA",
+          "periodo": "10/02 até 13/02",
+          "data_inicio": "10/02",
+          "data_fim": "13/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-13",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JATEÍ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jatei",
+          "link": "https://senarms.org.br/curso?curso=809",
           "fonte": "https://senarms.org.br/municipios?municipio=JATE%C3%8D"
         }
       ]
@@ -3623,6 +3788,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "nioaque",
           "link": "https://senarms.org.br/curso?curso=1011",
+          "fonte": "https://senarms.org.br/municipios?municipio=NIOAQUE"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "10/02 até 12/02",
+          "data_inicio": "10/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-10",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE NIOAQUE",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nioaque",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=NIOAQUE"
         }
       ]
