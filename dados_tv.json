@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2026-12-27T23:41:12.756971+00:00",
+  "gerado_em": "2026-12-28T05:57:45.537876+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -74,6 +74,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "agua-clara",
           "link": "https://senarms.org.br/curso?curso=969",
+          "fonte": "https://senarms.org.br/municipios?municipio=%C3%81GUA+CLARA"
+        },
+        {
+          "titulo": "CONSERVA DE HORTALIÇAS",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ÁGUA CLARA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "agua-clara",
+          "link": "https://senarms.org.br/curso?curso=723",
           "fonte": "https://senarms.org.br/municipios?municipio=%C3%81GUA+CLARA"
         }
       ]
@@ -553,6 +568,21 @@
           "municipio_slug": "antonio-joao",
           "link": "https://senarms.org.br/curso?curso=936",
           "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ANTÔNIO JOÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "antonio-joao",
+          "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
         }
       ]
     },
@@ -622,6 +652,51 @@
           "status": "CONFIRMADO",
           "municipio_slug": "aparecida-do-taboado",
           "link": "https://senarms.org.br/curso?curso=744",
+          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
+        },
+        {
+          "titulo": "PRIMEIROS SOCORROS",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aparecida-do-taboado",
+          "link": "https://senarms.org.br/curso?curso=800",
+          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
+        },
+        {
+          "titulo": "PASSOS PARA O PRIMEIRO EMPREGO - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aparecida-do-taboado",
+          "link": "https://senarms.org.br/curso?curso=991",
+          "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
+        },
+        {
+          "titulo": "QUALIDADE DA SANGRIA - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE APARECIDA DO TABOADO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "aparecida-do-taboado",
+          "link": "https://senarms.org.br/curso?curso=974",
           "fonte": "https://senarms.org.br/municipios?municipio=APARECIDA+DO+TABOADO"
         }
       ]
@@ -861,6 +936,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "bandeirantes",
           "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
+        },
+        {
+          "titulo": "EXCEL BÁSICO",
+          "periodo": "11/02 até 13/02",
+          "data_inicio": "11/02",
+          "data_fim": "13/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-13",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BANDEIRANTES",
+          "status": "CONFIRMADO",
+          "municipio_slug": "bandeirantes",
+          "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=BANDEIRANTES"
         }
       ]
@@ -1341,6 +1431,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "brasilandia",
           "link": "https://senarms.org.br/curso?curso=799",
+          "fonte": "https://senarms.org.br/municipios?municipio=BRASIL%C3%82NDIA"
+        },
+        {
+          "titulo": "NOÇÕES DE PRIMEIROS SOCORROS",
+          "periodo": "11/02 até 11/02",
+          "data_inicio": "11/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-11",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE BRASILÂNDIA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "brasilandia",
+          "link": "https://senarms.org.br/curso?curso=805",
           "fonte": "https://senarms.org.br/municipios?municipio=BRASIL%C3%82NDIA"
         }
       ]
@@ -2045,6 +2150,21 @@
           "municipio_slug": "corumba",
           "link": "https://senarms.org.br/curso?curso=962",
           "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
+        },
+        {
+          "titulo": "(DRONE) – MÓDULO I – OPERAÇÃO DE AERONAVE REMOTAMENTE PILOTADA - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE CORUMBÁ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "corumba",
+          "link": "https://senarms.org.br/curso?curso=936",
+          "fonte": "https://senarms.org.br/municipios?municipio=CORUMB%C3%81"
         }
       ]
     },
@@ -2215,6 +2335,21 @@
           "municipio_slug": "coxim",
           "link": "https://senarms.org.br/curso?curso=1008",
           "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
+        },
+        {
+          "titulo": "PRODUÇÃO DE SALGADOS - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "47º BATALHÃO DE INFANTARIA (47º BI)",
+          "status": "CONFIRMADO",
+          "municipio_slug": "coxim",
+          "link": "https://senarms.org.br/curso?curso=1023",
+          "fonte": "https://senarms.org.br/municipios?municipio=COXIM"
         }
       ]
     },
@@ -2355,6 +2490,21 @@
           "municipio_slug": "dois-irmaos-do-buriti",
           "link": "https://senarms.org.br/curso?curso=602",
           "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        },
+        {
+          "titulo": "PROCESSAMENTO DO MILHO",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOIS IRMÃOS DO BURITI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=870",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
         }
       ]
     },
@@ -2409,6 +2559,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "douradina",
           "link": "https://senarms.org.br/curso?curso=917",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADINA"
+        },
+        {
+          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOURADINA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "douradina",
+          "link": "https://senarms.org.br/curso?curso=1021",
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADINA"
         }
       ]
@@ -2675,7 +2840,23 @@
       "praca_vaca": "Mato Grosso do Sul",
       "regiao_soja": "Mato Grosso do Sul",
       "regiao_boi": "Mato Grosso do Sul",
-      "cursos": []
+      "cursos": [
+        {
+          "titulo": "PRODUÇÃO DE SALGADOS - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE FIGUEIRÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "figueirao",
+          "link": "https://senarms.org.br/curso?curso=1023",
+          "fonte": "https://senarms.org.br/municipios?municipio=FIGUEIR%C3%83O"
+        }
+      ]
     },
     "gloria-de-dourados": {
       "nome": "Glória de Dourados",
@@ -2913,6 +3094,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "iguatemi",
           "link": "https://senarms.org.br/curso?curso=991",
+          "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
+        },
+        {
+          "titulo": "BOAS PRÁTICAS PARA SERVIÇOS DE ALIMENTAÇÃO - 2027",
+          "periodo": "11/02 até 11/02",
+          "data_inicio": "11/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-11",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "ASSENTAMENTO RANHCHO LOMA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "iguatemi",
+          "link": "https://senarms.org.br/curso?curso=1007",
           "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
         }
       ]
@@ -3858,6 +4054,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "nova-alvorada-do-sul",
           "link": "https://senarms.org.br/curso?curso=585",
+          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
+        },
+        {
+          "titulo": "CONFEITARIA BOLOS DECORADOS - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE NOVA ALVORADA DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nova-alvorada-do-sul",
+          "link": "https://senarms.org.br/curso?curso=1022",
           "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
         }
       ]
@@ -5135,6 +5346,21 @@
           "municipio_slug": "tacuru",
           "link": "https://senarms.org.br/curso?curso=808",
           "fonte": "https://senarms.org.br/municipios?municipio=TACURU"
+        },
+        {
+          "titulo": "MÓDULO II - PLANEJAMENTO DE VOOS PARA CAPTURA DE IMAGENS COM DRONE - 2027",
+          "periodo": "11/02 até 12/02",
+          "data_inicio": "11/02",
+          "data_fim": "12/02",
+          "data_inicio_iso": "2027-02-11",
+          "data_fim_iso": "2027-02-12",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE TACURU",
+          "status": "CONFIRMADO",
+          "municipio_slug": "tacuru",
+          "link": "https://senarms.org.br/curso?curso=937",
+          "fonte": "https://senarms.org.br/municipios?municipio=TACURU"
         }
       ]
     },
@@ -6185,7 +6411,6 @@
     "Nenhum curso vigente na página do SENAR para Aral Moreira.",
     "Nenhum curso vigente na página do SENAR para Corguinho.",
     "Nenhum curso vigente na página do SENAR para Coronel Sapucaia.",
-    "Nenhum curso vigente na página do SENAR para Figueirão.",
     "Nenhum curso vigente na página do SENAR para Itaquiraí.",
     "Nenhum curso vigente na página do SENAR para Japorã.",
     "Nenhum curso vigente na página do SENAR para Juti.",
