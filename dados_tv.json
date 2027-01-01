@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2027-01-01T03:42:55.071717+00:00",
+  "gerado_em": "2027-01-01T12:32:46.422599+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -582,6 +582,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "antonio-joao",
           "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
+        },
+        {
+          "titulo": "FLORICULTURA - CULTIVO DE ORQUÍDEAS - 2027",
+          "periodo": "15/02 até 16/02",
+          "data_inicio": "15/02",
+          "data_fim": "16/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-16",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ANTÔNIO JOÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "antonio-joao",
+          "link": "https://senarms.org.br/curso?curso=980",
           "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
         }
       ]
@@ -2220,6 +2235,21 @@
           "municipio_slug": "costa-rica",
           "link": "https://senarms.org.br/curso?curso=805",
           "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "15/02 até 18/02",
+          "data_inicio": "15/02",
+          "data_fim": "18/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-18",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SECRETARA MUNICIPAL DE EDUCAÇÃO DE PARAÍSO DAS ÁGUAS/MS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "costa-rica",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
         }
       ]
     },
@@ -2505,6 +2535,21 @@
           "municipio_slug": "dois-irmaos-do-buriti",
           "link": "https://senarms.org.br/curso?curso=870",
           "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        },
+        {
+          "titulo": "ARTESANATO DE BORDADO LIVRE - 2027",
+          "periodo": "15/02 até 18/02",
+          "data_inicio": "15/02",
+          "data_fim": "18/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-18",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOIS IRMÃOS DO BURITI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=959",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
         }
       ]
     },
@@ -2574,6 +2619,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "douradina",
           "link": "https://senarms.org.br/curso?curso=1021",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOURADINA"
+        },
+        {
+          "titulo": "ARTES EM TECIDOS: BONECAS E BICHINHOS DE PANO - 2027",
+          "periodo": "15/02 até 18/02",
+          "data_inicio": "15/02",
+          "data_fim": "18/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-18",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOURADINA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "douradina",
+          "link": "https://senarms.org.br/curso?curso=1011",
           "fonte": "https://senarms.org.br/municipios?municipio=DOURADINA"
         }
       ]
@@ -3348,6 +3408,21 @@
           "municipio_slug": "jaraguari",
           "link": "https://senarms.org.br/curso?curso=794",
           "fonte": "https://senarms.org.br/municipios?municipio=JARAGUARI"
+        },
+        {
+          "titulo": "EXCEL INTERMEDIÁRIO",
+          "periodo": "15/02 até 17/02",
+          "data_inicio": "15/02",
+          "data_fim": "17/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-17",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE JARAGUARI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "jaraguari",
+          "link": "https://senarms.org.br/curso?curso=795",
+          "fonte": "https://senarms.org.br/municipios?municipio=JARAGUARI"
         }
       ]
     },
@@ -3575,6 +3650,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "laguna-carapa",
           "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=LAGUNA+CARAP%C3%83"
+        },
+        {
+          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS - 2027",
+          "periodo": "15/02 até 16/02",
+          "data_inicio": "15/02",
+          "data_fim": "16/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-16",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE LAGUNA CARAPÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "laguna-carapa",
+          "link": "https://senarms.org.br/curso?curso=1021",
           "fonte": "https://senarms.org.br/municipios?municipio=LAGUNA+CARAP%C3%83"
         }
       ]
@@ -4482,6 +4572,36 @@
           "municipio_slug": "ponta-pora",
           "link": "https://senarms.org.br/curso?curso=619",
           "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
+        },
+        {
+          "titulo": "COMUNICAÇÃO NÃO-VIOLENTA ATRAVÉS DA INTELIGÊNCIA EMOCIONAL",
+          "periodo": "15/02 até 16/02",
+          "data_inicio": "15/02",
+          "data_fim": "16/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-16",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "CENTRO DE REFERENCIA DE ASSISTENCIA SOCIAL - MARAMBAIA - PONTA PORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ponta-pora",
+          "link": "https://senarms.org.br/curso?curso=796",
+          "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
+        },
+        {
+          "titulo": "HIDROPONIA - 2027",
+          "periodo": "15/02 até 17/02",
+          "data_inicio": "15/02",
+          "data_fim": "17/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-17",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE PONTA PORÃ",
+          "status": "CONFIRMADO",
+          "municipio_slug": "ponta-pora",
+          "link": "https://senarms.org.br/curso?curso=985",
+          "fonte": "https://senarms.org.br/municipios?municipio=PONTA+POR%C3%83"
         }
       ]
     },
@@ -4792,6 +4912,36 @@
           "municipio_slug": "rio-negro",
           "link": "https://senarms.org.br/curso?curso=993",
           "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
+        },
+        {
+          "titulo": "ARTESANATO CROCHÊ EM BARBANTE - 2027",
+          "periodo": "15/02 até 18/02",
+          "data_inicio": "15/02",
+          "data_fim": "18/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-18",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO NEGRO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-negro",
+          "link": "https://senarms.org.br/curso?curso=953",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
+        },
+        {
+          "titulo": "PRODUÇÃO DE PÃES ARTESANAIS - 2027",
+          "periodo": "15/02 até 16/02",
+          "data_inicio": "15/02",
+          "data_fim": "16/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-16",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE RIO NEGRO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "rio-negro",
+          "link": "https://senarms.org.br/curso?curso=1021",
+          "fonte": "https://senarms.org.br/municipios?municipio=RIO+NEGRO"
         }
       ]
     },
@@ -5015,6 +5165,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "santa-rita-do-pardo",
           "link": "https://senarms.org.br/curso?curso=794",
+          "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
+        },
+        {
+          "titulo": "INSEMINAÇÃO ARTIFICIAL EM BOVINOS - CONVENCIONAL E EM TEMPO FIXO - 2027",
+          "periodo": "15/02 até 19/02",
+          "data_inicio": "15/02",
+          "data_fim": "19/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-19",
+          "carga_horaria": 40,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE SANTA RITA DO PARDO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "santa-rita-do-pardo",
+          "link": "https://senarms.org.br/curso?curso=926",
           "fonte": "https://senarms.org.br/municipios?municipio=SANTA+RITA+DO+PARDO"
         }
       ]
@@ -5293,18 +5458,18 @@
       "regiao_boi": "Região Norte",
       "cursos": [
         {
-          "titulo": "APRENDIZAGEM PROFISSIONAL RURAL EM ADMINISTRAÇÃO RURAL",
-          "periodo": "16/02 até 11/02/2027",
-          "data_inicio": "16/02",
-          "data_fim": "11/02",
-          "data_inicio_iso": "2026-02-16",
-          "data_fim_iso": "2027-02-11",
-          "carga_horaria": 888,
-          "vagas": 25,
+          "titulo": "MANUTENÇÃO PREVENTIVA DE TRATORES AGRÍCOLAS (PNEUS) - 2027",
+          "periodo": "15/02 até 17/02",
+          "data_inicio": "15/02",
+          "data_fim": "17/02",
+          "data_inicio_iso": "2027-02-15",
+          "data_fim_iso": "2027-02-17",
+          "carga_horaria": 24,
+          "vagas": 10,
           "local": "SINDICATO RURAL DE SONORA",
           "status": "CONFIRMADO",
           "municipio_slug": "sonora",
-          "link": "https://senarms.org.br/curso?curso=420",
+          "link": "https://senarms.org.br/curso?curso=941",
           "fonte": "https://senarms.org.br/municipios?municipio=SONORA"
         }
       ]
