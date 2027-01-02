@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "gerado_em": "2027-01-02T01:55:01.508000+00:00",
+  "gerado_em": "2027-01-02T08:59:12.224142+00:00",
   "fontes": {
     "famasul": "https://portal.sistemafamasul.com.br/",
     "noticias": "https://portal.sistemafamasul.com.br/noticias",
@@ -597,6 +597,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "antonio-joao",
           "link": "https://senarms.org.br/curso?curso=980",
+          "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
+        },
+        {
+          "titulo": "CULINÁRIA REGIONAL SUL-MATOGROSSENSE",
+          "periodo": "16/02 até 17/02",
+          "data_inicio": "16/02",
+          "data_fim": "17/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-17",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE ANTÔNIO JOÃO",
+          "status": "CONFIRMADO",
+          "municipio_slug": "antonio-joao",
+          "link": "https://senarms.org.br/curso?curso=861",
           "fonte": "https://senarms.org.br/municipios?municipio=ANT%C3%94NIO+JO%C3%83O"
         }
       ]
@@ -2250,6 +2265,21 @@
           "municipio_slug": "costa-rica",
           "link": "https://senarms.org.br/curso?curso=808",
           "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
+        },
+        {
+          "titulo": "NR 20 - SAÚDE E SEGURANÇA COM INFLAMÁVEIS E COMBUSTÍVEIS PARA TRABALHADORES RURAIS",
+          "periodo": "16/02 até 17/02",
+          "data_inicio": "16/02",
+          "data_fim": "17/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-17",
+          "carga_horaria": 16,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE COSTA RICA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "costa-rica",
+          "link": "https://senarms.org.br/curso?curso=17",
+          "fonte": "https://senarms.org.br/municipios?municipio=COSTA+RICA"
         }
       ]
     },
@@ -2435,6 +2465,21 @@
           "municipio_slug": "deodapolis",
           "link": "https://senarms.org.br/curso?curso=813",
           "fonte": "https://senarms.org.br/municipios?municipio=DEOD%C3%81POLIS"
+        },
+        {
+          "titulo": "INFORMÁTICA BÁSICA",
+          "periodo": "16/02 até 19/02",
+          "data_inicio": "16/02",
+          "data_fim": "19/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-19",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DEODÁPOLIS",
+          "status": "CONFIRMADO",
+          "municipio_slug": "deodapolis",
+          "link": "https://senarms.org.br/curso?curso=808",
+          "fonte": "https://senarms.org.br/municipios?municipio=DEOD%C3%81POLIS"
         }
       ]
     },
@@ -2549,6 +2594,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "dois-irmaos-do-buriti",
           "link": "https://senarms.org.br/curso?curso=959",
+          "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
+        },
+        {
+          "titulo": "INFORMÁTICA INTERMEDIÁRIA",
+          "periodo": "16/02 até 19/02",
+          "data_inicio": "16/02",
+          "data_fim": "19/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-19",
+          "carga_horaria": 32,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE DOIS IRMÃOS DO BURITI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "dois-irmaos-do-buriti",
+          "link": "https://senarms.org.br/curso?curso=809",
           "fonte": "https://senarms.org.br/municipios?municipio=DOIS+IRM%C3%83OS+DO+BURITI"
         }
       ]
@@ -2890,6 +2950,21 @@
           "municipio_slug": "fatima-do-sul",
           "link": "https://senarms.org.br/curso?curso=773",
           "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
+        },
+        {
+          "titulo": "BOAS PRÁTICAS PARA SERVIÇOS DE ALIMENTAÇÃO - 2027",
+          "periodo": "16/02 até 16/02",
+          "data_inicio": "16/02",
+          "data_fim": "16/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-16",
+          "carga_horaria": 8,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE FÁTIMA DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "fatima-do-sul",
+          "link": "https://senarms.org.br/curso?curso=1007",
+          "fonte": "https://senarms.org.br/municipios?municipio=F%C3%81TIMA+DO+SUL"
         }
       ]
     },
@@ -3169,6 +3244,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "iguatemi",
           "link": "https://senarms.org.br/curso?curso=1007",
+          "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
+        },
+        {
+          "titulo": "CONFECÇÃO DE UTENSILIOS DE CABEÇA E APERO PARA EQUINOS - MÓDULO I - 2027",
+          "periodo": "16/02 até 18/02",
+          "data_inicio": "16/02",
+          "data_fim": "18/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-18",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE IGUATEMI",
+          "status": "CONFIRMADO",
+          "municipio_slug": "iguatemi",
+          "link": "https://senarms.org.br/curso?curso=1002",
           "fonte": "https://senarms.org.br/municipios?municipio=IGUATEMI"
         }
       ]
@@ -4159,6 +4249,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "nova-alvorada-do-sul",
           "link": "https://senarms.org.br/curso?curso=1022",
+          "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
+        },
+        {
+          "titulo": "CONSERVA DE FRUTAS",
+          "periodo": "16/02 até 18/02",
+          "data_inicio": "16/02",
+          "data_fim": "18/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2027-02-18",
+          "carga_horaria": 24,
+          "vagas": 10,
+          "local": "SINDICATO RURAL DE NOVA ALVORADA DO SUL",
+          "status": "CONFIRMADO",
+          "municipio_slug": "nova-alvorada-do-sul",
+          "link": "https://senarms.org.br/curso?curso=725",
           "fonte": "https://senarms.org.br/municipios?municipio=NOVA+ALVORADA+DO+SUL"
         }
       ]
@@ -5470,6 +5575,21 @@
           "status": "CONFIRMADO",
           "municipio_slug": "sonora",
           "link": "https://senarms.org.br/curso?curso=941",
+          "fonte": "https://senarms.org.br/municipios?municipio=SONORA"
+        },
+        {
+          "titulo": "APRENDIZAGEM PROFISSIONAL RURAL EM ADMINISTRAÇÃO RURAL",
+          "periodo": "16/02 até 11/02/2028",
+          "data_inicio": "16/02",
+          "data_fim": "11/02",
+          "data_inicio_iso": "2027-02-16",
+          "data_fim_iso": "2028-02-11",
+          "carga_horaria": 888,
+          "vagas": 25,
+          "local": "SINDICATO RURAL DE SONORA",
+          "status": "CONFIRMADO",
+          "municipio_slug": "sonora",
+          "link": "https://senarms.org.br/curso?curso=420",
           "fonte": "https://senarms.org.br/municipios?municipio=SONORA"
         }
       ]
